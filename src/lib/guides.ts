@@ -11,6 +11,77 @@ const find = (name: string, query: string): Pick => ({ name, query, why: "", che
 
 export const GUIDES: Guide[] = [
   {
+    slug: "sankranti-outfits", topic: "Festive", pin: "pin-15-sankranti",
+    title: "What to wear for Sankranti and Pongal: easy festive outfits",
+    desc: "Simple Sankranti and Pongal outfit ideas for women, men and kids, with fabrics that stay comfortable from Bhogi to Kanuma.",
+    lede: "Pick one good fabric and one bright colour. You'll be up early, near a fire, in the kitchen and on the terrace, so comfort counts.",
+    photo: { id: "photo-1717585679395-bbe39b5fb6bc", alt: "Folded silk sarees in lime, magenta and red with gold woven patterns and tassels", by: "Jainica Dhingra", page: "https://unsplash.com/photos/udCX1mvNFos" },
+    top: { title: "A cotton-silk saree", body: "It has a soft festive sheen, weighs less than heavy silk and is easier to manage through a long day.", p: find("Cotton silk saree", "cotton silk saree zari border women festive") },
+    steps: [
+      { title: "For the main morning", body: "A cotton-silk or Mangalagiri saree, or a half saree for younger women. Try yellow, green or red with a contrast border.", p: find("Mangalagiri saree", "mangalagiri cotton saree zari border") },
+      { title: "For men", body: "A plain kurta with a cotton veshti or pancha, or straight trousers if you'd rather not manage a drape. Off-white with a coloured border always works.", p: find("Veshti and kurta", "men cotton dhoti veshti with kurta set festive") },
+      { title: "For kids", body: "Soft cotton pattu-style sets with elastic waists. Skip scratchy zari against the skin.", p: find("Kids festive set", "kids cotton pattu pavadai dhoti set festive") },
+      { title: "For the terrace and kites", body: "Change into a cotton kurta and flat shoes. Keep long dupattas tucked in on the roof.", p: pick("Cotton straight kurta") },
+    ],
+    notes: [
+      { title: "Near the Bhogi fire", body: ["Wear cotton and tie loose ends back. Synthetic fabrics such as polyester and nylon can melt when they catch a spark, so keep them away from the fire."] },
+      { title: "Order in time", body: ["Check the delivery date for your pin code before you pay. Sarees may need a blouse stitched, so allow several extra days."] },
+    ],
+  },
+  {
+    slug: "handloom-or-powerloom", topic: "Textiles", pin: "pin-16-handloom",
+    title: "Handloom or powerloom? How to tell before you pay",
+    desc: "How to check a handloom saree or fabric: the Handloom Mark label, its QR code, the back of the cloth and the questions to ask.",
+    lede: "No single sign proves it. Check the label first, then look for two or three signs together.",
+    photo: { id: "photo-1597371140946-cfd3dd5a76b9", alt: "Hands working white threads on a wooden loom", by: "Chris Chow", page: "https://unsplash.com/photos/OQ1LDghuOEk" },
+    top: { title: "Start small with a cotton throw", body: "It's a low-cost way to learn how a loose handwoven cloth feels. Ask the seller about its label if handloom matters to you.", p: pick("Handloom cotton throw") },
+    steps: [
+      { title: "1. Look for the Handloom Mark", body: "It's the government's label for cloth woven by hand in India. Labels carry a QR code that traces back to the producer, so scan it instead of just looking for the logo." },
+      { title: "2. Turn it over", body: "Compare the front and back. Hand weaving often shows small irregularities. Perfectly even repeats across the whole piece point to a machine." },
+      { title: "3. Check the edges", body: "Look closely along the border. Tiny, regular pinholes can come from the tool that holds cloth taut on a loom. Treat this as a hint, not proof." },
+      { title: "4. Ask three questions", body: "Where was it woven? Who wove it, or which society? Does it carry a Handloom Mark? A seller who knows will answer quickly.", p: find("Handloom saree", "handloom mark cotton saree") },
+    ],
+    notes: [
+      { title: "Handmade isn't the same as handloom", body: ["A machine-woven cloth can be block printed or embroidered by hand. That's real craft too, but it isn't handloom."] },
+      { title: "Powerloom isn't bad", body: ["It's cheaper and fine for daily use. The problem is only paying a handloom price for it."] },
+    ],
+  },
+  {
+    slug: "architecture-student-kit", topic: "Architecture", pin: "pin-17-architecture-kit",
+    title: "Architecture student kit: what to buy in first year",
+    desc: "A short first-year architecture kit: scale ruler, pens, sketchbook and measuring tools, plus what to wait on.",
+    lede: "Wait for your college's list before you buy the big items. These are the small ones you'll use almost anywhere.",
+    photo: { id: "photo-1503387837-b154d5074bd2", alt: "Person drawing on a large plan with a scale ruler beside them", by: "Daniel McCullough", page: "https://unsplash.com/photos/-FPFq_trr2Y" },
+    top: { title: "A triangular scale ruler", body: "You'll read and draw plans at 1:50 and 1:100 all year. A plastic one is enough to start.", p: pick("Triangular scale ruler") },
+    steps: [
+      { title: "1. Scale ruler", body: "Check that it's metric and has the scales your tutors use. Don't cut along it, because nicks ruin the edge.", p: pick("Triangular scale ruler") },
+      { title: "2. Fineliners", body: "Heavier lines for walls that are cut through, medium for edges, thin for texture and dimensions.", p: pick("Fineliner set") },
+      { title: "3. A sketchbook you'll carry", body: "A5 fits in any bag. Draw one real building a week and note its measurements.", p: pick("Dot grid sketchbook") },
+      { title: "4. A tape measure", body: "A 5 m steel tape covers most rooms. Measure your own room first and draw it to scale.", p: find("5 m steel measuring tape", "5m steel measuring tape") },
+    ],
+    notes: [
+      { title: "What can wait", body: ["A laser measure, a large drafting board and expensive markers. Ask seniors what they really used, and buy second-hand where you can."] },
+      { title: "Cutting models safely", body: ["Use a metal ruler, a cutting mat and a sharp blade. Several light cuts are safer than one hard one."] },
+    ],
+  },
+  {
+    slug: "gifts-for-designers", topic: "Gifts", pin: "pin-18-gifts",
+    title: "Gifts for designers: 6 ideas they'll really use",
+    desc: "Useful gifts for designers, architects and creative friends, from small stationery to a good lamp.",
+    lede: "Designers have strong opinions about objects. Go for useful, plain and well made, and avoid anything with a slogan.",
+    photo: { id: "photo-1702066054572-08bfd519f1d2", alt: "Gift wrapped in brown paper with a green sprig on top", by: "Fiona Murray-deGraaff", page: "https://unsplash.com/photos/eMqEsBs1eb4" },
+    top: { title: "A sketchbook and fineliners together", body: "It suits almost any designer, it gets used up, and nobody minds having a spare.", p: pick("Dot grid sketchbook") },
+    steps: [
+      { title: "1. For the one who sketches", body: "A set of black pigment fineliners in several widths.", p: pick("Fineliner set") },
+      { title: "2. For the one who's curious", body: "The Design of Everyday Things. Ask first if they already own it, because many do.", p: pick("The Design of Everyday Things") },
+      { title: "3. For the colour person", body: "Interaction of Color by Josef Albers. It's a book to keep on a desk.", p: pick("Interaction of Color") },
+      { title: "4. For long evenings", body: "A warm table lamp that makes a work corner feel less like an office.", p: pick("Warm table lamp") },
+      { title: "5. For tea breaks", body: "A pair of stoneware mugs, slightly different from each other.", p: pick("Stoneware mugs") },
+      { title: "6. For the interiors person", body: "A laser measure. It's a tool many put off buying for themselves.", p: pick("Laser distance measurer") },
+    ],
+    notes: [{ title: "Wrap it simply", body: ["Brown paper, cotton string and a handwritten note. Leave the bill or a gift receipt inside so they can exchange it."] }],
+  },
+  {
     slug: "indian-fashion-trends-2027", topic: "New for 2027", pin: "pin-13-fashion-2027",
     title: "Indian fashion trends 2027: 5 looks worth buying into",
     desc: "The colours and shapes forecast for 2027 in India, how to wear each one, and the easy version to try first.",
