@@ -19,8 +19,8 @@ export default function PicksPage() {
           <h1 className="display-xl mt-5"><SplitWords text="Good things for rooms and desks." accentFrom={3} /></h1>
         </div>
         <div className="grid gap-4">
-          <p className="lede">Kinds of pieces, books and tools worth looking for, and what to check before you buy. These are buying notes, not product tests.</p>
-          <p className="text-[15px]">{DISCLOSURE} Links on this page go to Amazon.in and are paid links.</p>
+          <p className="lede">Kinds of pieces, books and tools worth looking for, and what to check before you buy.</p>
+          <p className="muted text-[13px]">{DISCLOSURE}</p>
         </div>
       </section>
 

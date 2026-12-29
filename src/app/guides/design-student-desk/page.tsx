@@ -45,7 +45,7 @@ export default function DeskGuide() {
         <p className="label"><Link href="/picks/" className="ulink">Design picks</Link> / Guide</p>
         <h1 className="display-l">{TITLE}</h1>
         <p className="lede">You need less than most desk setup videos suggest. Start with paper, pens and light. Add the rest when a project asks for it.</p>
-        <p className="text-[15px]">{DISCLOSURE} Amazon.in links here are paid links. These are buying notes, not product tests.</p>
+        <p className="muted text-[13px]">{DISCLOSURE}</p>
       </header>
 
       <figure className="mt-10 max-w-[900px]">
