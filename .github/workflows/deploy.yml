@@ -27,6 +27,16 @@ jobs:
       - run: npm run build
         env:
           NEXT_PUBLIC_BASE_PATH: /${{ github.event.repository.name }}
+      # Unlinked, noindex preview of the bright-shop branch at /preview/
+      - run: |
+          if git fetch --depth 1 origin bright-shop; then
+            git worktree add ../preview FETCH_HEAD
+            cd ../preview && npm ci && npm run build
+            cp -r out "$GITHUB_WORKSPACE/out/preview"
+          fi
+        env:
+          NEXT_PUBLIC_BASE_PATH: /${{ github.event.repository.name }}/preview
+          NEXT_PUBLIC_PREVIEW: "1"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: out
