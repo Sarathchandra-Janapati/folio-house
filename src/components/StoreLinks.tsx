@@ -2,7 +2,7 @@ import { FASHION_STORES } from "@/lib/stores";
 
 export function StoreLinks({ q }: { q: string }) {
   return (
-    <p className="muted text-[13px]">
+    <p className="muted text-[16px]">
       Compare on other stores:{" "}
       {FASHION_STORES.map((s, i) => (
         <span key={s.name}>

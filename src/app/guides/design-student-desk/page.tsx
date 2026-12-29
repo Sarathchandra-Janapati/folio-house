@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BuyLink as Buy } from "@/components/BuyLink";
-import { GuideList } from "@/components/GuideList";
+import { MoreTopics } from "@/components/MoreTopics";
 import { DISCLOSURE, pick, type Pick } from "@/lib/picks";
 
 const TITLE = "Desk setup for design students: what to buy first";
@@ -30,10 +30,10 @@ export default function DeskGuide() {
   return (
     <article className="wrap pt-[clamp(28px,5vw,64px)]">
       <header className="grid max-w-[900px] gap-5">
-        <p className="label"><Link href="/picks/" className="ulink">Design picks</Link> / Guide</p>
+        <p><Link href="/picks/" className="inline-flex min-h-11 items-center text-[18px] underline underline-offset-4">← All topics</Link></p>
         <h1 className="display-l">{TITLE}</h1>
         <p className="lede">You need less than most desk setup videos suggest. Start with paper, pens and light. Add the rest when a project asks for it.</p>
-        <p className="muted text-[13px]">{DISCLOSURE}</p>
+        <p className="muted text-[16px]">{DISCLOSURE}</p>
       </header>
 
       <figure className="mt-10 max-w-[900px]">
@@ -47,7 +47,7 @@ export default function DeskGuide() {
           alt="Open sketchbook with ink drawings beside fineliner pens, a steel ruler and a green cutting mat"
           className="block h-auto w-full rounded-[26px]"
         />
-        <figcaption className="muted mt-3 text-[13px]">
+        <figcaption className="muted mt-3 text-[16px]">
           Photo by Charles Etoroma on <a href="https://unsplash.com/photos/text--2OX6WHRXSg" target="_blank" rel="noopener" className="ulink">Unsplash</a>
         </figcaption>
       </figure>
@@ -65,7 +65,7 @@ export default function DeskGuide() {
           {FIRST.map((x) => (
             <div key={x.title} className="grid gap-3 border-t pt-6" style={{ borderColor: "var(--line)" }}>
               <h3 className="display-s">{x.title}</h3>
-              {x.p.product && <p className="mono text-muted">{x.p.product}</p>}
+              {x.p.product && <p className="text-[16px] text-muted">{x.p.product}</p>}
               <p className="max-w-[68ch]">{x.body}</p>
               <p className="muted max-w-[68ch]">{x.skip}</p>
               <Buy p={x.p} />
@@ -94,9 +94,9 @@ export default function DeskGuide() {
           <Buy p={pick("The Design of Everyday Things")} />
         </section>
 
-        <p><Link href="/picks/" className="btn btn-ghost">See all design picks</Link></p>
+        <p><Link href="/picks/" className="btn btn-ghost">Open the shopping list</Link></p>
       </div>
-      <section className="pt-20"><h2 className="display-m mb-6">More guides</h2><GuideList except="design-student-desk" /></section>
+      <MoreTopics slug="design-student-desk" />
     </article>
   );
 }

@@ -35,17 +35,17 @@ function ClipCard({ c }: { c: Clip }) {
           {want ? <Pause size={18} weight="fill" /> : <Play size={18} weight="fill" />}
         </button>
       </div>
-      <h3 className="text-[17px] font-semibold leading-snug">{c.title}</h3>
+      <h3 className="text-[20px] font-semibold leading-snug">{c.title}</h3>
       <ul>
         {c.items.map((p) => (
           <li key={p.name} className="border-t border-white/10">
-            <a href={amazonUrl(p)} target="_blank" rel="sponsored nofollow noopener" aria-label={`Shop ${p.name} on Amazon.in, paid link, opens in a new tab`} className="flex min-h-11 items-center justify-between gap-2 py-2 text-[14px]">
+            <a href={amazonUrl(p)} target="_blank" rel="sponsored nofollow noopener" aria-label={`Shop ${p.name} on Amazon.in, paid link, opens in a new tab`} className="flex min-h-11 items-center justify-between gap-2 py-2 text-[17px]">
               <span className="ulink">{p.name}</span><ArrowUpRight size={14} weight="bold" className="shrink-0" style={{ color: "var(--accent)" }} />
             </a>
           </li>
         ))}
       </ul>
-      <p className="muted mt-auto text-[12px]"><a href={`https://www.pexels.com/video/${c.page}/`} target="_blank" rel="noopener" className="ulink">Clip from Pexels</a></p>
+      <p className="muted mt-auto text-[15px]"><a href={`https://www.pexels.com/video/${c.page}/`} target="_blank" rel="noopener" className="ulink">Video from Pexels</a></p>
     </li>
   );
 }
@@ -55,8 +55,8 @@ export function Clips({ slug }: { slug: string }) {
   if (!list) return null;
   return (
     <section id="watch-and-shop" className="scroll-mt-24 pt-12">
-      <h2 className="display-m">Watch and shop</h2>
-      <p className="muted mt-3 max-w-[60ch]">Tap an item to find something similar on Amazon.in. These aren&apos;t the exact pieces in the clip.</p>
+      <h2 className="display-m">Videos</h2>
+      <p className="muted mt-3 max-w-[60ch]">Press a name under the video to see something similar on Amazon. It won&apos;t be the exact same piece.</p>
       <ul className={`mt-7 grid grid-cols-2 gap-x-3 gap-y-10 md:gap-x-5 ${list.length === 4 ? "md:grid-cols-4" : "md:grid-cols-3"}`}>
         {list.map((c) => <ClipCard key={c.id} c={c} />)}
       </ul>

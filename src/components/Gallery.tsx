@@ -30,7 +30,7 @@ export function Gallery({ shots }: { shots: Shot[] }) {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={`https://images.unsplash.com/photo-${s.id}?auto=format&fit=max&w=1600&q=80`} alt={s.alt} className="block max-h-[74vh] w-full rounded-[16px] object-contain" />
         <div className="flex flex-wrap items-center justify-between gap-3 p-3">
-          <p className="text-[14px]">{s.alt}<span className="muted block text-[13px]">Photo by {s.by} on Unsplash ({i + 1} of {shots.length})</span></p>
+          <p className="text-[17px]">{s.alt}<span className="muted block text-[16px]">Photo by {s.by} on Unsplash ({i + 1} of {shots.length})</span></p>
           <div className="flex gap-2">
             <button type="button" onClick={() => go(-1)} className="btn btn-ghost btn-sm">Previous</button>
             <button type="button" onClick={() => go(1)} className="btn btn-ghost btn-sm">Next</button>

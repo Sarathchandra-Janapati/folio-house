@@ -1,33 +1,31 @@
 import Link from "next/link";
-import { DISCIPLINES } from "@/lib/data";
+import { TOPIC_GROUPS } from "@/lib/topics";
 import { STUDIO } from "@/lib/studio";
 import { DISCLOSURE } from "@/lib/picks";
 
 export function Footer() {
   return (
     <footer className="relative z-10 mt-32 overflow-hidden border-t" style={{ borderColor: "var(--line)" }}>
-      <div className="wrap grid grid-cols-1 gap-10 py-16 md:grid-cols-[1.2fr_1fr_1fr]">
+      <div className="wrap grid grid-cols-1 gap-10 py-14 text-[18px] md:grid-cols-3">
         <div className="grid content-start gap-3">
-          <p className="label">Folio House</p>
-          <p className="max-w-[36ch] text-[18px] leading-snug">A portfolio home for independent designers, and a place for clients to hire them directly.</p>
-          <p className="mono mt-2 text-muted">Designers and projects shown are sample content. Photos: Unsplash. Video: Pexels.</p>
-          <p className="text-[13px] text-muted"><Link href="/picks/" className="ulink hover:text-ink">Design picks</Link>: {DISCLOSURE}</p>
+          <p className="text-[22px] font-semibold">Folio House</p>
+          <p className="text-muted">Simple ideas for clothes, jewellery and home. You buy on Amazon, not here.</p>
+          <p className="text-[16px] text-muted">{DISCLOSURE} Photos: Unsplash. Videos: Pexels. Designers and projects in the showcase are made-up samples.</p>
         </div>
         <div>
-          <p className="label mb-4">Disciplines</p>
-          <ul className="grid grid-cols-2 gap-2 text-[14px] md:grid-cols-1">
-            {DISCIPLINES.map((d) => <li key={d.slug}><Link href={`/disciplines/${d.slug}/`} className="ulink text-muted hover:text-ink">{d.name}</Link></li>)}
+          <p className="mb-2 text-[20px] font-semibold">Topics</p>
+          <ul>
+            {TOPIC_GROUPS.map((g) => <li key={g.id}><Link href={`/picks/#${g.id}`} className="inline-flex min-h-11 items-center underline underline-offset-4">{g.title}</Link></li>)}
+            <li><Link href="/#help" className="inline-flex min-h-11 items-center underline underline-offset-4">Help</Link></li>
           </ul>
         </div>
         <div>
-          <p className="label mb-4">Built by</p>
-          <p className="text-[16px] font-semibold">{STUDIO.name}</p>
-          <p className="mb-4 text-[14px] text-muted">{STUDIO.role}, {STUDIO.city}</p>
-          <div className="grid gap-2 text-[14px]">
-            <Link href="/studio/" className="ulink w-fit text-[#e9cf9f]">Get a site like this →</Link>
-            <a href={STUDIO.github} target="_blank" rel="noreferrer" className="ulink w-fit text-muted hover:text-ink">GitHub · {STUDIO.githubHandle}</a>
-            <span className="mono select-all text-muted">{STUDIO.email}</span>
-          </div>
+          <p className="mb-2 text-[20px] font-semibold">Made by {STUDIO.name}, {STUDIO.city}</p>
+          <ul>
+            <li><a href={`mailto:${STUDIO.email}`} className="inline-flex min-h-11 items-center underline underline-offset-4">Send an email</a></li>
+            <li><Link href="/studio/" className="inline-flex min-h-11 items-center underline underline-offset-4">Get a website like this</Link></li>
+            <li><Link href="/showcase/" className="inline-flex min-h-11 items-center underline underline-offset-4">Designer showcase (sample)</Link></li>
+          </ul>
         </div>
       </div>
       <p aria-hidden className="pointer-events-none -mb-[0.18em] select-none whitespace-nowrap text-center text-[12.6vw] font-[780] leading-none tracking-[-0.06em] text-gradient opacity-[0.16]" style={{ fontStretch: "125%" }}>
