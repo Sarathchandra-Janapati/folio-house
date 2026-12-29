@@ -76,7 +76,7 @@ export default function Home() {
           <p className="label mb-3">What to wear</p>
           <h2 className="display-l">What&apos;s the occasion?</h2>
         </div>
-        <GuideList only={["wedding-guest-outfits", "birthday-outfits", "gen-z-outfits", "gen-alpha-kids-outfits"]} />
+        <GuideList four only={["wedding-guest-outfits", "birthday-outfits", "gen-z-outfits", "gen-alpha-kids-outfits"]} />
       </section>
 
       {/* Guides */}
