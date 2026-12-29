@@ -11,6 +11,43 @@ const find = (name: string, query: string): Pick => ({ name, query, why: "", che
 
 export const GUIDES: Guide[] = [
   {
+    slug: "indian-fashion-trends-2027", topic: "New for 2027", pin: "pin-13-fashion-2027",
+    title: "Indian fashion trends 2027: 5 looks worth buying into",
+    desc: "The colours and shapes forecast for 2027 in India, how to wear each one, and the easy version to try first.",
+    lede: "Colour is back. Forecasts for 2027 point to clear blues, bright accents, visible handwork and easier shapes.",
+    photo: { id: "photo-1773439878067-4cdadc0b1124", alt: "Woman in a deep blue embroidered kurta with a tan dupatta", by: "Muneeb Malhotra", page: "https://unsplash.com/photos/woman-in-a-blue-embroidered-dress-with-a-tan-shawl-ILBuhtseoyA" },
+    top: { title: "One blue kurta set", body: "If you try one trend, make it blue. It suits work, festivals and weddings, and you'll still wear it after the trend passes.", p: find("Blue embroidered kurta set", "women blue embroidered cotton kurta set with dupatta") },
+    steps: [
+      { title: "1. Clear, bright blues", body: "Pantone named Aqua Splash, a blue-green, its colour for 2027. Trend forecaster WGSN picked Luminous Blue, a deeper shade. Wear one blue piece with white, beige or silver.", p: find("Blue kurta set", "women cobalt blue kurta set cotton") },
+      { title: "2. Co-ord sets", body: "A matching top and trousers look finished with no effort. Worn separately, they give you two more outfits.", skip: "Check the size of each half. Many sets come in one size for both.", p: find("Cotton co-ord set", "women cotton co-ord set printed") },
+      { title: "3. Pre-draped sarees", body: "The pleats are already stitched, so you step in and fasten. Good for a first saree or a long evening.", skip: "They're harder to alter and re-drape than a regular saree.", p: find("Pre-draped saree", "pre draped ready to wear saree women") },
+      { title: "4. Handwork you can see", body: "Block print, chikankari and mirror work all fit the move towards visible craft. Look closely at the photos: slightly uneven prints and stitches often mean handwork, perfectly even ones usually mean machine.", p: find("Chikankari kurta", "hand embroidered chikankari kurta women cotton") },
+      { title: "5. A small hit of orange or pink", body: "Bright orange and pink are on the 2027 colour lists too. A dupatta, bag or pair of juttis is enough.", p: find("Bright dupatta", "women orange pink cotton dupatta") },
+    ],
+    notes: [
+      { title: "For men", body: ["The same ideas work: a blue linen shirt, a short cotton kurta over jeans, or a printed half-sleeve shirt with plain trousers."] },
+      { title: "Before you order", body: ["Read recent reviews with customer photos, because colours on screen are often brighter. Check the fabric line and the return window, especially for sets and festive wear."] },
+    ],
+  },
+  {
+    slug: "home-decor-trends-2027", topic: "New for 2027", pin: "pin-14-home-2027",
+    title: "Home decor trends 2027: 5 easy updates for Indian homes",
+    desc: "Warm earthy colours, curves, texture, craft and layered light: the 2027 looks you can try without renovating.",
+    lede: "The 2027 look for Indian homes is warm, natural and a little handmade. You can get most of it with small pieces.",
+    photo: { id: "photo-1693578616322-c8abe6c7393d", alt: "Living room with a pale sofa, round dark wood table, globe floor lamp and plant", by: "Sherzod Gulomov", page: "https://unsplash.com/photos/a-living-room-with-a-couch-chair-and-table-P0q_HK_-GGM" },
+    top: { title: "Two earthy cushion covers and a throw", body: "It's the cheapest change with the biggest effect. Try terracotta, olive or caramel on a plain sofa.", p: pick("Handloom cotton throw") },
+    steps: [
+      { title: "1. Earthy colour", body: "Think terracotta, olive, sand and warm brown. Start with cushions before you paint a wall.", p: find("Earthy cushion covers", "terracotta olive textured cushion covers 16x16 set") },
+      { title: "2. Curves", body: "Rounded shapes soften a boxy room. A round side table or an arched mirror does it without replacing the sofa.", skip: "Heavy mirrors need a proper wall fixing. Renting? Lean a floor mirror and secure it.", p: find("Round side table", "round side table wooden living room") },
+      { title: "3. Texture over pattern", body: "Jute, cane, linen and handloom cotton add interest while keeping the room calm.", p: find("Jute rug", "jute rug living room handwoven") },
+      { title: "4. One piece of Indian craft", body: "Pick a single piece, such as a brass lamp, a terracotta vase or a handwoven wall hanging, and give it space.", p: find("Terracotta vase", "handmade terracotta vase home decor") },
+      { title: "5. Layered light", body: "Use two or three warm lamps at different heights instead of one ceiling light.", p: pick("Warm table lamp") },
+    ],
+    notes: [
+      { title: "What to leave alone", body: ["Don't rebuild a kitchen or buy a big sofa for a trend. Keep the expensive things plain and change the small ones."] },
+    ],
+  },
+  {
     slug: "linen-vs-cotton-summer", topic: "Fashion", pin: "pin-6-linen-cotton",
     title: "Linen or cotton: what to wear in Indian summers",
     desc: "How linen, cotton and blends feel in heat and humidity, how to read a fabric label, and which to buy first.",
@@ -130,6 +167,6 @@ export const GUIDES: Guide[] = [
 ];
 
 export const GUIDE_INDEX = [
-  { slug: "design-student-desk", topic: "Desk", title: "Desk setup for design students: what to buy first" },
-  ...GUIDES.map(({ slug, topic, title }) => ({ slug, topic, title })),
+  ...GUIDES.map(({ slug, topic, title, photo }) => ({ slug, topic, title, img: photo?.id })),
+  { slug: "design-student-desk", topic: "Desk", title: "Desk setup for design students: what to buy first", img: "photo-1617850332221-2c039479d407" },
 ];
