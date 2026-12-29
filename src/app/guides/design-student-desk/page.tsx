@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowUpRight } from "@phosphor-icons/react/ssr";
-import { DISCLOSURE, PICKS, amazonUrl, type Pick } from "@/lib/picks";
+import { BuyLink as Buy } from "@/components/BuyLink";
+import { GuideList } from "@/components/GuideList";
+import { DISCLOSURE, pick, type Pick } from "@/lib/picks";
 
 const TITLE = "Desk setup for design students: what to buy first";
 const DESC = "Three things worth buying first for a design student's desk, how to choose them, where to put the lamp, and what can wait.";
@@ -15,22 +16,9 @@ export const metadata: Metadata = {
   openGraph: { type: "article", title: TITLE, description: DESC, url: URL_, images: [{ url: IMG, width: 1000, height: 1500 }] },
 };
 
-const pick = (name: string): Pick => {
-  const p = PICKS.flatMap((g) => g.picks).find((x) => x.name === name);
-  if (!p) throw new Error(`Unknown pick: ${name}`);
-  return p;
-};
 const TASK_LIGHT: Pick = { name: "Adjustable desk lamp", query: "adjustable arm LED desk lamp study", why: "", check: "" };
 
 const photo = (w: number) => `https://images.unsplash.com/photo-1617850332221-2c039479d407?auto=format&fit=crop&crop=bottom&w=${w}&h=${Math.round((w * 2) / 3)}&q=78`;
-
-function Buy({ p }: { p: Pick }) {
-  return (
-    <a href={amazonUrl(p)} target="_blank" rel="sponsored nofollow noopener" aria-label={`${p.url ? "View" : "Browse"} ${p.name} on Amazon.in, paid link, opens in a new tab`} className={`btn ${p.url ? "btn-accent" : "btn-ghost"} btn-sm w-fit`}>
-      {p.url ? "View on Amazon.in" : "Browse on Amazon.in"} <ArrowUpRight size={14} weight="bold" />
-    </a>
-  );
-}
 
 const FIRST: { p: Pick; title: string; body: string; skip: string }[] = [
   { p: pick("Dot grid sketchbook"), title: "1. A dot grid sketchbook", body: "This is the one to buy first. Dots help you keep proportions and line up a layout, then fade behind the drawing. Paper weight matters more than the cover: at 120 gsm, ink is less likely to show through than on ordinary notebook paper.", skip: "Skip it if you mostly paint. You need watercolour paper instead." },
@@ -108,6 +96,7 @@ export default function DeskGuide() {
 
         <p><Link href="/picks/" className="btn btn-ghost">See all design picks</Link></p>
       </div>
+      <section className="pt-20"><h2 className="display-m mb-6">More guides</h2><GuideList except="design-student-desk" /></section>
     </article>
   );
 }

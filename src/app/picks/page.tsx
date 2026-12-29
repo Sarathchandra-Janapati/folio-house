@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { ArrowUpRight } from "@phosphor-icons/react/ssr";
 import { DISCLOSURE, PICKS, amazonUrl } from "@/lib/picks";
+import { GuideList } from "@/components/GuideList";
 import { Reveal } from "@/components/Reveal";
 import { SplitWords } from "@/components/SplitWords";
 
 export const metadata: Metadata = {
   title: "Design picks",
-  description: "Home decor, furniture, design books and design tools, with what to check before you buy.",
+  description: "Fashion, footwear, jewellery, ceramics, textiles, furniture, decor, books and tools, with what to check before you buy.",
 };
 
 export default function PicksPage() {
@@ -16,10 +16,10 @@ export default function PicksPage() {
       <section className="grid grid-cols-1 gap-8 md:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] md:items-end">
         <div>
           <p className="label">Design picks</p>
-          <h1 className="display-xl mt-5"><SplitWords text="Good things for rooms and desks." accentFrom={3} /></h1>
+          <h1 className="display-xl mt-5"><SplitWords text="Good things to wear, use and live with." accentFrom={3} /></h1>
         </div>
         <div className="grid gap-4">
-          <p className="lede">Kinds of pieces, books and tools worth looking for, and what to check before you buy.</p>
+          <p className="lede">Picks across every discipline on Folio House, and what to check before you buy.</p>
           <p className="muted text-[13px]">{DISCLOSURE}</p>
         </div>
       </section>
@@ -28,10 +28,10 @@ export default function PicksPage() {
         {PICKS.map((g) => <a key={g.slug} href={`#${g.slug}`} className="chip">{g.title}</a>)}
       </nav>
 
-      <Link href="/guides/design-student-desk/" className="glass mt-8 flex flex-wrap items-center justify-between gap-4 rounded-[26px] p-6">
-        <span><span className="label block">New guide</span><span className="display-s mt-2 block">Desk setup for design students: what to buy first</span></span>
-        <span className="btn btn-primary btn-sm">Read the guide</span>
-      </Link>
+      <section aria-labelledby="guides-title" className="mt-12">
+        <h2 id="guides-title" className="display-m mb-6">Start with a guide</h2>
+        <GuideList />
+      </section>
 
       {PICKS.map((g) => (
         <section key={g.slug} id={g.slug} aria-labelledby={`${g.slug}-title`} className="scroll-mt-24 pt-[clamp(48px,7vw,88px)]">

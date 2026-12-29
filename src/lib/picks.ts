@@ -35,6 +35,57 @@ export const PICKS: PickGroup[] = [
     ],
   },
   {
+    slug: "fashion",
+    title: "Fashion",
+    intro: "Fabric first, then fit. The label on the seam tells you more than the photo.",
+    picks: [
+      { name: "Pure linen shirt", query: "Linen Club men pure linen shirt", why: "Linen lets air through and dries fast, which suits hot, humid days.", check: "The listing should say pure or 100% linen. Cotton linen and linen blend are different fabrics." },
+      { name: "Cotton straight kurta", query: "women pure cotton straight kurta", url: "https://www.amazon.in/dp/B0B5V9PDQ2", product: "Janasya, 100% cotton, calf length", why: "A plain straight cut works for the office and at home, and cotton is easy to wash.", check: "Read the brand's own size chart. This one asks you to pick a size above your body measurement." },
+    ],
+  },
+  {
+    slug: "footwear",
+    title: "Footwear",
+    intro: "One good pair of leather lace-ups covers most dressed-up days.",
+    picks: [
+      { name: "Leather derby shoes", query: "men genuine leather derby shoes", url: "https://www.amazon.in/dp/B0C24LCLJ8", product: "Aramish leather derby, tan", why: "Open lacing makes a derby easier to fit over a high instep than an oxford.", check: "Look for leather under upper material. Leather-look and PU are not leather." },
+      { name: "Cedar shoe trees", query: "cedar shoe trees men", why: "They hold the shape and help the lining dry between wears.", check: "Match your shoe size, and give each pair a day's rest between wears." },
+    ],
+  },
+  {
+    slug: "jewellery",
+    title: "Jewellery",
+    intro: "Small pieces you can wear daily, in a metal you can check.",
+    picks: [
+      { name: "Sterling silver studs", query: "925 sterling silver stud earrings", url: "https://www.amazon.in/dp/B07T553LNY", product: "GIVA 925 silver zircon studs", why: "Studs are the easiest daily piece: nothing to catch, and they go with most outfits.", check: "925 means 92.5% silver. For a BIS hallmark, look for the HUID code too." },
+      { name: "Anti-tarnish storage pouches", query: "anti tarnish jewellery pouch silver", why: "Silver darkens in air. Closed storage slows that down.", check: "Store pieces separately so they don't scratch each other." },
+    ],
+  },
+  {
+    slug: "ceramics",
+    title: "Ceramics",
+    intro: "Everyday pieces with some hand in them.",
+    picks: [
+      { name: "Stoneware mugs", query: "handmade stoneware ceramic mug set", url: "https://www.amazon.in/dp/B0CNRDFQXF", product: "Niyara stoneware, set of 2, 320 ml", why: "Stoneware feels solid in the hand and holds heat well.", check: "Look for food-safe and microwave-safe in the listing, and expect small differences between handmade pieces." },
+    ],
+  },
+  {
+    slug: "textiles",
+    title: "Textiles",
+    intro: "The quickest way to change a sofa, a bed or a blank wall.",
+    picks: [
+      { name: "Handloom cotton throw", query: "handloom cotton throw sofa", url: "https://www.amazon.in/dp/B0G2YG7GN4", product: "Weavers Hut, 125 x 150 cm, reversible", why: "It covers a tired sofa arm, adds pattern and doubles as a light blanket.", check: "125 x 150 cm covers a chair or part of a sofa, not a whole three-seater." },
+    ],
+  },
+  {
+    slug: "architecture",
+    title: "Architecture",
+    intro: "For reading drawings and measuring real rooms.",
+    picks: [
+      { name: "Triangular scale ruler", query: "triangular scale ruler architect 30cm", url: "https://www.amazon.in/dp/B08SMDNX1S", product: "Topcon 30 cm plastic, metric scales", why: "Six edges of scales let you read a plan straight off the paper.", check: "Make sure it has the scales you use. 1:50 and 1:100 are common for room and house plans." },
+    ],
+  },
+  {
     slug: "books",
     title: "Design books",
     intro: "Four that stay useful whatever you design.",
@@ -56,3 +107,9 @@ export const PICKS: PickGroup[] = [
     ],
   },
 ];
+
+export function pick(name: string): Pick {
+  const p = PICKS.flatMap((g) => g.picks).find((x) => x.name === name);
+  if (!p) throw new Error(`Unknown pick: ${name}`);
+  return p;
+}
