@@ -3,8 +3,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BuyLink } from "@/components/BuyLink";
 import { GuideList } from "@/components/GuideList";
+import { QuickShop } from "@/components/QuickShop";
 import { LookGrid, lookId } from "@/components/LookGrid";
-import { LOOKS } from "@/lib/looks";
+import { LOOKS, QUICK_SHOP } from "@/lib/looks";
 import { GUIDES } from "@/lib/guides";
 import { DISCLOSURE } from "@/lib/picks";
 
@@ -65,8 +66,10 @@ export default async function GuidePage({ params }: Props) {
           <p className="muted max-w-[68ch] text-[14px]">Photos are for ideas and come from Unsplash. The products linked under them will look different.</p>
           <nav aria-label="Sections" className="mt-6 flex flex-wrap gap-2">
             {LOOKS[g.slug].map((x) => <a key={x.title} href={`#${lookId(x.title)}`} className="chip">{x.title} ({x.looks.length})</a>)}
+            {QUICK_SHOP[g.slug] && <a href="#quick-shop" className="chip">Quick shop ({QUICK_SHOP[g.slug].length})</a>}
           </nav>
           {LOOKS[g.slug].map((x) => <LookGrid key={x.title} group={x} />)}
+          <QuickShop slug={g.slug} />
         </div>
       )}
 
