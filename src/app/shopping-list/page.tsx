@@ -35,17 +35,17 @@ export default function ShoppingListPage() {
                 <Link href={`/disciplines/${BY_PICKS[g.slug]}/#explore`} aria-label={`See more ${g.title.toLowerCase()} photos`} className="group mt-2 grid max-w-[420px] grid-cols-3 gap-2">
                   {GALLERY[BY_PICKS[g.slug]].slice(1, 4).map((x) => (
                     // eslint-disable-next-line @next/next/no-img-element
-                    <img key={x.id} src={shot(x.id, 300, 360)} width={300} height={360} alt={x.alt} loading="lazy" className="block h-auto w-full rounded-[14px]" />
+                    <img key={x.id} src={shot(x.id, 300, 360)} width={300} height={360} alt={x.alt} loading="lazy" className="block h-auto w-full rounded-[var(--r)]" />
                   ))}
                   <span className="col-span-3 text-[17px]" style={{ color: "var(--accent)" }}>See more photos →</span>
                 </Link>
               )}
             </div>
-            <ul className="grid gap-4 sm:grid-cols-2">
+            <ul className="grid gap-x-10 gap-y-9 sm:grid-cols-2">
               {g.picks.map((p) => (
                 <li key={p.name}>
                   <div className="h-full">
-                    <article className="glass flex h-full flex-col gap-4 rounded-[26px] p-6">
+                    <article className="flex h-full flex-col gap-3">
                       <div>
                         <h3 className="display-s">{p.name}</h3>
                         {p.product && <p className="mt-2 text-[16px] text-muted">{p.product}</p>}

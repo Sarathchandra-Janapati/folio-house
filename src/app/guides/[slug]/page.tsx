@@ -45,7 +45,7 @@ export default async function GuidePage({ params }: Props) {
       {g.photo && (
         <figure className="mt-10 max-w-[900px]">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={src(1200)} srcSet={`${src(600)} 600w, ${src(1200)} 1200w, ${src(1800)} 1800w`} sizes="(max-width: 948px) 100vw, 900px" width={1200} height={800} alt={g.photo.alt} className="block h-auto w-full rounded-[26px]" />
+          <img src={src(1200)} srcSet={`${src(600)} 600w, ${src(1200)} 1200w, ${src(1800)} 1800w`} sizes="(max-width: 948px) 100vw, 900px" width={1200} height={800} alt={g.photo.alt} className="block h-auto w-full rounded-[var(--r)]" />
           <figcaption className="muted mt-3 text-[16px]">
             Photo by {g.photo.by} on {g.photo.page ? <a href={g.photo.page} target="_blank" rel="noopener" className="ulink">Unsplash</a> : "Unsplash"}. For illustration, not the product linked below.
           </figcaption>
@@ -53,10 +53,10 @@ export default async function GuidePage({ params }: Props) {
       )}
 
       <div className="mt-[clamp(40px,6vw,72px)] grid max-w-[900px] gap-14">
-        <section className="glass grid grid-cols-1 gap-4 rounded-[26px] p-7">
-          <p className="label">Our simple advice</p>
+        <section className="grid grid-cols-1 gap-4 rounded-[var(--r)] bg-[var(--haldi)] p-6 md:p-9">
+          <p className="text-[17px] font-semibold">Our simple advice</p>
           <h2 className="display-s">{g.top.title}</h2>
-          {g.top.p.product && <p className="text-[16px] text-muted">{g.top.p.product}</p>}
+          {g.top.p.product && <p className="text-[17px]">{g.top.p.product}</p>}
           <p>{g.top.body}</p>
           <BuyLink p={g.top.p} />
         </section>

@@ -50,10 +50,10 @@ export default async function DisciplinePage({ params }: { params: Promise<{ slu
         <ul className="grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-4">
           {DISCIPLINES.filter((x) => x.slug !== d.slug).slice(0, 4).map((x) => (
             <li key={x.slug}>
-              <Link href={`/disciplines/${x.slug}/`} className="block overflow-hidden rounded-[22px] bg-[#1b1b1e] ring-1 ring-white/15 hover:ring-[#e9cf9f]">
+              <Link href={`/disciplines/${x.slug}/`} className="group block">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={shot(GALLERY[x.slug][0].id, 600, 450)} width={600} height={450} alt="" loading="lazy" className="block h-auto w-full" />
-                <span className="block p-4 text-[19px] font-semibold leading-tight">{PLAIN[x.slug].name}</span>
+                <img src={shot(GALLERY[x.slug][0].id, 600, 450)} width={600} height={450} alt="" loading="lazy" className="block h-auto w-full rounded-[var(--r)] bg-[var(--raised)]" />
+                <span className="block pb-3 pt-2.5 text-[22px] font-bold leading-tight group-hover:text-accent">{PLAIN[x.slug].name}</span>
               </Link>
             </li>
           ))}

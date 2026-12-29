@@ -36,17 +36,17 @@ export default function PicksPage() {
         <ul className="grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-4">
           {DISCIPLINES.map((d) => (
             <li key={d.slug}>
-              <Link href={`/disciplines/${d.slug}/`} className="block overflow-hidden rounded-[22px] bg-[#1b1b1e] ring-1 ring-white/15 hover:ring-[#e9cf9f]">
+              <Link href={`/disciplines/${d.slug}/`} className="group block">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={shot(GALLERY[d.slug][0].id, 600, 450)} width={600} height={450} alt="" loading="lazy" className="block h-auto w-full" />
-                <span className="block p-4 text-[19px] font-semibold leading-tight">{PLAIN[d.slug].name}</span>
+                <img src={shot(GALLERY[d.slug][0].id, 600, 450)} width={600} height={450} alt="" loading="lazy" className="block h-auto w-full rounded-[var(--r)] bg-[var(--raised)]" />
+                <span className="block pb-3 pt-2.5 text-[22px] font-bold leading-tight group-hover:text-accent">{PLAIN[d.slug].name}</span>
               </Link>
             </li>
           ))}
         </ul>
       </section>
 
-      <section className="mt-16 flex flex-col items-start gap-4 rounded-[22px] bg-[#1b1b1e] p-6 ring-1 ring-white/15 md:p-8">
+      <section className="mt-16 flex flex-col items-start gap-4 rounded-[var(--r)] bg-[var(--haldi)] p-6 md:p-10">
         <h2 className="display-m">Shopping list</h2>
         <p className="text-[18px]">Want to buy something for every day? See what to buy, why, and what to check first.</p>
         <Link href="/shopping-list/" className="btn btn-primary max-w-full whitespace-normal">Open the shopping list →</Link>

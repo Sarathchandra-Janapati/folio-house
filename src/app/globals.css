@@ -1,13 +1,37 @@
 @import "tailwindcss";
 
-/* Folio House, night edition.
-   Concept: a gallery after hours. Warm black walls, work lit from within,
-   frosted-glass chrome that floats over it. Each discipline tints the room with its own glow.
-   Single deliberate dark look; every colour is set explicitly below. */
+/* Two looks.
+   The shop (default): white page, kumkum red to press, haldi yellow in solid blocks, indigo type set in Anek,
+   square corners, and a temple-border stripe borrowed from saree edges. No glows, glass or gradients.
+   .night: the dark designer showcase, scoped to its own pages by <Shell>. */
 :root {
-  --font-archivo: "Archivo Variable";
+  --font-archivo: "Anek Latin Variable";
   --font-plex-mono: "IBM Plex Mono";
-
+  --paper: #ffffff;
+  --paper-2: #f3f3f8;
+  --surface: #f3f3f8;
+  --surface-strong: #e7e7f0;
+  --raised: #ececf2;
+  --ink: #1d1a4b;            /* indigo */
+  --muted: #55527a;
+  --faint: #6a6789;
+  --line: #d3d2e0;
+  --line-strong: #1d1a4b;
+  --accent: #b5122c;         /* kumkum */
+  --accent-ink: #ffffff;
+  --accent-soft: rgba(181, 18, 44, 0.14);
+  --haldi: #ffc21a;
+  --lede: #35325f;
+  --r: 3px;
+  --btn-r: 4px;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --gutter: clamp(16px, 4vw, 48px);
+  color-scheme: light;
+}
+.night {
+  --font-archivo: "Archivo Variable";
   --paper: #0b0b0c;          /* page */
   --paper-2: #121214;        /* raised section */
   --surface: rgba(255, 255, 255, 0.055);  /* glass fill */
@@ -26,13 +50,13 @@
   --glow-3: #55663f;
   --scrim: rgba(5, 5, 6, 0.6);
   --shadow: 0 1px 1px rgba(0, 0, 0, 0.3), 0 24px 60px -24px rgba(0, 0, 0, 0.8);
-
-  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
-  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
-  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
   --r: 18px;
-  --gutter: clamp(16px, 4vw, 48px);
   color-scheme: dark;
+  --lede: #dcd7cc;
+  --btn-r: 999px;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-archivo), "Helvetica Neue", Arial, sans-serif;
 }
 
 @theme inline {
@@ -83,7 +107,7 @@ img, svg, video { max-width: 100%; }
 .display-m { font-stretch: 115%; font-weight: 700; font-size: clamp(27px, 3vw, 40px); line-height: 1.12; letter-spacing: -0.02em; }
 .display-s { font-stretch: 110%; font-weight: 650; font-size: 23px; line-height: 1.25; letter-spacing: -0.01em; }
 .narrow { font-stretch: 62%; font-weight: 300; letter-spacing: -0.02em; }
-.lede { font-size: clamp(19px, 1.5vw, 22px); color: #dcd7cc; max-width: 54ch; line-height: 1.6; }
+.lede { font-size: clamp(19px, 1.5vw, 22px); color: var(--lede); max-width: 54ch; line-height: 1.6; }
 .text-gradient {
   background: linear-gradient(100deg, #f6e7c8 0%, #e9cf9f 30%, #c9a4ff 62%, #8fb3da 100%);
   -webkit-background-clip: text; background-clip: text; color: transparent;
@@ -122,7 +146,7 @@ img, svg, video { max-width: 100%; }
 .btn {
   appearance: none; border: 0; cursor: pointer;
   font: 600 18px/1.2 var(--font-archivo), sans-serif; font-stretch: 108%;
-  padding: 15px 22px; border-radius: 999px;
+  padding: 15px 22px; border-radius: var(--btn-r);
   display: inline-flex; align-items: center; justify-content: center; gap: 10px; white-space: nowrap;
   transition: transform 160ms var(--ease-out), background-color 200ms ease, color 200ms ease, box-shadow 200ms ease;
 }
@@ -140,7 +164,7 @@ img, svg, video { max-width: 100%; }
 
 .chip {
   appearance: none; cursor: pointer; border: 0;
-  font: 500 17px var(--font-archivo), sans-serif; padding: 9px 16px; min-height: 44px; border-radius: 999px;
+  font: 500 17px var(--font-archivo), sans-serif; padding: 9px 16px; min-height: 44px; border-radius: var(--btn-r);
   background: rgba(255,255,255,0.04); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line);
   backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
   transition: transform 160ms var(--ease-out), box-shadow 200ms ease, background-color 200ms ease, color 200ms ease;
@@ -149,6 +173,21 @@ img, svg, video { max-width: 100%; }
 .chip:active { transform: scale(0.96); }
 .chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); box-shadow: none; }
 @media (hover: hover) and (pointer: fine) { .chip:hover { box-shadow: inset 0 0 0 1px var(--line-strong); background: rgba(255,255,255,0.08); } }
+
+/* Shop versions of the shared pieces: flat colour, plain outlines. */
+.shop :not(.night *).display-l, .shop :not(.night *).display-m, .shop :not(.night *).display-s { font-stretch: 100%; letter-spacing: -0.012em; }
+.shop :not(.night *).display-l { font-weight: 700; font-size: clamp(38px, 5vw, 66px); line-height: 1.02; }
+.shop :not(.night *).display-m { font-weight: 700; font-size: clamp(30px, 3.2vw, 42px); line-height: 1.08; }
+.shop :not(.night *).display-s { font-weight: 650; font-size: 25px; line-height: 1.2; }
+.shop :not(.night *).btn { font-stretch: 100%; padding-top: 16px; padding-bottom: 14px; }
+.shop :not(.night *).btn-ghost, .shop :not(.night *).chip { background: #fff; box-shadow: inset 0 0 0 1.5px var(--ink); backdrop-filter: none; -webkit-backdrop-filter: none; }
+.shop :not(.night *).btn-primary { background: var(--ink); color: #fff; }
+@media (hover: hover) and (pointer: fine) {
+  .shop :not(.night *).chip:hover, .shop :not(.night *).btn-ghost:hover { background: var(--haldi); }
+  .shop :not(.night *).btn-primary:hover { background: var(--accent); }
+  .shop :not(.night *).btn-accent:hover { background: #8f0c21; }
+}
+.temple { height: 14px; background: conic-gradient(from 135deg at 50% 0, var(--accent) 90deg, transparent 0) 0 0 / 28px 14px repeat-x, var(--haldi); }
 
 /* Media frames */
 .art-frame { display: block; border-radius: var(--r); overflow: hidden; background: var(--raised); box-shadow: inset 0 0 0 1px var(--line); position: relative; }
@@ -232,7 +271,7 @@ img, svg, video { max-width: 100%; }
 }
 
 /* Discipline pages tint the glow and accent. */
-.disc-accent { --accent: var(--accent-d); --accent-ink: #111; --accent-soft: color-mix(in srgb, var(--accent-d) 18%, transparent); }
+.night .disc-accent { --accent: var(--accent-d); --accent-ink: #111; --accent-soft: color-mix(in srgb, var(--accent-d) 18%, transparent); }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-property: opacity, color, background-color, box-shadow, border-color !important; }

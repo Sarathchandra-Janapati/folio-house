@@ -15,7 +15,7 @@ export function LookGrid({ group }: { group: LookGroup }) {
         {group.looks.map((x) => (
           <li key={x.id} className="flex min-w-0 flex-col gap-2">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={shot(x.id, 640, 800)} width={640} height={800} alt={x.alt} loading="lazy" className="block h-auto w-full rounded-[20px] bg-[#141416]" />
+            <img src={shot(x.id, 640, 800)} width={640} height={800} alt={x.alt} loading="lazy" className="block h-auto w-full rounded-[var(--r)] bg-[var(--raised)]" />
             <h3 className="mt-2 text-[20px] font-semibold leading-snug">{x.title}</h3>
             {x.p.product && <p className="text-[16px] text-muted">{x.p.product}</p>}
             <p className="text-[17px]">{x.note}</p>

@@ -13,7 +13,7 @@ export function QuickShop({ slug }: { slug: string }) {
           <h3 className="text-[19px] font-semibold">{g}</h3>
           <ul className="mt-2">
             {items.filter((x) => x.group === g).map((x) => (
-              <li key={x.url} className="flex flex-col gap-3 border-t border-white/10 py-4 sm:flex-row sm:items-center sm:justify-between">
+              <li key={x.url} className="flex flex-col gap-3 border-t border-[var(--line)] py-4 sm:flex-row sm:items-center sm:justify-between">
                 <div className="min-w-0">
                   <p className="font-medium">{x.name}</p>
                   <p className="muted text-[17px]">{x.note}</p>

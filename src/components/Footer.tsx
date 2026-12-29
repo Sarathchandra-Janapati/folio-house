@@ -5,12 +5,13 @@ import { DISCLOSURE } from "@/lib/picks";
 
 export function Footer() {
   return (
-    <footer className="relative z-10 mt-32 overflow-hidden border-t" style={{ borderColor: "var(--line)" }}>
+    <footer className="relative z-10 bg-ink text-white">
+      <div aria-hidden className="temple" />
       <div className="wrap grid grid-cols-1 gap-10 py-14 text-[18px] md:grid-cols-3">
         <div className="grid content-start gap-3">
-          <p className="text-[22px] font-semibold">Folio House</p>
-          <p className="text-muted">Simple ideas for clothes, jewellery and home. You buy on Amazon, not here.</p>
-          <p className="text-[16px] text-muted">{DISCLOSURE} Photos: Unsplash. Videos: Pexels. Designers and projects in the showcase are made-up samples.</p>
+          <p className="text-[26px] font-bold">Folio House</p>
+          <p className="text-white/80">Simple ideas for clothes, jewellery and home. You buy on Amazon, not here.</p>
+          <p className="text-[16px] text-white/80">{DISCLOSURE} Photos: Unsplash. Videos: Pexels. Designers and projects in the showcase are made-up samples.</p>
         </div>
         <div>
           <p className="mb-2 text-[20px] font-semibold">Topics</p>
@@ -28,9 +29,6 @@ export function Footer() {
           </ul>
         </div>
       </div>
-      <p aria-hidden className="pointer-events-none -mb-[0.18em] select-none whitespace-nowrap text-center text-[12.6vw] font-[780] leading-none tracking-[-0.06em] text-gradient opacity-[0.16]" style={{ fontStretch: "125%" }}>
-        Folio House
-      </p>
     </footer>
   );
 }

@@ -21,24 +21,24 @@ export function FindBox() {
   const hits = on ? all.filter((x) => words.every((w) => starts(x.words, w))).sort((a, b) => inName(b) - inName(a)) : [];
   return (
     <div>
-      <form role="search" onSubmit={(e) => e.preventDefault()} className="flex items-center gap-2 rounded-2xl bg-white px-4 text-[#141210]">
+      <form role="search" onSubmit={(e) => e.preventDefault()} className="flex items-center gap-2 rounded-[var(--r)] bg-white px-4 text-ink ring-2 ring-[var(--ink)]">
         <MagnifyingGlass size={24} className="flex-none" aria-hidden />
-        <input type="search" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Search for something to buy" placeholder="Example: saree" className="min-w-0 flex-1 bg-transparent py-4 text-[20px] text-[#141210] outline-none placeholder:text-[#5e594f]" />
+        <input type="search" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Search for something to buy" placeholder="Example: saree" className="min-w-0 flex-1 bg-transparent py-4 text-[20px] text-ink outline-none placeholder:text-muted" />
       </form>
       <div className="mt-3 flex flex-wrap items-center gap-2">
-        <span className="text-[16px] text-muted">Try:</span>
+        <span className="text-[17px]">Try:</span>
         {TRY.map((t) => <button key={t} type="button" onClick={() => setQ(t)} className="chip">{t}</button>)}
       </div>
       <div aria-live="polite">
         {on && (
-          <div className="mt-5 rounded-2xl bg-[#1b1b1e] p-4 ring-1 ring-white/15 md:p-6">
+          <div className="mt-5 rounded-[var(--r)] bg-white p-4 text-ink ring-2 ring-[var(--ink)] md:p-6">
             <p className="text-[18px] font-semibold">{hits.length + hitT.length === 0 ? `Nothing found for “${q}”. Try one simple word, or search on Amazon.` : `Found for “${q}”`}</p>
             {hitT.map((t) => (
-              <Link key={t.slug} href={`/guides/${t.slug}/`} className="mt-3 block rounded-xl bg-white/10 p-4 text-[18px] font-semibold">See all ideas: {t.name} →</Link>
+              <Link key={t.slug} href={`/guides/${t.slug}/`} className="mt-3 block rounded-[var(--r)] bg-[var(--haldi)] p-4 text-[18px] font-semibold">See all ideas: {t.name} →</Link>
             ))}
             <ul className="mt-2">
               {hits.slice(0, 8).map((x) => (
-                <li key={x.href} className="flex flex-col gap-3 border-t border-white/15 py-4 first:border-t-0 sm:flex-row sm:items-center sm:justify-between">
+                <li key={x.href} className="flex flex-col gap-3 border-t border-[var(--line)] py-4 first:border-t-0 sm:flex-row sm:items-center sm:justify-between">
                   <span className="min-w-0"><span className="block text-[18px] font-medium">{x.name}</span><span className="block text-[16px] text-muted">{x.where}</span></span>
                   <a href={x.href} target="_blank" rel="sponsored nofollow noopener" aria-label={`${x.name}, opens Amazon in a new tab, paid link`} className="btn btn-accent btn-sm w-fit max-w-full whitespace-normal sm:flex-none">{x.exact ? "See this on Amazon" : "See similar on Amazon"} <ArrowUpRight size={16} weight="bold" /></a>
                 </li>

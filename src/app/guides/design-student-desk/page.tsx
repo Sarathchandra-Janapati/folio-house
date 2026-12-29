@@ -45,7 +45,7 @@ export default function DeskGuide() {
           width={1200}
           height={800}
           alt="Open sketchbook with ink drawings beside fineliner pens, a steel ruler and a green cutting mat"
-          className="block h-auto w-full rounded-[26px]"
+          className="block h-auto w-full rounded-[var(--r)]"
         />
         <figcaption className="muted mt-3 text-[16px]">
           Photo by Charles Etoroma on <a href="https://unsplash.com/photos/text--2OX6WHRXSg" target="_blank" rel="noopener" className="ulink">Unsplash</a>
@@ -53,8 +53,8 @@ export default function DeskGuide() {
       </figure>
 
       <div className="mt-[clamp(40px,6vw,72px)] grid max-w-[900px] gap-14">
-        <section className="glass grid gap-4 rounded-[26px] p-7">
-          <p className="label">If you buy one thing</p>
+        <section className="grid gap-4 rounded-[var(--r)] bg-[var(--haldi)] p-6 md:p-9">
+          <p className="text-[17px] font-semibold">If you buy one thing</p>
           <h2 className="display-s">A 120 gsm dot grid sketchbook</h2>
           <p>It works for notes, wireframes, floor plans and sketches, so you will use it whatever you specialise in.</p>
           <Buy p={pick("Dot grid sketchbook")} />
