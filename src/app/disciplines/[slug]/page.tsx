@@ -1,13 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "@phosphor-icons/react/ssr";
-import { DISCIPLINES, getDiscipline, worksByDiscipline } from "@/lib/data";
-import { photoFor, videoFor } from "@/lib/media";
+import { DISCIPLINES, getDiscipline } from "@/lib/data";
+import { DISCLOSURE } from "@/lib/picks";
 import { GALLERY, LINKS, shot } from "@/lib/gallery";
 import { Gallery } from "@/components/Gallery";
 import { PLAIN } from "@/lib/topics";
 import { GuideList } from "@/components/GuideList";
-import { BgVideo } from "@/components/BgVideo";
 
 export function generateStaticParams() {
   return DISCIPLINES.map((d) => ({ slug: d.slug }));
@@ -22,27 +21,17 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function DisciplinePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const d = getDiscipline(slug);
-  const works = worksByDiscipline(slug);
 
   return (
     <div className="disc-accent" style={{ ["--accent-l" as string]: d.accent, ["--accent-d" as string]: d.accentDark }}>
-      <section className="relative overflow-hidden">
-        <BgVideo src={videoFor(d.slug)} poster={photoFor(works[0].id, 1600) ?? undefined} className="opacity-60" />
-        <div className="absolute inset-0" style={{ background: "linear-gradient(180deg, rgba(11,11,12,0.35), rgba(11,11,12,0.92))" }} />
-        <div className="wrap relative flex min-h-[380px] flex-col justify-end pb-10 pt-16">
-          <p className="mb-auto"><Link href="/picks/" className="inline-flex min-h-11 items-center text-[18px] underline underline-offset-4">← All topics</Link></p>
-          <h1 className="display-xl">{PLAIN[d.slug].name}</h1>
-          <p className="lede mt-4">{PLAIN[d.slug].line}</p>
-        </div>
+      <section className="wrap pt-[clamp(20px,3vw,40px)]">
+        <p><Link href="/picks/" className="inline-flex min-h-11 items-center text-[18px] underline underline-offset-4">← All topics</Link></p>
+        <h1 className="display-l mt-3">{PLAIN[d.slug].name}</h1>
+        <p className="lede mt-3">Like something in a photo? Press its name to see similar ones on Amazon.</p>
+        <p className="mt-3 text-[16px] text-muted">{DISCLOSURE} Photos are for ideas, so the product will look different.</p>
       </section>
 
-      <section id="explore" className="wrap scroll-mt-24 pt-[clamp(56px,8vw,112px)]">
-        <div className="mb-10 flex flex-wrap items-end justify-between gap-4">
-          <div>
-                        <h2 className="display-l">Photos</h2>
-          </div>
-          <p className="muted max-w-[40ch]">Press a photo to make it bigger. Photos are from Unsplash.</p>
-        </div>
+      <section id="explore" aria-label="Photos" className="wrap scroll-mt-24 pt-8">
         <Gallery shots={GALLERY[d.slug]} />
       </section>
 

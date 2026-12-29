@@ -1,6 +1,8 @@
 import { GUIDE_INDEX } from "./guides";
 import { CLIPS } from "./clips";
 import { LOOKS, QUICK_SHOP } from "./looks";
+import { GALLERY } from "./gallery";
+import { PHOTO_ITEMS } from "./photo-items";
 import { PICKS, amazonUrl } from "./picks";
 
 // Plain names for every guide, grouped the way a visitor thinks about them.
@@ -70,5 +72,8 @@ export function searchIndex(): Found[] {
       add({ name: p.name, where: topicName(slug), href: amazonUrl(p), words: `${p.name} ${p.query}`.toLowerCase(), exact: false });
   for (const g of PICKS) for (const p of g.picks)
     add({ name: p.product ?? p.name, where: g.title, href: amazonUrl(p), words: `${p.name} ${p.query} ${p.product ?? ""} ${g.title}`.toLowerCase(), exact: !!p.url });
+  for (const [slug, shots] of Object.entries(GALLERY))
+    for (const x of shots) for (const p of PHOTO_ITEMS[x.id] ?? [])
+      add({ name: p.name, where: `Photos: ${PLAIN[slug].name}`, href: amazonUrl(p), words: `${p.name} ${p.query} ${PLAIN[slug].name}`.toLowerCase(), exact: false });
   return out;
 }

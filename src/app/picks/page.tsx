@@ -31,8 +31,8 @@ export default function PicksPage() {
       ))}
 
       <section aria-labelledby="photos-title" className="pt-14">
-        <h2 id="photos-title" className="display-m">Just want to look at photos?</h2>
-        <p className="muted mb-6 mt-2">Sixteen photos in each one.</p>
+        <h2 id="photos-title" className="display-m">Shop from photos</h2>
+        <p className="muted mb-6 mt-2">See a photo you like, then press the name of the thing you want.</p>
         <ul className="grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-4">
           {DISCIPLINES.map((d) => (
             <li key={d.slug}>

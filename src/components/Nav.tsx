@@ -32,16 +32,16 @@ export function Nav() {
           <span aria-hidden className="relative h-7 w-7 overflow-hidden rounded-[8px] bg-ink"><span className="absolute inset-y-0 right-0 w-1/2" style={{ background: "linear-gradient(180deg,#e9cf9f,#c9a4ff)" }} /></span>
           Folio House
         </Link>
-        <nav aria-label="Main" className="ml-auto hidden items-center gap-1 text-[17px] lg:flex">
-          {LINKS.map(([h, t]) => <Link key={h} href={h} className="rounded-full px-2.5 py-3 hover:bg-white/10">{t}</Link>)}
+        <nav aria-label="Main" className="ml-auto hidden items-center gap-1 text-[17px] min-[1200px]:flex">
+          {LINKS.map(([h, t]) => <Link key={h} href={h} className="whitespace-nowrap rounded-full px-2.5 py-3 hover:bg-white/10">{t}</Link>)}
         </nav>
-        <div className="hidden lg:block"><TextSize /></div>
-        <button type="button" aria-expanded={open} aria-controls="menu" onClick={() => setOpen((v) => !v)} className="ml-auto inline-flex min-h-12 items-center gap-2 rounded-full bg-[#e9cf9f] px-5 text-[18px] font-semibold text-[#141210] lg:hidden">
+        <div className="hidden min-[1200px]:block"><TextSize /></div>
+        <button type="button" aria-expanded={open} aria-controls="menu" onClick={() => setOpen((v) => !v)} className="ml-auto inline-flex min-h-12 items-center gap-2 rounded-full bg-[#e9cf9f] px-5 text-[18px] font-semibold text-[#141210] min-[1200px]:hidden">
           {open ? <X size={20} weight="bold" aria-hidden /> : <List size={22} weight="bold" aria-hidden />}{open ? "Close" : "Menu"}
         </button>
       </div>
       {open && (
-        <nav id="menu" aria-label="Menu" className="max-h-[calc(100dvh-72px)] overflow-y-auto border-t border-white/15 bg-[#0b0b0c] pb-6 lg:hidden">
+        <nav id="menu" aria-label="Menu" className="max-h-[calc(100dvh-72px)] overflow-y-auto border-t border-white/15 bg-[#0b0b0c] pb-6 min-[1200px]:hidden">
           <ul className="wrap">
             {([["/", "First page"], ...LINKS] as const).map(([h, t]) => (
               <li key={h} className="border-b border-white/15"><Link href={h} onClick={() => setOpen(false)} className="flex min-h-[60px] items-center justify-between text-[21px] font-semibold">{t}<span aria-hidden>→</span></Link></li>
