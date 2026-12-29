@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { ArrowUpRight } from "@phosphor-icons/react/ssr";
 import { DISCLOSURE, PICKS, amazonUrl } from "@/lib/picks";
 import { Reveal } from "@/components/Reveal";
@@ -26,6 +27,11 @@ export default function PicksPage() {
       <nav aria-label="Pick categories" className="mt-10 flex flex-wrap gap-2">
         {PICKS.map((g) => <a key={g.slug} href={`#${g.slug}`} className="chip">{g.title}</a>)}
       </nav>
+
+      <Link href="/guides/design-student-desk/" className="glass mt-8 flex flex-wrap items-center justify-between gap-4 rounded-[26px] p-6">
+        <span><span className="label block">New guide</span><span className="display-s mt-2 block">Desk setup for design students: what to buy first</span></span>
+        <span className="btn btn-primary btn-sm">Read the guide</span>
+      </Link>
 
       {PICKS.map((g) => (
         <section key={g.slug} id={g.slug} aria-labelledby={`${g.slug}-title`} className="scroll-mt-24 pt-[clamp(48px,7vw,88px)]">
