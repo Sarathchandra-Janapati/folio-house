@@ -42,7 +42,7 @@ export default async function GuidePage({ params }: Props) {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={src(1200)} srcSet={`${src(600)} 600w, ${src(1200)} 1200w, ${src(1800)} 1800w`} sizes="(max-width: 948px) 100vw, 900px" width={1200} height={800} alt={g.photo.alt} className="block h-auto w-full rounded-[26px]" />
           <figcaption className="muted mt-3 text-[13px]">
-            Photo by {g.photo.by} on {g.photo.page ? <a href={g.photo.page} target="_blank" rel="noopener" className="ulink">Unsplash</a> : "Unsplash"}
+            Photo by {g.photo.by} on {g.photo.page ? <a href={g.photo.page} target="_blank" rel="noopener" className="ulink">Unsplash</a> : "Unsplash"}. For illustration, not the product linked below.
           </figcaption>
         </figure>
       )}

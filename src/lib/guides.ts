@@ -49,6 +49,7 @@ export const GUIDES: Guide[] = [
     title: "How to check 925 silver before you buy",
     desc: "What 925 means, how BIS hallmarking and the HUID code work for silver in India, and how to stop silver tarnishing.",
     lede: "A 925 stamp is a claim by the maker. A BIS hallmark with a HUID code is something you can look up.",
+    photo: { id: "photo-1588444650733-d0767b753fc8", alt: "Pair of round stud earrings set with clear stones", by: "Sabrianna", page: "https://unsplash.com/photos/silver-and-diamond-studded-ring-Lqfqsij4EvQ" },
     top: { title: "Simple 925 studs", body: "Small, wearable daily and a sensible first piece while you find out what your skin and style like.", p: pick("Sterling silver studs") },
     steps: [
       { title: "Know what 925 means", body: "It means 92.5% silver. The rest is another metal, usually copper, added for strength. Pure silver is too soft for most daily jewellery." },
