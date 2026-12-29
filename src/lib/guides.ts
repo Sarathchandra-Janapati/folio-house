@@ -11,6 +11,24 @@ const find = (name: string, query: string): Pick => ({ name, query, why: "", che
 
 export const GUIDES: Guide[] = [
   {
+    slug: "small-home-decor-ideas", topic: "Home", pin: "pin-19-home-ideas",
+    title: "Home decor ideas for Indian flats: 35 small changes",
+    desc: "35 home decor ideas with photos for Indian flats: warm lamps, cushions, balcony seating, wall frames, plants, vases and Indian craft, with links to shop.",
+    lede: "You don't need to renovate. Change the light, add some texture and give one nice object space.",
+    photo: { id: "photo-1721510275545-5e5163f17bf0", alt: "Sofa with striped and woven cushions, a knitted throw and a lit candle", by: "ry ." },
+    top: { title: "One warm lamp", body: "If you only buy one thing, make it a lamp for the darkest corner of the room you use most.", p: find("Warm bedside lamp", "ceramic table lamp fabric shade warm light bedroom") },
+    steps: [
+      { title: "1. Fix the light", body: "Add one or two lamps at different heights and use the ceiling light less in the evening." },
+      { title: "2. Add texture", body: "Two cushions and a throw on a plain sofa. Keep to three colours." },
+      { title: "3. Fill one wall, not four", body: "A row of three prints or a small grid of frames. Leave the other walls calm." },
+      { title: "4. Finish with something living", body: "A plant near a window, or a few stems in a vase." },
+    ],
+    notes: [
+      { title: "Renting?", body: ["Ask before you drill. Leaning frames, floor lamps and plant stands need no holes."] },
+      { title: "Check before you pay", body: ["Read the size in centimetres and compare it with something at home. Photos often make small items look big. See if the bulb or cushion filling is included."] },
+    ],
+  },
+  {
     slug: "sankranti-outfits", topic: "Festive", pin: "pin-15-sankranti",
     title: "What to wear for Sankranti and Pongal: 47 festive ideas",
     desc: "47 Sankranti and Pongal ideas with photos: sarees, half sarees, kurta sets, jhumkas, bangles, juttis and men's kurtas, plus fabrics that stay comfortable.",

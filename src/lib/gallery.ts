@@ -89,10 +89,10 @@ export const GALLERY: Record<string, Shot[]> = {
 export const LINKS: Record<string, { picks: string; guides: string[] }> = {
   "sustainable-fashion": { picks: "fashion", guides: ["indian-fashion-trends-2027", "sankranti-outfits", "linen-vs-cotton-summer"] },
   footwear: { picks: "footwear", guides: ["first-leather-shoes"] },
-  "interior-design": { picks: "decor", guides: ["home-decor-trends-2027", "light-a-rented-flat", "measure-before-buying-furniture"] },
+  "interior-design": { picks: "decor", guides: ["small-home-decor-ideas", "home-decor-trends-2027", "light-a-rented-flat", "measure-before-buying-furniture"] },
   architecture: { picks: "architecture", guides: ["architecture-student-kit", "design-student-desk"] },
   jewellery: { picks: "jewellery", guides: ["how-to-check-925-silver"] },
-  furniture: { picks: "furniture", guides: ["measure-before-buying-furniture", "home-decor-trends-2027"] },
+  furniture: { picks: "furniture", guides: ["measure-before-buying-furniture", "small-home-decor-ideas", "home-decor-trends-2027"] },
   ceramics: { picks: "ceramics", guides: ["buying-handmade-mugs"] },
   textiles: { picks: "textiles", guides: ["handloom-or-powerloom", "linen-vs-cotton-summer"] },
 };

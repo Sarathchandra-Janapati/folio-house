@@ -23,7 +23,7 @@ export function LookGrid({ group }: { group: LookGroup }) {
           </li>
         ))}
       </ul>
-      <div className="mt-6"><StoreLinks q={group.search} /></div>
+      {group.search && <div className="mt-6"><StoreLinks q={group.search} /></div>}
     </section>
   );
 }

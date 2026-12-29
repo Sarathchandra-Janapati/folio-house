@@ -79,7 +79,7 @@ export default function Home() {
           </div>
           <Link href="/picks/" className="btn btn-ghost" data-cursor="">All guides and picks <ArrowRight size={14} className="arrow" /></Link>
         </div>
-        <GuideList only={["sankranti-outfits", "indian-fashion-trends-2027", "home-decor-trends-2027"]} />
+        <GuideList only={["small-home-decor-ideas", "sankranti-outfits", "indian-fashion-trends-2027"]} />
       </section>
 
       {/* How it works */}

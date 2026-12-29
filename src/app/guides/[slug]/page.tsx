@@ -37,7 +37,7 @@ export default async function GuidePage({ params }: Props) {
         <p className="label"><Link href="/picks/" className="ulink">Design picks</Link> / {g.topic}</p>
         <h1 className="display-l">{g.title}</h1>
         <p className="lede">{g.lede}</p>
-        <p className="muted text-[13px]">{DISCLOSURE}{LOOKS[g.slug] && " Links to other stores earn nothing."}</p>
+        <p className="muted text-[13px]">{DISCLOSURE}{LOOKS[g.slug]?.some((x) => x.search) && " Links to other stores earn nothing."}</p>
       </header>
 
       {g.photo && (

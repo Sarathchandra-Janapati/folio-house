@@ -2,7 +2,7 @@ import type { Pick } from "./picks";
 
 // Shoppable looks for a guide. Photos are inspiration (Unsplash License), not the linked products.
 export type Look = { id: string; by: string; alt: string; title: string; note: string; p: Pick };
-export type LookGroup = { title: string; search: string; intro: string; looks: Look[] };
+export type LookGroup = { title: string; search?: string; intro: string; looks: Look[] };
 
 export const LOOKS: Record<string, LookGroup[]> = {
   "sankranti-outfits": [
@@ -103,6 +103,85 @@ export const LOOKS: Record<string, LookGroup[]> = {
       ],
     },
   ],
+  "small-home-decor-ideas": [
+    {
+      title: "Lamps",
+      intro: "Start here. Warm light changes a room faster than paint. Look for bulbs marked 2700K to 3000K.",
+      looks: [
+        { id: "1685735852762-e1325a20da68", by: "Amirhosain Gazor", alt: "Round based lamp with a pleated shade glowing in a dark room", title: "Pleated shade", note: "Softens the light and looks good even when it's off.", p: { name: "Pleated shade", query: "pleated shade ceramic table lamp", why: "", check: "" } },
+        { id: "1795254900820-ff4f6412f155", by: "De An Sun", alt: "White shaded lamp on a bedside table in sunlight", title: "Slim bedside lamp", note: "A thin base leaves room for a phone, a book and water.", p: { name: "Slim bedside lamp", query: "slim bedside table lamp fabric shade", why: "", check: "" } },
+        { id: "1618941027499-790b098c04b3", by: "Tina Witherspoon", alt: "White lamp on a wooden chest beside a bed", title: "White lamp on wood", note: "White and wood go with every wall colour.", p: { name: "White lamp on wood", query: "white ceramic table lamp", url: "https://www.amazon.in/dp/B07GB35L66", product: "Homesake white ceramic lamp, fabric shade", why: "", check: "" } },
+        { id: "1791017690804-78fc6e27a082", by: "Polina Kuzovkova", alt: "Small round lamp glowing on a wooden side table", title: "Small globe light", note: "For a shelf or corner that feels empty at night.", p: { name: "Small globe light", query: "small globe table lamp warm light", why: "", check: "" } },
+        { id: "1705834102217-b7823a688147", by: "Khanh Do", alt: "Low orange light beside a bed at night", title: "Low bedside glow", note: "Pick one that dims, so it works as a night light too.", p: { name: "Low bedside glow", query: "dimmable bedside lamp warm light", why: "", check: "" } },
+        { id: "1783035333709-5e96a9588896", by: "Jen Dries", alt: "Green pleated lampshade on a dark brass-look stand", title: "Coloured shade", note: "Change only the shade on a lamp you already own. Measure the fitting first.", p: { name: "Coloured shade", query: "coloured fabric lampshade table lamp", why: "", check: "" } },
+      ],
+    },
+    {
+      title: "Cushions and throws",
+      intro: "The easiest way to add colour without buying furniture. Covers often come without the inner cushion, so check.",
+      looks: [
+        { id: "1615800001964-5afd0ae8e49a", by: "Julia", alt: "Low pale sofa with red, yellow and green cushions", title: "Mixed bright colours", note: "Three or four strong colours look best on a plain sofa.", p: { name: "Mixed bright colours", query: "multicolour cotton cushion covers set of 5", url: "https://www.amazon.in/dp/B0CK1Y58L1", product: "Boho cotton cushion covers, set of 5, 16 inch", why: "", check: "" } },
+        { id: "1721510275545-5e5163f17bf0", by: "ry .", alt: "Sofa with striped and woven cushions, a knitted throw and a candle", title: "Stripes, weave and a throw", note: "Mix textures and keep the colours close together.", p: { name: "Stripes, weave and a throw", query: "woven textured cushion covers boho", why: "", check: "" } },
+        { id: "1768573264507-1d5cbe1f0023", by: "T", alt: "Olive armchair with a striped cream cushion and a pink cushion", title: "Two on an armchair", note: "One striped, one plain. That's enough for a single chair.", p: { name: "Two on an armchair", query: "striped cotton cushion cover cream", why: "", check: "" } },
+        { id: "1559235239-1090187395b9", by: "Krisztina Papp", alt: "Green spotted and dark grey cushions on a balcony seat", title: "Balcony cushions", note: "Choose washable covers and bring them in when it rains.", p: { name: "Balcony cushions", query: "washable outdoor cushion covers 16x16", why: "", check: "" } },
+        { id: "1509422007420-a57adf7b7fdf", by: "Stephanie Harvey", alt: "White patterned cushion on a brown leather sofa with a cup of coffee", title: "White on dark leather", note: "A light cushion lifts a dark sofa.", p: { name: "White on dark leather", query: "white tufted cushion cover 16x16", why: "", check: "" } },
+        { id: "1632928312386-90d200fd4b7b", by: "Fujiphilm", alt: "Grey-green sofa with two caramel cushions", title: "Caramel on grey", note: "A warm pair that suits a grey sofa.", p: { name: "Caramel on grey", query: "caramel tan cushion covers set of 2", why: "", check: "" } },
+      ],
+    },
+    {
+      title: "Balcony",
+      intro: "Measure first. Leave enough space to open the door and walk past.",
+      looks: [
+        { id: "1704717703819-54d30fdd58fa", by: "Khanh Do", alt: "Wooden counter and chairs along a balcony railing with trees behind", title: "Railing counter", note: "Uses the edge of a narrow balcony. Check it's fixed firmly and nothing can fall.", p: { name: "Railing counter", query: "balcony railing table foldable", why: "", check: "" } },
+        { id: "1790166624511-ac3c99e70154", by: "Ivett M", alt: "Two woven rocking chairs in front of an orange wall", title: "A pair of chairs", note: "Two matching chairs make it a place to sit and talk.", p: { name: "A pair of chairs", query: "balcony chairs set of 2 outdoor", why: "", check: "" } },
+        { id: "1766469196013-9c850003d32f", by: "Kailun Zhang", alt: "Cane armchair with a cushion among plants in sunlight", title: "Cane chair in the sun", note: "Natural cane lasts longer under cover. Look for weatherproof wicker if yours gets rain.", p: { name: "Cane chair in the sun", query: "cane rattan armchair balcony", why: "", check: "" } },
+        { id: "1725399103001-200ce2bb5350", by: "Rohit Tandon", alt: "Wooden armchair with a cushion on a leafy balcony", title: "One good wooden chair", note: "If space is tight, buy one comfortable chair instead of two small ones.", p: { name: "One good wooden chair", query: "wooden balcony chair with cushion", why: "", check: "" } },
+        { id: "1790916408449-95720b504c8d", by: "Siwawut Phoophinyo", alt: "Pale green bucket chair among potted plants", title: "One colour among plants", note: "A single bright chair, and let the plants do the rest.", p: { name: "One colour among plants", query: "green outdoor plastic chair modern", why: "", check: "" } },
+      ],
+    },
+    {
+      title: "Walls",
+      intro: "Lay the frames out on the floor before you make a single hole.",
+      looks: [
+        { id: "1787784492234-9063b22e2312", by: "Shiv Eshwath Aadhi", alt: "Three botanical prints lit from above over a wooden console", title: "Three prints in a row", note: "Works above a console, a bed or a sofa. Add a light above if you can.", p: { name: "Three prints in a row", query: "botanical framed wall art set of 3", url: "https://www.amazon.in/dp/B0HJB2WCHD", product: "Botanical leaf prints, set of 3 A4 frames", why: "", check: "" } },
+        { id: "1771287490586-356754be24dc", by: "Franco Debartolo", alt: "Six matching black frames in two rows above a pale sofa", title: "A neat grid", note: "Same frame, same size, same gap. It suits family photos.", p: { name: "A neat grid", query: "black photo frames set of 6 same size", why: "", check: "" } },
+        { id: "1763690792486-812722ffb455", by: "Anna Manson", alt: "Black frames of different sizes with a hanging plant", title: "A loose mix", note: "Different sizes in one frame colour keep it tidy.", p: { name: "A loose mix", query: "photo frames set mixed sizes black wall", url: "https://www.amazon.in/dp/B0B7NPG9NV", product: "SC Creatives minimalist framed art, set of 3", why: "", check: "" } },
+        { id: "1550535424-bf6a1352f2c8", by: "Rumman Amin", alt: "Two wooden framed plant photos standing on a white cabinet", title: "Lean, don't drill", note: "Good for rented flats. Stand frames on a shelf or cabinet.", p: { name: "Lean, don't drill", query: "wooden table top photo frames A4", why: "", check: "" } },
+        { id: "1764289411241-819454e96df9", by: "Thomas Avra", alt: "Woven basket on a wall holding dried flowers", title: "A basket on the wall", note: "Light enough for a small hook.", p: { name: "A basket on the wall", query: "wall hanging cane basket decor", why: "", check: "" } },
+      ],
+    },
+    {
+      title: "Plants and stands",
+      intro: "Check how much light the spot gets before you choose the plant.",
+      looks: [
+        { id: "1566204773863-cf63e6d4ab88", by: "Huy Phan", alt: "Snake plant, small pots on a bench and a black shelf in a white room", title: "Snake plant and a slim shelf", note: "Snake plants cope with low light and missed watering.", p: { name: "Snake plant and a slim shelf", query: "snake plant with pot indoor", why: "", check: "" } },
+        { id: "1601985705806-5b9a71f6004f", by: "Ceyda Çiftci", alt: "Potted plants grouped on wooden stools by a window", title: "Group them by a window", note: "Different heights look fuller than a straight line.", p: { name: "Group them by a window", query: "jute plant pot cover indoor", url: "https://www.amazon.in/dp/B08PNTDRWH", product: "Zoes Homeware jute rope pot cover, 12 inch", why: "", check: "" } },
+        { id: "1622673037864-696ef5f6a8a1", by: "Kadarius Seegars", alt: "Plants in patterned, turquoise and terracotta pots on a white stand", title: "Mix the pots", note: "Terracotta, one pattern and one bright glaze.", p: { name: "Mix the pots", query: "ceramic planters indoor set colourful", why: "", check: "" } },
+        { id: "1772795826879-211b42199a51", by: "Tatyana Rubleva", alt: "Small plants in grey pots on a wooden window shelf", title: "Window shelf", note: "Use trays under the pots to protect the wood.", p: { name: "Window shelf", query: "small ceramic pots with tray set succulent", why: "", check: "" } },
+        { id: "1607802065367-120dbcb2d919", by: "Ceyda Çiftci", alt: "Tall open shelves filled with potted plants", title: "A full plant shelf", note: "Put heavy pots at the bottom and fix the shelf to the wall.", p: { name: "A full plant shelf", query: "plant stand multi tier wooden indoor", why: "", check: "" } },
+      ],
+    },
+    {
+      title: "Vases",
+      intro: "One vase with a few stems is enough. Leave some empty space around it.",
+      looks: [
+        { id: "1776771719631-408c00b276bc", by: "Haberdoedas", alt: "Round dark vase with thin white blossom stems", title: "Dark and round", note: "Strong shape, so it works even without flowers.", p: { name: "Dark and round", query: "black ceramic round vase", url: "https://www.amazon.in/dp/B0BM4QW8SC", product: "Purezento rustic bud vases, set of 3", why: "", check: "" } },
+        { id: "1778641603096-2e82d2f77401", by: "Jason Leung", alt: "Small posy of white flowers on a round wooden table", title: "A small posy", note: "Low enough to see over at a dining table.", p: { name: "A small posy", query: "small flower vase dining table", why: "", check: "" } },
+        { id: "1782351079855-160271ff2427", by: "Adam Rasheed", alt: "Rough speckled clay pot on a wooden table", title: "Rough clay", note: "The uneven surface is the point. Check if it holds water.", p: { name: "Rough clay", query: "handmade rustic terracotta vase", why: "", check: "" } },
+        { id: "1792270530089-77d003404ed2", by: "DP Singh Bhullar", alt: "Tall white and black bottle vase", title: "Tall bottle shape", note: "For one branch or two long stems.", p: { name: "Tall bottle shape", query: "tall ceramic bottle vase white black", why: "", check: "" } },
+      ],
+    },
+    {
+      title: "Indian craft",
+      intro: "Pick one piece and give it space.",
+      looks: [
+        { id: "1627811373475-0b468b06d620", by: "Jithumon Abraham", alt: "Hanging terracotta bells against a blue background", title: "Terracotta bells", note: "Hang them where there's a breeze, away from heads.", p: { name: "Terracotta bells", query: "terracotta hanging bells wind chime handmade", why: "", check: "" } },
+        { id: "1774463932181-63ce7b524303", by: "Hofykz", alt: "Carved wooden elephant with white line patterns", title: "Carved elephant", note: "Looks best alone on a shelf.", p: { name: "Carved elephant", query: "wooden carved elephant showpiece handcrafted", why: "", check: "" } },
+        { id: "1762173886363-de541417e48e", by: "Kushali Bhagat", alt: "Rows of colourful hand-painted lamps at a market", title: "Hand-painted lamps", note: "One is enough for a corner.", p: { name: "Hand-painted lamps", query: "hand painted table lamp indian handicraft", why: "", check: "" } },
+        { id: "1675507325114-32de36df4a76", by: "Sonika Agarwal", alt: "Clay diyas with marigold flowers", title: "Clay diyas", note: "Keep a set for festivals and guests. Never leave a flame alone.", p: { name: "Clay diyas", query: "terracotta diya set handmade", why: "", check: "" } },
+      ],
+    },
+  ],
 };
 
 // Exact Amazon products without a photo of our own.
@@ -121,5 +200,16 @@ export const QUICK_SHOP: Record<string, { group: string; name: string; note: str
     { group: "Jewellery", name: "I Jewels matt gold chandbalis", note: "Kundan and pearl", url: "https://www.amazon.in/dp/B09PY1BDX8" },
     { group: "Jewellery", name: "Silk thread bangles with stones", note: "Multicolour, wrapped in thread", url: "https://www.amazon.in/dp/B0H87GP6K2" },
     { group: "Jewellery", name: "Oxidised silver tone anklets", note: "Adjustable, ethnic style", url: "https://www.amazon.in/dp/B0H6WC27MW" },
+  ],
+  "small-home-decor-ideas": [
+    { group: "Lamps", name: "Homesake bedside lamp, mint green", note: "Ceramic base, linen shade", url: "https://www.amazon.in/dp/B0CWCZBFCT" },
+    { group: "Lamps", name: "Homesake pot shaped lamp, black", note: "Glossy ceramic base, two-way switch", url: "https://www.amazon.in/dp/B07G9YPCD1" },
+    { group: "Cushions", name: "LoomJungle patchwork covers, set of 5", note: "Cotton, blue, lavender and cream, 16 inch", url: "https://www.amazon.in/dp/B0FH238QJL" },
+    { group: "Cushions", name: "Floral boho covers, set of 5", note: "Printed, 16 inch", url: "https://www.amazon.in/dp/B0HFJS9H4G" },
+    { group: "Vases", name: "Terracotta vase, blue, 20 cm", note: "Handmade clay, for dried flowers", url: "https://www.amazon.in/dp/B0GX9KHXP5" },
+    { group: "Vases", name: "Purezento Tiara blue vases, set of 3", note: "Ceramic, for fresh or dried stems", url: "https://www.amazon.in/dp/B09PV8HZQQ" },
+    { group: "Walls", name: "Venuxe Arts modern art, set of 3", note: "Framed, 13 x 17 inches each", url: "https://www.amazon.in/dp/B0H7L26M5B" },
+    { group: "Plants", name: "Homeable rope planter covers", note: "10 and 12 inch, black and honey", url: "https://www.amazon.in/dp/B0BQC8WDWB" },
+    { group: "Plants", name: "Ikom jute belly basket", note: "10 x 10 inches, for plants or storage", url: "https://www.amazon.in/dp/B09F7TYGTX" },
   ],
 };
