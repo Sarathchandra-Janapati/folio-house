@@ -39,11 +39,14 @@ export default function PicksPage() {
                 <li key={p.name}>
                   <Reveal className="h-full">
                     <article className="glass flex h-full flex-col gap-4 rounded-[26px] p-6">
-                      <h3 className="display-s">{p.name}</h3>
+                      <div>
+                        <h3 className="display-s">{p.name}</h3>
+                        {p.product && <p className="mono mt-2 text-muted">{p.product}</p>}
+                      </div>
                       <p className="text-[15px]">{p.why}</p>
                       <p className="muted text-[14px]"><span className="font-semibold text-ink">Check: </span>{p.check}</p>
-                      <a href={amazonUrl(p)} target="_blank" rel="sponsored nofollow noopener" aria-label={`See ${p.name} on Amazon.in, paid link, opens in a new tab`} className="btn btn-ghost btn-sm mt-auto w-fit">
-                        See on Amazon.in <ArrowUpRight size={14} weight="bold" />
+                      <a href={amazonUrl(p)} target="_blank" rel="sponsored nofollow noopener" aria-label={`${p.url ? "View" : "Browse"} ${p.name} on Amazon.in, paid link, opens in a new tab`} className={`btn ${p.url ? "btn-accent" : "btn-ghost"} btn-sm mt-auto w-fit`}>
+                        {p.url ? "View on Amazon.in" : "Browse on Amazon.in"} <ArrowUpRight size={14} weight="bold" />
                       </a>
                     </article>
                   </Reveal>
