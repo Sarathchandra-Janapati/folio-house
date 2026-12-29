@@ -12,8 +12,8 @@ const find = (name: string, query: string): Pick => ({ name, query, why: "", che
 export const GUIDES: Guide[] = [
   {
     slug: "wedding-guest-outfits", topic: "Wedding", pin: "pin-20-wedding",
-    title: "What to wear to an Indian wedding: 10 outfit ideas",
-    desc: "10 Indian wedding outfit ideas with photos: haldi, mehndi and wedding day looks for women and men, with links to shop.",
+    title: "What to wear to an Indian wedding: 16 outfits and accessories",
+    desc: "16 Indian wedding ideas with photos: haldi, mehndi and wedding day outfits, jewellery, potli bags, shoes and watches, with links to shop.",
     lede: "Match the outfit to the event. Haldi is messy, mehndi is long, and the wedding is where you dress up.",
     photo: { id: "photo-1779475559689-a19f9c339352", alt: "Couple in a lavender lehenga and a navy kurta", by: "Jose Nicdao" },
     top: { title: "A light lehenga or kurta set", body: "Easier than a heavy one. You can repeat it with a different dupatta.", p: find("Light lehenga set", "light weight lehenga choli wedding guest") },
@@ -28,8 +28,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: "birthday-outfits", topic: "Birthday", pin: "pin-21-birthday",
-    title: "Birthday outfit ideas: 10 looks for women and men",
-    desc: "10 birthday outfit ideas with photos: sequin dresses, gowns, a little black dress and blazers for men, with links to shop.",
+    title: "Birthday outfit ideas: 14 looks and accessories",
+    desc: "14 birthday ideas with photos: dresses, gowns, blazers for men, jewellery, heels, watches and gifts, with links to shop.",
     lede: "Choose by the plan, not the trend. Dinner, club and house party all need different clothes.",
     photo: { id: "photo-1765870974143-8b2b6264c712", alt: "Woman in a silver sequin dress", by: "FOTOGRAFÍA EDITORIAL" },
     top: { title: "A plain dress in a strong colour", body: "Red, green or black looks good in photos and works again later.", p: find("Party dress", "women party dress midi solid colour") },
@@ -44,8 +44,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: "gen-z-outfits", topic: "Gen Z", pin: "pin-22-gen-z",
-    title: "Gen Z outfit ideas: 11 easy looks",
-    desc: "11 Gen Z outfit ideas with photos: baggy jeans, wide trousers, oversized tops, totes and headphones, with links to shop.",
+    title: "Gen Z outfit ideas: 14 looks and accessories",
+    desc: "14 Gen Z ideas with photos: baggy jeans, wide trousers, totes, sunglasses, chains and headphones, with links to shop.",
     lede: "Loose shapes, one strong piece, and things you already own.",
     photo: { id: "photo-1610241532145-96771e5088e8", alt: "Person in wide blue jeans and a black top", by: "Happy Face Emoji" },
     top: { title: "One pair of wide jeans", body: "They work with every top on this page.", p: find("Wide leg jeans", "women wide leg baggy jeans high waist") },
@@ -60,8 +60,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: "gen-alpha-kids-outfits", topic: "Gen Alpha", pin: "pin-23-gen-alpha",
-    title: "Gen Alpha outfits: 10 kids' clothing ideas",
-    desc: "10 clothing ideas for Gen Alpha kids: everyday cotton, birthday and wedding outfits, and easy shoes, with links to shop.",
+    title: "Gen Alpha outfits: kids' clothes, shoes and accessories",
+    desc: "10 clothing ideas for Gen Alpha kids: everyday cotton, party outfits, easy shoes, watches and hair clips, with links to shop.",
     lede: "For parents. Clothes that kids can move in and will agree to wear.",
     photo: { id: "photo-1625666234464-69fe1e5c44cc", alt: "Row of plain coloured tops on hangers", by: "Joshua Thomas" },
     top: { title: "Plain cotton tops in colours they pick", body: "You'll wash them most, so buy these first.", p: find("Kids cotton tops", "kids cotton t shirts pack of 5") },
