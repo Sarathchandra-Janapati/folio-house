@@ -53,7 +53,7 @@ export default async function GuidePage({ params }: Props) {
       )}
 
       <div className="mt-[clamp(40px,6vw,72px)] grid max-w-[900px] gap-14">
-        <section className="grid grid-cols-1 gap-4 rounded-[var(--r)] bg-[var(--haldi)] p-6 md:p-9">
+        <section className="grid grid-cols-1 gap-4 rounded-[var(--r)] bg-[var(--surface)] p-6 md:p-9">
           <p className="text-[17px] font-semibold">Our simple advice</p>
           <h2 className="display-s">{g.top.title}</h2>
           {g.top.p.product && <p className="text-[17px]">{g.top.p.product}</p>}

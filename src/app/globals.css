@@ -1,29 +1,30 @@
 @import "tailwindcss";
 
 /* Two looks.
-   The shop (default): white page, kumkum red to press, haldi yellow in solid blocks, indigo type set in Anek,
-   square corners, and a temple-border stripe borrowed from saree edges. No glows, glass or gradients.
+   The shop (default): a fashion magazine. White page, black type, big photos, square edges.
+   Bodoni Moda for headings (low optical size, so thin strokes stay readable), Hanken Grotesk for everything else.
+   Crimson is kept for one job: anything that opens Amazon.
    .night: the dark designer showcase, scoped to its own pages by <Shell>. */
 :root {
-  --font-archivo: "Anek Latin Variable";
+  --font-archivo: "Hanken Grotesk Variable";
   --font-plex-mono: "IBM Plex Mono";
   --paper: #ffffff;
-  --paper-2: #f3f3f8;
-  --surface: #f3f3f8;
-  --surface-strong: #e7e7f0;
-  --raised: #ececf2;
-  --ink: #1d1a4b;            /* indigo */
-  --muted: #55527a;
-  --faint: #6a6789;
-  --line: #d3d2e0;
-  --line-strong: #1d1a4b;
-  --accent: #b5122c;         /* kumkum */
+  --paper-2: #f4f4f4;
+  --surface: #f4f4f4;
+  --surface-strong: #ececec;
+  --raised: #ececec;
+  --ink: #111111;
+  --muted: #555555;
+  --faint: #6b6b6b;
+  --line: #d0d0d0;
+  --line-strong: #111111;
+  --accent: #a3122f;         /* only for things that open Amazon */
   --accent-ink: #ffffff;
-  --accent-soft: rgba(181, 18, 44, 0.14);
-  --haldi: #ffc21a;
-  --lede: #35325f;
-  --r: 3px;
-  --btn-r: 4px;
+  --accent-soft: rgba(163, 18, 47, 0.14);
+  --font-head: "Bodoni Moda Variable", Didot, Georgia, serif;
+  --lede: #333333;
+  --r: 0px;
+  --btn-r: 0px;
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
   --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
@@ -174,20 +175,21 @@ img, svg, video { max-width: 100%; }
 .chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); box-shadow: none; }
 @media (hover: hover) and (pointer: fine) { .chip:hover { box-shadow: inset 0 0 0 1px var(--line-strong); background: rgba(255,255,255,0.08); } }
 
-/* Shop versions of the shared pieces: flat colour, plain outlines. */
-.shop :not(.night *).display-l, .shop :not(.night *).display-m, .shop :not(.night *).display-s { font-stretch: 100%; letter-spacing: -0.012em; }
-.shop :not(.night *).display-l { font-weight: 700; font-size: clamp(38px, 5vw, 66px); line-height: 1.02; }
-.shop :not(.night *).display-m { font-weight: 700; font-size: clamp(30px, 3.2vw, 42px); line-height: 1.08; }
-.shop :not(.night *).display-s { font-weight: 650; font-size: 25px; line-height: 1.2; }
-.shop :not(.night *).btn { font-stretch: 100%; padding-top: 16px; padding-bottom: 14px; }
-.shop :not(.night *).btn-ghost, .shop :not(.night *).chip { background: #fff; box-shadow: inset 0 0 0 1.5px var(--ink); backdrop-filter: none; -webkit-backdrop-filter: none; }
+/* Shop versions of the shared pieces. */
+.shop :not(.night *).display-l, .shop :not(.night *).display-m, .shop :not(.night *).display-s {
+  font-family: var(--font-head); font-stretch: 100%; font-optical-sizing: none; font-variation-settings: "opsz" 11; letter-spacing: -0.02em;
+}
+.shop :not(.night *).display-l { font-weight: 600; font-size: clamp(42px, 5.8vw, 88px); line-height: 1.02; }
+.shop :not(.night *).display-m { font-weight: 600; font-size: clamp(33px, 3.8vw, 54px); line-height: 1.05; }
+.shop :not(.night *).display-s { font-weight: 650; font-size: 28px; line-height: 1.15; letter-spacing: -0.01em; }
+.shop :not(.night *).btn { font-stretch: 100%; }
+.shop :not(.night *).btn-ghost, .shop :not(.night *).chip { background: #fff; box-shadow: inset 0 0 0 1px var(--ink); backdrop-filter: none; -webkit-backdrop-filter: none; }
 .shop :not(.night *).btn-primary { background: var(--ink); color: #fff; }
 @media (hover: hover) and (pointer: fine) {
-  .shop :not(.night *).chip:hover, .shop :not(.night *).btn-ghost:hover { background: var(--haldi); }
-  .shop :not(.night *).btn-primary:hover { background: var(--accent); }
-  .shop :not(.night *).btn-accent:hover { background: #8f0c21; }
+  .shop :not(.night *).chip:hover, .shop :not(.night *).btn-ghost:hover, .shop :not(.night *).btn-primary:hover { background: #444; color: #fff; }
+  .shop :not(.night *).btn-accent:hover { background: #7a0b21; }
 }
-.temple { height: 14px; background: conic-gradient(from 135deg at 50% 0, var(--accent) 90deg, transparent 0) 0 0 / 28px 14px repeat-x, var(--haldi); }
+.wordmark { font: 700 30px/1 var(--font-head); font-optical-sizing: none; font-variation-settings: "opsz" 11; letter-spacing: -0.02em; }
 
 /* Media frames */
 .art-frame { display: block; border-radius: var(--r); overflow: hidden; background: var(--raised); box-shadow: inset 0 0 0 1px var(--line); position: relative; }

@@ -21,7 +21,7 @@ export function FindBox() {
   const hits = on ? all.filter((x) => words.every((w) => starts(x.words, w))).sort((a, b) => inName(b) - inName(a)) : [];
   return (
     <div>
-      <form role="search" onSubmit={(e) => e.preventDefault()} className="flex items-center gap-2 rounded-[var(--r)] bg-white px-4 text-ink ring-2 ring-[var(--ink)]">
+      <form role="search" onSubmit={(e) => e.preventDefault()} className="flex items-center gap-2 rounded-[var(--r)] bg-white px-4 text-ink ring-1 ring-[var(--ink)]">
         <MagnifyingGlass size={24} className="flex-none" aria-hidden />
         <input type="search" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Search for something to buy" placeholder="Example: saree" className="min-w-0 flex-1 bg-transparent py-4 text-[20px] text-ink outline-none placeholder:text-muted" />
       </form>
@@ -31,10 +31,10 @@ export function FindBox() {
       </div>
       <div aria-live="polite">
         {on && (
-          <div className="mt-5 rounded-[var(--r)] bg-white p-4 text-ink ring-2 ring-[var(--ink)] md:p-6">
+          <div className="mt-5 rounded-[var(--r)] bg-white p-4 text-ink ring-1 ring-[var(--ink)] md:p-6">
             <p className="text-[18px] font-semibold">{hits.length + hitT.length === 0 ? `Nothing found for “${q}”. Try one simple word, or search on Amazon.` : `Found for “${q}”`}</p>
             {hitT.map((t) => (
-              <Link key={t.slug} href={`/guides/${t.slug}/`} className="mt-3 block rounded-[var(--r)] bg-[var(--haldi)] p-4 text-[18px] font-semibold">See all ideas: {t.name} →</Link>
+              <Link key={t.slug} href={`/guides/${t.slug}/`} className="mt-3 block rounded-[var(--r)] bg-[var(--surface)] p-4 text-[18px] font-semibold">See all ideas: {t.name} →</Link>
             ))}
             <ul className="mt-2">
               {hits.slice(0, 8).map((x) => (

@@ -5,13 +5,12 @@ import { DISCLOSURE } from "@/lib/picks";
 
 export function Footer() {
   return (
-    <footer className="relative z-10 bg-ink text-white">
-      <div aria-hidden className="temple" />
+    <footer className="relative z-10 border-t border-[var(--ink)] bg-white text-ink">
       <div className="wrap grid grid-cols-1 gap-10 py-14 text-[18px] md:grid-cols-3">
         <div className="grid content-start gap-3">
-          <p className="text-[26px] font-bold">Folio House</p>
-          <p className="text-white/80">Simple ideas for clothes, jewellery and home. You buy on Amazon, not here.</p>
-          <p className="text-[16px] text-white/80">{DISCLOSURE} Photos: Unsplash. Videos: Pexels. Designers and projects in the showcase are made-up samples.</p>
+          <p className="wordmark">Folio House</p>
+          <p className="text-muted">Simple ideas for clothes, jewellery and home. You buy on Amazon, not here.</p>
+          <p className="text-[16px] text-muted">{DISCLOSURE} Photos: Unsplash. Videos: Pexels. Designers and projects in the showcase are made-up samples.</p>
         </div>
         <div>
           <p className="mb-2 text-[20px] font-semibold">Topics</p>

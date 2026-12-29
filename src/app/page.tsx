@@ -1,11 +1,11 @@
 import Link from "next/link";
 import { FindBox } from "@/components/FindBox";
 import { HowTo } from "@/components/HowTo";
-import { TopicCards } from "@/components/TopicCards";
+import { TopicCircles } from "@/components/TopicCards";
 import { LOOKS } from "@/lib/looks";
-import { shot } from "@/lib/gallery";
-import { TOPIC_GROUPS } from "@/lib/topics";
-import { DISCLOSURE } from "@/lib/picks";
+import { GALLERY, shot } from "@/lib/gallery";
+import { PLAIN, TOPIC_GROUPS } from "@/lib/topics";
+import { DISCLOSURE, amazonUrl, type Pick } from "@/lib/picks";
 import { STUDIO } from "@/lib/studio";
 
 const FIRST = ["sankranti-outfits", "wedding-guest-outfits", "birthday-outfits", "small-home-decor-ideas", "gen-alpha-kids-outfits", "gen-z-outfits"];
@@ -19,33 +19,75 @@ const HELP: [string, string][] = [
   ["The letters are too small. What can I do?", "Press \u201cBigger text\u201d. On a computer it\u2019s at the top. On a phone, press Menu first."],
 ];
 
-const LEAD = LOOKS["sankranti-outfits"][0].looks[0];
-const HERO = shot(LEAD.id, 1000, 1100);
+const LEAD = LOOKS["sankranti-outfits"][0].looks[1];
+
+const START: Pick[] = [
+  ["Navy saree, zari border", "navy blue zari border silk saree"],
+  ["Purple and gold saree", "purple gold silk saree"],
+  ["Temple jhumkas", "temple jewellery jhumka earrings"],
+  ["Coloured bangles", "silk thread bangles multicolour set"],
+  ["Embroidered juttis", "embroidered juttis women"],
+  ["Yellow kurta for men", "yellow kurta for men"],
+].map(([name, query]) => ({ name, query, why: "", check: "" }));
+
+const WALL = ["sustainable-fashion", "jewellery", "footwear", "interior-design", "furniture", "textiles"];
 
 export default function Home() {
   const all = TOPIC_GROUPS.flatMap((g) => g.topics);
   return (
     <div>
-      <section className="bg-[var(--haldi)]">
-        <div className="wrap grid items-stretch gap-8 md:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] md:gap-14">
-          <div className="pt-9 md:py-16">
-            <h1 className="display-l">Find nice things to wear and for your home</h1>
-            <p className="mt-4 max-w-[34ch] text-[20px] leading-snug md:text-[22px]">See photos and simple tips. When you like something, press the red button to see it on Amazon.</p>
-            <div className="mt-7"><FindBox /></div>
-          </div>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={HERO} width={1000} height={1100} alt={LEAD.alt} className="block aspect-[4/3] w-full bg-[var(--raised)] object-cover object-[50%_20%] md:aspect-auto md:h-full md:min-h-[520px]" />
+      <section aria-label="Search and topics" className="wrap grid grid-cols-1 gap-7 pb-9 pt-6 md:pb-10 md:pt-8">
+        <FindBox />
+        <TopicCircles topics={FIRST.map((s) => all.find((t) => t.slug === s)!)} />
+      </section>
+
+      <section className="grid grid-cols-1 md:min-h-[min(760px,calc(100vh-72px))] md:grid-cols-[1.35fr_1fr]">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={shot(LEAD.id, 1300, 1300)} width={1300} height={1300} alt={LEAD.alt} className="block aspect-square h-full w-full bg-[var(--raised)] object-cover object-[50%_20%] md:aspect-auto" />
+        <div className="flex min-w-0 flex-col items-start justify-end gap-5 px-[var(--gutter)] pt-8 md:py-14">
+          <h1 className="display-l">What to wear this Sankranti</h1>
+          <p className="max-w-[36ch] text-[20px]">Sarees, jhumkas and bangles, with photos. When you like something, press the red button to see it on Amazon.</p>
+          <Link href="/guides/sankranti-outfits/" className="btn btn-primary">See all ideas</Link>
         </div>
       </section>
 
       <div className="wrap">
-      <section aria-labelledby="choose" className="pt-14">
-        <h2 id="choose" className="display-m mb-6">Or choose a topic</h2>
-        <TopicCards big topics={FIRST.map((s) => all.find((t) => t.slug === s)!)} />
-        <Link href="/picks/" className="btn btn-primary mt-7 w-full sm:w-auto">See all topics →</Link>
+      <section aria-labelledby="start" className="grid grid-cols-1 items-center gap-8 pt-[clamp(64px,9vw,130px)] md:grid-cols-2 md:gap-[5vw]">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={shot("1653227907877-e097195908fb", 1000, 1100)} width={1000} height={1100} alt="Large antique gold jhumkas with red and green stones" loading="lazy" className="block h-auto w-full bg-[var(--raised)]" />
+        <div>
+          <h2 id="start" className="display-m mb-6">Start with these</h2>
+          <ul className="border-b border-[var(--ink)]">
+            {START.map((p) => (
+              <li key={p.name} className="border-t border-[var(--ink)]">
+                <a href={amazonUrl(p)} target="_blank" rel="sponsored nofollow noopener" aria-label={`See similar on Amazon: ${p.name}, paid link, opens in a new tab`} className="group flex flex-wrap items-center justify-between gap-x-4 py-4">
+                  <span className="text-[21px] font-medium">{p.name}</span>
+                  <span className="text-[17px] font-semibold text-accent group-hover:underline group-hover:underline-offset-4">See similar on Amazon</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-4 text-[16px] text-muted">{DISCLOSURE}</p>
+        </div>
       </section>
 
-      <section aria-labelledby="how" className="pt-16">
+      <section aria-labelledby="wall" className="pt-[clamp(64px,9vw,130px)]">
+        <h2 id="wall" className="display-m mb-8">Shop from photos</h2>
+        <ul className="grid grid-cols-2 gap-x-3 gap-y-7 md:grid-cols-3 lg:grid-cols-6">
+          {WALL.map((d) => (
+            <li key={d} className="lg:even:mt-14">
+              <Link href={`/disciplines/${d}/`} className="group block">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={shot(GALLERY[d][0].id, 480, 800)} width={480} height={800} alt="" loading="lazy" className="block h-auto w-full bg-[var(--raised)]" />
+                <span className="block pt-3 text-[21px] font-semibold group-hover:underline group-hover:underline-offset-4">{PLAIN[d].name}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <Link href="/picks/" className="btn btn-primary mt-9 w-full sm:w-auto">See all topics</Link>
+      </section>
+
+      <section aria-labelledby="how" className="pt-[clamp(64px,9vw,130px)]">
         <h2 id="how" className="display-m mb-6">How it works</h2>
         <HowTo />
       </section>

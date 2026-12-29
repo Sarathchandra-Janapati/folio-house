@@ -19,7 +19,7 @@ export function TextSize({ className = "" }: { className?: string }) {
     window.dispatchEvent(new Event("fh-big"));
   };
   return (
-    <button type="button" onClick={flip} aria-pressed={big} className={`inline-flex min-h-11 items-center gap-2 whitespace-nowrap rounded-[4px] bg-[var(--surface-strong)] px-4 text-[16px] font-semibold ${className}`}>
+    <button type="button" onClick={flip} aria-pressed={big} className={`inline-flex min-h-11 items-center gap-2 whitespace-nowrap border border-[var(--ink)] bg-white px-4 text-[16px] font-semibold ${className}`}>
       <span aria-hidden className="text-[20px] leading-none">A{big ? "−" : "+"}</span>{big ? "Normal text" : "Bigger text"}
     </button>
   );

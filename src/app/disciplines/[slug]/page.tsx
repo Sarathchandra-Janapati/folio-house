@@ -53,7 +53,7 @@ export default async function DisciplinePage({ params }: { params: Promise<{ slu
               <Link href={`/disciplines/${x.slug}/`} className="group block">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={shot(GALLERY[x.slug][0].id, 600, 450)} width={600} height={450} alt="" loading="lazy" className="block h-auto w-full rounded-[var(--r)] bg-[var(--raised)]" />
-                <span className="block pb-3 pt-2.5 text-[22px] font-bold leading-tight group-hover:text-accent">{PLAIN[x.slug].name}</span>
+                <span className="block pb-3 pt-2.5 text-[22px] font-bold leading-tight group-hover:underline group-hover:underline-offset-4">{PLAIN[x.slug].name}</span>
               </Link>
             </li>
           ))}

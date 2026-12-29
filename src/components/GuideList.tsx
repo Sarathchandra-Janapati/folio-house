@@ -13,7 +13,7 @@ export function GuideList({ except, only, four = false }: { except?: string; onl
               <img src={`https://images.unsplash.com/${g.img}?auto=format&fit=crop&crop=faces&w=720&h=${four ? 900 : 450}&q=70`} width={720} height={four ? 900 : 450} alt="" loading="lazy" className="block h-auto w-full rounded-[var(--r)] bg-[var(--raised)]" />
             )}
             
-            <span className="text-[23px] font-bold leading-[1.15] group-hover:text-accent">{topicName(g.slug)}</span>
+            <span className="text-[23px] font-bold leading-[1.15] group-hover:underline group-hover:underline-offset-4">{topicName(g.slug)}</span>
           </Link>
         </li>
       ))}

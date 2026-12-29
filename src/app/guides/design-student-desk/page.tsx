@@ -53,7 +53,7 @@ export default function DeskGuide() {
       </figure>
 
       <div className="mt-[clamp(40px,6vw,72px)] grid max-w-[900px] gap-14">
-        <section className="grid gap-4 rounded-[var(--r)] bg-[var(--haldi)] p-6 md:p-9">
+        <section className="grid gap-4 rounded-[var(--r)] bg-[var(--surface)] p-6 md:p-9">
           <p className="text-[17px] font-semibold">If you buy one thing</p>
           <h2 className="display-s">A 120 gsm dot grid sketchbook</h2>
           <p>It works for notes, wireframes, floor plans and sketches, so you will use it whatever you specialise in.</p>
