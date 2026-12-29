@@ -1,0 +1,98 @@
+// Inspiration photos, all under the Unsplash License. They are not work by the designers listed on the site.
+export type Shot = { id: string; by: string; alt: string };
+export const shot = (id: string, w: number, h: number) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&h=${h}&q=72`;
+
+export const GALLERY: Record<string, Shot[]> = {
+  "sustainable-fashion": [
+    { id: "1610048869604-b76be3641fec", by: "Bulbul Ahmed", alt: "Woman in a flowing green embroidered dress" },
+    { id: "1503160865267-af4660ce7bf2", by: "Naganath Chiluveru", alt: "Woman in a red and gold lehenga" },
+    { id: "1558769132-cb1aea458c5e", by: "Alyssa Strohmann", alt: "Neutral clothes hanging beside dried grass" },
+    { id: "1612423284934-2850a4ea6b0f", by: "Aviv Rachmadian", alt: "Row of patterned blouses on wooden hangers" },
+    { id: "1757702522569-bf5c275261cf", by: "Rohan Rego", alt: "Woman in an ornate red outfit against black" },
+    { id: "1490481651871-ab68de25d43d", by: "Priscilla Du Preez", alt: "Pale tops on wooden hangers against a white wall" },
+    { id: "1445205170230-053b83016050", by: "Hannah Morgan", alt: "Earth-toned clothes hanging in a shop" },
+    { id: "1540221652346-e5dd6b50f3e7", by: "Fujiphilm", alt: "Long rail of colourful clothes" },
+  ],
+  "footwear": [
+    { id: "1638609348722-aa2a3a67db26", by: "Noah Smith", alt: "Tan leather brogue boots" },
+    { id: "1616406432452-07bc5938759d", by: "Noah Smith", alt: "Brown leather loafers on blue cloth" },
+    { id: "1605733160314-4fc7dac4bb16", by: "mostafa mahmoudi", alt: "Pair of tan suede ankle boots" },
+    { id: "1668069226492-508742b03147", by: "Davinder Singh", alt: "Dark leather lace-up shoes outdoors" },
+    { id: "1765779362274-5d8eedb9c6b8", by: "Vitali Charniak", alt: "Brown leather dress shoes on a carpet" },
+    { id: "1614253429340-98120bd6d753", by: "Noah Smith", alt: "Polished brown shoes on tiles" },
+    { id: "1761511110765-7c26f5412ebd", by: "Evgeniy Beloshytskiy", alt: "Vintage shoes on display racks" },
+    { id: "1587563871167-1ee9c731aefb", by: "Trendest Studio", alt: "White and black sneaker on a pale background" },
+  ],
+  "interior-design": [
+    { id: "1699869653495-fe26f4c70b3e", by: "Thufeil M", alt: "Warm bedroom with a slatted wood panel and round mirror" },
+    { id: "1705321963943-de94bb3f0dd3", by: "Pipcke", alt: "Cream living room with a curved sofa and globe lights" },
+    { id: "1616486029423-aaa4789e8c9a", by: "Spacejoy", alt: "Bright bedroom with a leather bench and wall art" },
+    { id: "1646987916641-1f3c8992daa2", by: "mahmoud azmy", alt: "Dark living room with plants and a large painting" },
+    { id: "1705326701287-346fc37a2c86", by: "Pipcke", alt: "Soft living room with rounded white seating" },
+    { id: "1758060215425-303300b1c7e2", by: "Clay Banks", alt: "Bright bedroom with a desk and an arched doorway" },
+    { id: "1616137148650-4aa14651e02b", by: "Spacejoy", alt: "White sofa with patterned cushions and framed art" },
+    { id: "1612152605347-f93296cb657d", by: "Isaac Martin", alt: "White bedroom with mustard cushions" },
+  ],
+  "architecture": [
+    { id: "1684034158767-4b61152e780b", by: "Zhuojun Yu", alt: "Curved red brick towers against a blue sky" },
+    { id: "1748063578185-3d68121b11ff", by: "Arthur BAUDRY", alt: "Modern house glowing at dusk" },
+    { id: "1766603636700-e9d80473f40f", by: "Alef Morais", alt: "House with deep timber eaves around a lawn" },
+    { id: "1613490493576-7fde63acd811", by: "Avi Werde", alt: "White and wood house beside a pool" },
+    { id: "1633354747567-e0682586f082", by: "juan verdaguer aguerrebehere", alt: "Modern house with a pergola roof" },
+    { id: "1640456515709-6a8cff434df9", by: "Shruti Singh", alt: "Red brick wall with arches behind" },
+    { id: "1712799430351-8baa17927177", by: "Alex Zhao", alt: "Glass and white corner building with a tree" },
+    { id: "1599835562144-c3089b03fe3c", by: "Klim Musalimov", alt: "Dark brick building under a white sky" },
+  ],
+  "jewellery": [
+    { id: "1601121141461-9d6647bca1ed", by: "Vaibhav Nagare", alt: "Gold temple-style necklace and earrings on black" },
+    { id: "1716461534906-d31a17008801", by: "Johny Silver", alt: "Green stone and silver chandbali earrings" },
+    { id: "1600862754152-80a263dd564f", by: "Hiya Jewellery", alt: "Gold necklace set on a dark bust" },
+    { id: "1721103418939-5112f0ccfac8", by: "PRAHANT STUDIO", alt: "Stone-set necklace on deep blue" },
+    { id: "1535632787350-4e68ef0ac584", by: "Arteum.ro", alt: "Coloured stone earrings on pink" },
+    { id: "1727947074642-0bd47ef70b58", by: "Sanjay Jain", alt: "Gold necklace with a round pendant" },
+    { id: "1665159882377-385d68d2bdff", by: "Mahbod Akhzami", alt: "Silver drop earrings on blue card" },
+    { id: "1601121141461-920cb1993441", by: "Vaibhav Nagare", alt: "Woman wearing a long gold pendant necklace" },
+  ],
+  "furniture": [
+    { id: "1640938776314-4d303f8a1380", by: "YU Carla", alt: "Wooden chair on a mustard background" },
+    { id: "1777513538143-8525eb3943f6", by: "Suryakant Prajapati", alt: "Low solid wood coffee table with a vase" },
+    { id: "1688233126609-de4f39b06f95", by: "Alinea Design", alt: "Sculptural bent wood chair" },
+    { id: "1611486212557-88be5ff6f941", by: "Sam Moghadam", alt: "Small wooden side table with books" },
+    { id: "1561677978-583a8c7a4b43", by: "Rabie Madaci", alt: "Orange armchair against a pale wall" },
+    { id: "1611486212355-d276af4581c0", by: "Sam Moghadam", alt: "Set of nesting wooden tables" },
+    { id: "1605239435870-67df4c54a0b3", by: "Mark Farías", alt: "Round wooden dining table with white chairs" },
+    { id: "1699588772787-1eed3b726e0a", by: "Hongly Oung", alt: "Pale wood chair on a lilac background" },
+  ],
+  "ceramics": [
+    { id: "1621453571889-0b228e998080", by: "Lynnsey Schneider", alt: "Bowl with a rust and blue glaze from above" },
+    { id: "1607556671927-78a6605e290b", by: "Earl Wilcox", alt: "Hands shaping a cup on a potter's wheel" },
+    { id: "1552740844-4f8a8206c68d", by: "Viviane Okubo", alt: "Terracotta bowl painted with leaves inside" },
+    { id: "1523367438061-01c055ce790c", by: "Tom Crew", alt: "Stacked speckled white bowls" },
+    { id: "1762922425155-d03e6997e33e", by: "Jessie Maxwell", alt: "Pottery on wooden studio shelves" },
+    { id: "1595351298020-038700609878", by: "Taylor Heery", alt: "Potter's wheel and tools from above" },
+    { id: "1611013621103-91e10668a120", by: "Earl Wilcox", alt: "Hands holding a wet clay pot" },
+    { id: "1525973779373-015bdf68e579", by: "Tom Crew", alt: "White ceramic plates and bowls on a table" },
+  ],
+  "textiles": [
+    { id: "1569909115134-a0426936c879", by: "Sergio Gonzalez", alt: "Bright threads stretched on a loom" },
+    { id: "1755408007655-9ac329cfa145", by: "Kushali Bhagat", alt: "Pile of carved wooden printing blocks" },
+    { id: "1507434745378-235a6297156b", by: "Rod Long", alt: "Stacks of folded colourful fabric" },
+    { id: "1617694820985-a5476fe22722", by: "ALAN DE LA CRUZ", alt: "Weaver working a pattern by hand" },
+    { id: "1628006025173-7c5558fa97c1", by: "Brian Wangenheim", alt: "Multicoloured handwoven stripes" },
+    { id: "1638310533874-6c124c012e1d", by: "Joel Heard", alt: "Woman weaving a patterned rug" },
+    { id: "1643766883805-829d9ad95c42", by: "Mick Haupt", alt: "Fine pink and purple warp threads" },
+    { id: "1785064038559-10e0ad8036de", by: "Barney Goodman", alt: "Embroidered cushions with flowers and birds" },
+  ],
+};
+
+// Which picks and guides belong to each discipline.
+export const LINKS: Record<string, { picks: string; guides: string[] }> = {
+  "sustainable-fashion": { picks: "fashion", guides: ["indian-fashion-trends-2027", "sankranti-outfits", "linen-vs-cotton-summer"] },
+  footwear: { picks: "footwear", guides: ["first-leather-shoes"] },
+  "interior-design": { picks: "decor", guides: ["home-decor-trends-2027", "light-a-rented-flat", "measure-before-buying-furniture"] },
+  architecture: { picks: "architecture", guides: ["architecture-student-kit", "design-student-desk"] },
+  jewellery: { picks: "jewellery", guides: ["how-to-check-925-silver"] },
+  furniture: { picks: "furniture", guides: ["measure-before-buying-furniture", "home-decor-trends-2027"] },
+  ceramics: { picks: "ceramics", guides: ["buying-handmade-mugs"] },
+  textiles: { picks: "textiles", guides: ["handloom-or-powerloom", "linen-vs-cotton-summer"] },
+};

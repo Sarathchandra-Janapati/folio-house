@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight } from "@phosphor-icons/react/ssr";
 import { DESIGNERS, DISCIPLINES, WORKS } from "@/lib/data";
+import { GuideList } from "@/components/GuideList";
 import { Hero } from "@/components/Hero";
 import { DisciplineRail } from "@/components/DisciplineRail";
 import { WorkGrid } from "@/components/WorkGrid";
@@ -67,6 +68,18 @@ export default function Home() {
           </Magnetic>
         </div>
         <WorkGrid workIds={FEATURED} filterBy="discipline" />
+      </section>
+
+      {/* Guides */}
+      <section className="wrap pt-[clamp(80px,10vw,140px)]">
+        <div className="mb-10 flex flex-wrap items-end justify-between gap-6">
+          <div>
+            <p className="label mb-3">New for 2027</p>
+            <h2 className="display-l">Ideas worth trying.</h2>
+          </div>
+          <Link href="/picks/" className="btn btn-ghost" data-cursor="">All guides and picks <ArrowRight size={14} className="arrow" /></Link>
+        </div>
+        <GuideList only={["sankranti-outfits", "indian-fashion-trends-2027", "home-decor-trends-2027"]} />
       </section>
 
       {/* How it works */}

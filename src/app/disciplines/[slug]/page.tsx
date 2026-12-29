@@ -3,6 +3,9 @@ import Link from "next/link";
 import { ArrowLeft, ArrowRight } from "@phosphor-icons/react/ssr";
 import { DISCIPLINES, designersByDiscipline, getDiscipline, worksByDiscipline } from "@/lib/data";
 import { photoFor, videoFor } from "@/lib/media";
+import { GALLERY, LINKS } from "@/lib/gallery";
+import { Gallery } from "@/components/Gallery";
+import { GuideList } from "@/components/GuideList";
 import { BgVideo } from "@/components/BgVideo";
 import { Photo } from "@/components/Photo";
 import { WorkGrid } from "@/components/WorkGrid";
@@ -68,6 +71,28 @@ export default async function DisciplinePage({ params }: { params: Promise<{ slu
           <p className="muted max-w-[40ch]">Filter by what the project is. Open any piece for its specs, its drawing and a brief form.</p>
         </div>
         <WorkGrid workIds={works.map((w) => w.id)} filterBy="tag" tags={d.tags} showDiscipline={false} />
+      </section>
+
+      <section id="explore" className="wrap scroll-mt-24 pt-[clamp(56px,8vw,112px)]">
+        <div className="mb-10 flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p className="label mb-3">Inspiration</p>
+            <h2 className="display-l">Explore {d.short.toLowerCase()}</h2>
+          </div>
+          <p className="muted max-w-[40ch]">Tap a photo to see it larger. These are inspiration photos from Unsplash, not work by the designers listed here.</p>
+        </div>
+        <Gallery shots={GALLERY[d.slug]} />
+      </section>
+
+      <section className="wrap pt-[clamp(56px,8vw,112px)]">
+        <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p className="label mb-3">Before you buy</p>
+            <h2 className="display-l">Guides and picks</h2>
+          </div>
+          <Link href={`/picks/#${LINKS[d.slug].picks}`} className="btn btn-accent">See {d.short.toLowerCase()} picks <ArrowRight size={14} className="arrow" /></Link>
+        </div>
+        <GuideList only={LINKS[d.slug].guides} />
       </section>
 
       <section className="wrap pt-[clamp(56px,8vw,112px)]">

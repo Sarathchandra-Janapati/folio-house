@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { ArrowUpRight } from "@phosphor-icons/react/ssr";
 import { DISCLOSURE, PICKS, amazonUrl } from "@/lib/picks";
+import { DISCIPLINES } from "@/lib/data";
+import { GALLERY, LINKS, shot } from "@/lib/gallery";
 import { GuideList } from "@/components/GuideList";
 import { Reveal } from "@/components/Reveal";
 import { SplitWords } from "@/components/SplitWords";
@@ -9,6 +12,8 @@ export const metadata: Metadata = {
   title: "Design picks",
   description: "Fashion, footwear, jewellery, ceramics, textiles, furniture, decor, books and tools, with what to check before you buy.",
 };
+
+const BY_PICKS: Record<string, string> = Object.fromEntries(Object.entries(LINKS).map(([d, l]) => [l.picks, d]));
 
 export default function PicksPage() {
   return (
@@ -28,6 +33,25 @@ export default function PicksPage() {
         {PICKS.map((g) => <a key={g.slug} href={`#${g.slug}`} className="chip">{g.title}</a>)}
       </nav>
 
+      <section aria-labelledby="explore-title" className="mt-12">
+        <h2 id="explore-title" className="display-m mb-6">Explore by discipline</h2>
+        <ul className="grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-4">
+          {DISCIPLINES.map((d) => (
+            <li key={d.slug}>
+              <Link href={`/disciplines/${d.slug}/#explore`} className="group relative block aspect-[4/5] overflow-hidden rounded-[22px] bg-[#141416]">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={shot(GALLERY[d.slug][0].id, 600, 750)} width={600} height={750} alt="" loading="lazy" className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" />
+                <span className="absolute inset-0" style={{ background: "linear-gradient(180deg, transparent 45%, rgba(0,0,0,0.85))" }} />
+                <span className="absolute inset-x-0 bottom-0 p-4">
+                  <span className="display-s block">{d.short}</span>
+                  <span className="mt-1 block text-[13px] text-[#d6d1c7]">{GALLERY[d.slug].length} photos</span>
+                </span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
+
       <section aria-labelledby="guides-title" className="mt-12">
         <h2 id="guides-title" className="display-m mb-6">Start with a guide</h2>
         <GuideList />
@@ -39,6 +63,15 @@ export default function PicksPage() {
             <div className="grid content-start gap-3">
               <h2 id={`${g.slug}-title`} className="display-m">{g.title}</h2>
               <p className="muted max-w-[36ch]">{g.intro}</p>
+              {BY_PICKS[g.slug] && (
+                <Link href={`/disciplines/${BY_PICKS[g.slug]}/#explore`} aria-label={`See more ${g.title.toLowerCase()} photos`} className="group mt-2 grid max-w-[420px] grid-cols-3 gap-2">
+                  {GALLERY[BY_PICKS[g.slug]].slice(1, 4).map((x) => (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img key={x.id} src={shot(x.id, 300, 360)} width={300} height={360} alt={x.alt} loading="lazy" className="block h-auto w-full rounded-[14px]" />
+                  ))}
+                  <span className="col-span-3 text-[14px]" style={{ color: "var(--accent)" }}>See more photos →</span>
+                </Link>
+              )}
             </div>
             <ul className="grid gap-4 sm:grid-cols-2">
               {g.picks.map((p) => (

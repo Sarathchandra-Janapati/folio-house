@@ -1,10 +1,10 @@
 import Link from "next/link";
 import { GUIDE_INDEX } from "@/lib/guides";
 
-export function GuideList({ except }: { except?: string }) {
+export function GuideList({ except, only }: { except?: string; only?: string[] }) {
   return (
     <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-      {GUIDE_INDEX.filter((g) => g.slug !== except).map((g) => (
+      {GUIDE_INDEX.filter((g) => g.slug !== except && (!only || only.includes(g.slug))).map((g) => (
         <li key={g.slug}>
           <Link href={`/guides/${g.slug}/`} className="glass flex h-full flex-col gap-3 overflow-hidden rounded-[22px] p-5">
             {g.img && (
