@@ -1,10 +1,13 @@
 import { BuyLink } from "@/components/BuyLink";
 import { shot } from "@/lib/gallery";
+import { StoreLinks } from "@/components/StoreLinks";
 import type { LookGroup } from "@/lib/looks";
+
+export const lookId = (t: string) => t.toLowerCase().replace(/[^a-z]+/g, "-");
 
 export function LookGrid({ group }: { group: LookGroup }) {
   return (
-    <section className="pt-12">
+    <section id={lookId(group.title)} className="scroll-mt-24 pt-12">
       <h2 className="display-m">{group.title}</h2>
       <p className="muted mt-3 max-w-[60ch]">{group.intro}</p>
       <ul className="mt-7 grid grid-cols-2 gap-x-3 gap-y-8 md:grid-cols-3 md:gap-x-5 lg:grid-cols-4">
@@ -17,6 +20,7 @@ export function LookGrid({ group }: { group: LookGroup }) {
             <p className="text-[14px]">{x.note}</p>
             <p className="muted text-[12px]">Photo: {x.by}</p>
             <div className="mt-auto pt-1 max-sm:[&_a]:w-full max-sm:[&_a]:gap-1 max-sm:[&_a]:px-2 max-sm:[&_a]:text-[12px]"><BuyLink p={x.p} /></div>
+            <StoreLinks q={x.p.query} fashion />
           </li>
         ))}
       </ul>

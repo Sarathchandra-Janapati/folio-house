@@ -3,7 +3,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BuyLink } from "@/components/BuyLink";
 import { GuideList } from "@/components/GuideList";
-import { LookGrid } from "@/components/LookGrid";
+import { StoreLinks } from "@/components/StoreLinks";
+import { FASHION_TOPICS } from "@/lib/stores";
+import { LookGrid, lookId } from "@/components/LookGrid";
 import { LOOKS } from "@/lib/looks";
 import { GUIDES } from "@/lib/guides";
 import { DISCLOSURE } from "@/lib/picks";
@@ -29,6 +31,7 @@ export default async function GuidePage({ params }: Props) {
   const { slug } = await params;
   const g = GUIDES.find((x) => x.slug === slug);
   if (!g) notFound();
+  const fashion = FASHION_TOPICS.includes(g.topic.toLowerCase()) || g.slug.includes("fashion");
   const src = (w: number) => `https://images.unsplash.com/${g.photo?.id}?auto=format&fit=crop&w=${w}&h=${Math.round((w * 2) / 3)}&q=78`;
   return (
     <article className="wrap pt-[clamp(28px,5vw,64px)]">
@@ -36,7 +39,7 @@ export default async function GuidePage({ params }: Props) {
         <p className="label"><Link href="/picks/" className="ulink">Design picks</Link> / {g.topic}</p>
         <h1 className="display-l">{g.title}</h1>
         <p className="lede">{g.lede}</p>
-        <p className="muted text-[13px]">{DISCLOSURE}</p>
+        <p className="muted text-[13px]">{DISCLOSURE} I don&apos;t earn from the other store links.</p>
       </header>
 
       {g.photo && (
@@ -56,6 +59,7 @@ export default async function GuidePage({ params }: Props) {
           {g.top.p.product && <p className="mono text-muted">{g.top.p.product}</p>}
           <p>{g.top.body}</p>
           <BuyLink p={g.top.p} />
+          <StoreLinks q={g.top.p.query} fashion={fashion} />
         </section>
 
       </div>
@@ -63,6 +67,9 @@ export default async function GuidePage({ params }: Props) {
       {LOOKS[g.slug] && (
         <div className="pt-14">
           <p className="muted max-w-[68ch] text-[14px]">Photos are for ideas and come from Unsplash. The products linked under them will look different.</p>
+          <nav aria-label="Sections" className="mt-6 flex flex-wrap gap-2">
+            {LOOKS[g.slug].map((x) => <a key={x.title} href={`#${lookId(x.title)}`} className="chip">{x.title} ({x.looks.length})</a>)}
+          </nav>
           {LOOKS[g.slug].map((x) => <LookGrid key={x.title} group={x} />)}
         </div>
       )}
@@ -76,6 +83,7 @@ export default async function GuidePage({ params }: Props) {
               <p className="max-w-[68ch]">{x.body}</p>
               {x.skip && <p className="muted max-w-[68ch]">{x.skip}</p>}
               {x.p && <BuyLink p={x.p} />}
+              {x.p && <StoreLinks q={x.p.query} fashion={fashion} />}
             </div>
           ))}
         </section>
