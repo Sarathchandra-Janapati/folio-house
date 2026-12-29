@@ -20,10 +20,10 @@ export function LookGrid({ group }: { group: LookGroup }) {
             <p className="text-[14px]">{x.note}</p>
             <p className="muted text-[12px]">Photo: {x.by}</p>
             <div className="mt-auto pt-1 max-sm:[&_a]:w-full max-sm:[&_a]:gap-1 max-sm:[&_a]:px-2 max-sm:[&_a]:text-[12px]"><BuyLink p={x.p} /></div>
-            <StoreLinks q={x.p.query} fashion />
           </li>
         ))}
       </ul>
+      <div className="mt-6"><StoreLinks q={group.search} /></div>
     </section>
   );
 }

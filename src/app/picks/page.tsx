@@ -6,8 +6,6 @@ import { DISCIPLINES } from "@/lib/data";
 import { GALLERY, LINKS, shot } from "@/lib/gallery";
 import { GuideList } from "@/components/GuideList";
 import { Reveal } from "@/components/Reveal";
-import { StoreLinks } from "@/components/StoreLinks";
-import { FASHION_TOPICS } from "@/lib/stores";
 import { SplitWords } from "@/components/SplitWords";
 
 export const metadata: Metadata = {
@@ -27,7 +25,7 @@ export default function PicksPage() {
         </div>
         <div className="grid gap-4">
           <p className="lede">Picks across every discipline on Folio House, and what to check before you buy.</p>
-          <p className="muted text-[13px]">{DISCLOSURE} I don&apos;t earn from the other store links.</p>
+          <p className="muted text-[13px]">{DISCLOSURE}</p>
         </div>
       </section>
 
@@ -89,7 +87,6 @@ export default function PicksPage() {
                       <a href={amazonUrl(p)} target="_blank" rel="sponsored nofollow noopener" aria-label={`${p.url ? "View" : "Browse"} ${p.name} on Amazon.in, paid link, opens in a new tab`} className={`btn ${p.url ? "btn-accent" : "btn-ghost"} btn-sm mt-auto w-fit`}>
                         {p.url ? "View on Amazon.in" : "Browse on Amazon.in"} <ArrowUpRight size={14} weight="bold" />
                       </a>
-                      <StoreLinks q={p.query} fashion={FASHION_TOPICS.includes(g.slug)} />
                     </article>
                   </Reveal>
                 </li>

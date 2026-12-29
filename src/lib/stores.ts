@@ -8,5 +8,3 @@ export const FLIPKART: Store = { name: "Flipkart", url: (q) => `https://www.flip
 export const AJIO: Store = { name: "Ajio", url: (q) => `https://www.ajio.com/search/?text=${encodeURIComponent(q)}` };
 
 export const FASHION_STORES = [MYNTRA, FLIPKART, AJIO];
-export const GENERAL_STORES = [FLIPKART];
-export const FASHION_TOPICS = ["fashion", "footwear", "jewellery", "festive"];

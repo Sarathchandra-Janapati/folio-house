@@ -2,12 +2,13 @@ import type { Pick } from "./picks";
 
 // Shoppable looks for a guide. Photos are inspiration (Unsplash License), not the linked products.
 export type Look = { id: string; by: string; alt: string; title: string; note: string; p: Pick };
-export type LookGroup = { title: string; intro: string; looks: Look[] };
+export type LookGroup = { title: string; search: string; intro: string; looks: Look[] };
 
 export const LOOKS: Record<string, LookGroup[]> = {
   "sankranti-outfits": [
     {
       title: "Sarees",
+      search: "cotton silk sarees",
       intro: "Pick the colour first. Yellow, green and red are easy festive choices, and a contrast border does the rest.",
       looks: [
         { id: "1597897569252-9df44c7de0db", by: "Chandrakant Sontakke", alt: "Woman in a mustard yellow saree with a red border, hands folded", title: "Turmeric yellow with a red border", note: "The most festive colour of the season. Wear it for the morning puja.", p: { name: "Turmeric yellow with a red border", query: "yellow cotton silk saree red border women", why: "", check: "" } },
@@ -37,6 +38,7 @@ export const LOOKS: Record<string, LookGroup[]> = {
     },
     {
       title: "Lehengas and kurta sets",
+      search: "lehenga choli",
       intro: "Easier than a saree when you're travelling, cooking or chasing children.",
       looks: [
         { id: "1668371679302-a8ec781e876e", by: "Ardy Arjun", alt: "Woman in a deep red lehenga with a matching blouse", title: "Half saree or lehenga", note: "A classic for younger women. Check whether it's stitched, semi-stitched or unstitched before you order.", p: { name: "Half saree or lehenga", query: "half saree langa voni women south indian", url: "https://www.amazon.in/dp/B0D6QX17FW", product: "Swami Studio half saree set, semi-stitched", why: "", check: "" } },
@@ -46,13 +48,14 @@ export const LOOKS: Record<string, LookGroup[]> = {
     },
     {
       title: "Jhumkas and earrings",
+      search: "jhumka earrings",
       intro: "Start here if your saree is simple. One good pair changes the whole outfit.",
       looks: [
         { id: "1714733831162-0a6e849141be", by: "Johny Silver", alt: "Pair of silver and gold tone jhumka earrings with pearls", title: "Jhumkas", note: "They finish an outfit on their own. Pick lighter ones for a long day.", p: { name: "Jhumkas", query: "jhumka earrings women traditional lightweight", why: "", check: "" } },
-        { id: "1653227907877-e097195908fb", by: "v.govindaraj raj", alt: "Large antique gold jhumkas with red and green stones", title: "Temple jhumkas", note: "Bold and traditional. Skip the necklace when you wear these.", p: { name: "Temple jhumkas", query: "temple jewellery jhumka earrings antique gold", why: "", check: "" } },
+        { id: "1653227907877-e097195908fb", by: "v.govindaraj raj", alt: "Large antique gold jhumkas with red and green stones", title: "Temple jhumkas", note: "Bold and traditional. Skip the necklace when you wear these.", p: { name: "Temple jhumkas", query: "temple jewellery jhumka earrings antique gold", url: "https://www.amazon.in/dp/B0CLJV93XQ", product: "BellaMoire temple jhumkas, Lakshmi design", why: "", check: "" } },
         { id: "1589095053205-8fc842336f4a", by: "Sayak Bala", alt: "Pair of bright gold bell-shaped jhumkas", title: "Plain gold bells", note: "The pair that goes with every saree you own.", p: { name: "Plain gold bells", query: "gold plated jhumka earrings traditional", why: "", check: "" } },
         { id: "1623133343364-04d1d1a26fcb", by: "injamul haque", alt: "Long gold earrings with red stones and small hanging bells", title: "Long drops with small bells", note: "Best with your hair tied back.", p: { name: "Long drops with small bells", query: "long jhumka earrings red stone gold", why: "", check: "" } },
-        { id: "1597055952513-4e9bce9345c3", by: "Mukul Kumar", alt: "Woman wearing a dark oxidised silver earring", title: "Oxidised silver", note: "Suits cotton sarees and kurtas, and looks less formal than gold.", p: { name: "Oxidised silver", query: "oxidised silver jhumka earrings", why: "", check: "" } },
+        { id: "1597055952513-4e9bce9345c3", by: "Mukul Kumar", alt: "Woman wearing a dark oxidised silver earring", title: "Oxidised silver", note: "Suits cotton sarees and kurtas, and looks less formal than gold.", p: { name: "Oxidised silver", query: "oxidised silver jhumka earrings", url: "https://www.amazon.in/dp/B0DXKYKRPJ", product: "Oxidised floral jhumkas, black stones", why: "", check: "" } },
         { id: "1652034277430-48daef4a6d9a", by: "manju", alt: "Jhumkas covered in small multicoloured stones on a display", title: "Multicolour stones", note: "One pair matches many outfits.", p: { name: "Multicolour stones", query: "multicolor stone jhumka earrings", why: "", check: "" } },
         { id: "1716461114307-6e6bf4e75ba5", by: "Johny Silver", alt: "Round silver tone earrings with black stones", title: "Round studs with black stones", note: "The light option for a long day.", p: { name: "Round studs with black stones", query: "oxidised silver round stud earrings women", why: "", check: "" } },
         { id: "1648291531524-97afa1c2ac30", by: "Samar Ahmad", alt: "Woman's ear with a gold hoop hung with pearls", title: "Hoops with pearls", note: "Festive with a kurta as well as a saree.", p: { name: "Hoops with pearls", query: "pearl chandbali hoop earrings gold", why: "", check: "" } },
@@ -61,6 +64,7 @@ export const LOOKS: Record<string, LookGroup[]> = {
     },
     {
       title: "Necklaces",
+      search: "gold plated necklace set",
       intro: "Choose either big earrings or a big necklace, not both.",
       looks: [
         { id: "1721103418312-b0057a8c31c2", by: "PRAHANT STUDIO", alt: "Gold necklace with a round stone pendant and small pearls on red", title: "Gold haram with a stone pendant", note: "One long necklace over a plain silk saree is enough.", p: { name: "Gold haram with a stone pendant", query: "gold plated long haram necklace set", why: "", check: "" } },
@@ -70,9 +74,10 @@ export const LOOKS: Record<string, LookGroup[]> = {
     },
     {
       title: "Bangles and anklets",
+      search: "bangles set",
       intro: "Check the size in the listing before the colour.",
       looks: [
-        { id: "1606293926249-ed22e446d476", by: "Sonika Agarwal", alt: "Two gold tone beaded bangles", title: "Bangles", note: "Check the inner size in the listing. Indian sizes run 2.2, 2.4, 2.6 and up.", p: { name: "Bangles", query: "gold plated bangles set women traditional", why: "", check: "" } },
+        { id: "1606293926249-ed22e446d476", by: "Sonika Agarwal", alt: "Two gold tone beaded bangles", title: "Bangles", note: "Check the inner size in the listing. Indian sizes run 2.2, 2.4, 2.6 and up.", p: { name: "Bangles", query: "gold plated bangles set women traditional", url: "https://www.amazon.in/dp/B08Y7N8Q52", product: "ZENEME gold plated bangles, set of four", why: "", check: "" } },
         { id: "1723144290967-b9a692207d04", by: "Koushalya Karthikeyan", alt: "Tall stack of blue, orange and purple bangles", title: "A mixed colour stack", note: "Pull two colours from your saree and one from the blouse.", p: { name: "A mixed colour stack", query: "multicolor glass bangles set women", why: "", check: "" } },
         { id: "1601482438629-346a273776af", by: "Vaibhav Nagare", alt: "Stack of pink and blue sparkling bangles", title: "Pink and blue sparkle", note: "For children and teenagers as much as adults.", p: { name: "Pink and blue sparkle", query: "pink blue silk thread bangles set", why: "", check: "" } },
         { id: "1724720790533-160d6280fd81", by: "Somesh Harshavardhan", alt: "Arm with gold, black and yellow bangles and hanging charms", title: "Gold with coloured bands", note: "Mix metal and glass so the stack isn't heavy.", p: { name: "Gold with coloured bands", query: "gold plated kada bangles set latkan", why: "", check: "" } },
@@ -81,6 +86,7 @@ export const LOOKS: Record<string, LookGroup[]> = {
     },
     {
       title: "Footwear",
+      search: "women juttis",
       intro: "For visiting, temples and the walk to the terrace.",
       looks: [
         { id: "1777980723342-3f841e08e45d", by: "Farhan Chohan", alt: "Orange embroidered juttis with small flowers", title: "Embroidered juttis", note: "Wear them at home for an hour first, because new pairs can pinch.", p: { name: "Embroidered juttis", query: "women embroidered juttis orange", why: "", check: "" } },
@@ -89,9 +95,10 @@ export const LOOKS: Record<string, LookGroup[]> = {
     },
     {
       title: "For men",
+      search: "men kurta",
       intro: "Simple, washable and comfortable in the sun.",
       looks: [
-        { id: "1768807478320-fcfd3929acb2", by: "Noor Alam", alt: "Man seated in a bright yellow kurta and white trousers", title: "Bright yellow kurta", note: "Works with a veshti, white trousers or jeans.", p: { name: "Bright yellow kurta", query: "men yellow cotton kurta festive", why: "", check: "" } },
+        { id: "1768807478320-fcfd3929acb2", by: "Noor Alam", alt: "Man seated in a bright yellow kurta and white trousers", title: "Bright yellow kurta", note: "Works with a veshti, white trousers or jeans.", p: { name: "Bright yellow kurta", query: "men yellow cotton kurta festive", url: "https://www.amazon.in/dp/B0C7LB62MR", product: "ANUJFH cotton blend kurta, yellow", why: "", check: "" } },
         { id: "1727835523545-70ee992b5763", by: "Firangi Yarn Menswear Brand", alt: "Man in a pale green kurta outdoors", title: "Pale green kurta", note: "Cool and quiet. Easy to match with a family colour theme.", p: { name: "Pale green kurta", query: "men pastel green cotton kurta", why: "", check: "" } },
       ],
     },
