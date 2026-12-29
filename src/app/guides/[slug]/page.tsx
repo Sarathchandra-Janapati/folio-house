@@ -3,6 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BuyLink } from "@/components/BuyLink";
 import { GuideList } from "@/components/GuideList";
+import { LookGrid } from "@/components/LookGrid";
+import { LOOKS } from "@/lib/looks";
 import { GUIDES } from "@/lib/guides";
 import { DISCLOSURE } from "@/lib/picks";
 
@@ -56,6 +58,16 @@ export default async function GuidePage({ params }: Props) {
           <BuyLink p={g.top.p} />
         </section>
 
+      </div>
+
+      {LOOKS[g.slug] && (
+        <div className="pt-14">
+          <p className="muted max-w-[68ch] text-[14px]">Photos are for ideas and come from Unsplash. The products linked under them will look different.</p>
+          {LOOKS[g.slug].map((x) => <LookGrid key={x.title} group={x} />)}
+        </div>
+      )}
+
+      <div className="mt-14 grid max-w-[900px] gap-14">
         <section className="grid gap-9">
           {g.steps.map((x) => (
             <div key={x.title} className="grid gap-3 border-t pt-6" style={{ borderColor: "var(--line)" }}>

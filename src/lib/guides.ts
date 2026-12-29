@@ -12,8 +12,8 @@ const find = (name: string, query: string): Pick => ({ name, query, why: "", che
 export const GUIDES: Guide[] = [
   {
     slug: "sankranti-outfits", topic: "Festive", pin: "pin-15-sankranti",
-    title: "What to wear for Sankranti and Pongal: easy festive outfits",
-    desc: "Simple Sankranti and Pongal outfit ideas for women, men and kids, with fabrics that stay comfortable from Bhogi to Kanuma.",
+    title: "What to wear for Sankranti and Pongal: 18 outfit ideas",
+    desc: "18 Sankranti and Pongal outfit ideas with photos: sarees, half sarees, kurta sets, jewellery and men's kurtas, plus fabrics that stay comfortable.",
     lede: "Pick one good fabric and one bright colour. You'll be up early, near a fire, in the kitchen and on the terrace, so comfort counts.",
     photo: { id: "photo-1717585679395-bbe39b5fb6bc", alt: "Folded silk sarees in lime, magenta and red with gold woven patterns and tassels", by: "Jainica Dhingra", page: "https://unsplash.com/photos/udCX1mvNFos" },
     top: { title: "A cotton-silk saree", body: "It has a soft festive sheen, weighs less than heavy silk and is easier to manage through a long day.", p: find("Cotton silk saree", "cotton silk saree zari border women festive") },

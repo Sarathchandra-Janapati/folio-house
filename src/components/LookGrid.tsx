@@ -1,0 +1,25 @@
+import { BuyLink } from "@/components/BuyLink";
+import { shot } from "@/lib/gallery";
+import type { LookGroup } from "@/lib/looks";
+
+export function LookGrid({ group }: { group: LookGroup }) {
+  return (
+    <section className="pt-12">
+      <h2 className="display-m">{group.title}</h2>
+      <p className="muted mt-3 max-w-[60ch]">{group.intro}</p>
+      <ul className="mt-7 grid grid-cols-2 gap-x-3 gap-y-8 md:grid-cols-3 md:gap-x-5 lg:grid-cols-4">
+        {group.looks.map((x) => (
+          <li key={x.id} className="flex min-w-0 flex-col gap-2">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={shot(x.id, 640, 800)} width={640} height={800} alt={x.alt} loading="lazy" className="block h-auto w-full rounded-[20px] bg-[#141416]" />
+            <h3 className="mt-2 text-[17px] font-semibold leading-snug">{x.title}</h3>
+            {x.p.product && <p className="mono text-muted">{x.p.product}</p>}
+            <p className="text-[14px]">{x.note}</p>
+            <p className="muted text-[12px]">Photo: {x.by}</p>
+            <div className="mt-auto pt-1 max-sm:[&_a]:w-full max-sm:[&_a]:gap-1 max-sm:[&_a]:px-2 max-sm:[&_a]:text-[12px]"><BuyLink p={x.p} /></div>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
