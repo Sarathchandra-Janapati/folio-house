@@ -18,6 +18,18 @@ export function SmoothScroll() {
   }, []);
   useEffect(() => {
     const l = (window as unknown as { __lenis?: Lenis }).__lenis;
+    const id = decodeURIComponent(window.location.hash.slice(1));
+    if (id && document.getElementById(id)) {
+      // Links to a section: wait for the page to lay out, then go to it.
+      const t = setTimeout(() => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        const y = el.getBoundingClientRect().top + window.scrollY - 90;
+        if (l) { l.resize(); l.scrollTo(y, { immediate: true, force: true }); }
+        else window.scrollTo(0, y);
+      }, 350);
+      return () => clearTimeout(t);
+    }
     if (l) l.scrollTo(0, { immediate: true });
     else window.scrollTo(0, 0);
   }, [pathname]);
