@@ -22,6 +22,8 @@ const pick = (name: string): Pick => {
 };
 const TASK_LIGHT: Pick = { name: "Adjustable desk lamp", query: "adjustable arm LED desk lamp study", why: "", check: "" };
 
+const photo = (w: number) => `https://images.unsplash.com/photo-1617850332221-2c039479d407?auto=format&fit=crop&crop=bottom&w=${w}&h=${Math.round((w * 2) / 3)}&q=78`;
+
 function Buy({ p }: { p: Pick }) {
   return (
     <a href={amazonUrl(p)} target="_blank" rel="sponsored nofollow noopener" aria-label={`${p.url ? "View" : "Browse"} ${p.name} on Amazon.in, paid link, opens in a new tab`} className={`btn ${p.url ? "btn-accent" : "btn-ghost"} btn-sm w-fit`}>
@@ -45,6 +47,22 @@ export default function DeskGuide() {
         <p className="lede">You need less than most desk setup videos suggest. Start with paper, pens and light. Add the rest when a project asks for it.</p>
         <p className="text-[15px]">{DISCLOSURE} Amazon.in links here are paid links. These are buying notes, not product tests.</p>
       </header>
+
+      <figure className="mt-10 max-w-[900px]">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={photo(1200)}
+          srcSet={`${photo(600)} 600w, ${photo(1200)} 1200w, ${photo(1800)} 1800w`}
+          sizes="(max-width: 948px) 100vw, 900px"
+          width={1200}
+          height={800}
+          alt="Open sketchbook with ink drawings beside fineliner pens, a steel ruler and a green cutting mat"
+          className="block h-auto w-full rounded-[26px]"
+        />
+        <figcaption className="muted mt-3 text-[13px]">
+          Photo by Charles Etoroma on <a href="https://unsplash.com/photos/text--2OX6WHRXSg" target="_blank" rel="noopener" className="ulink">Unsplash</a>
+        </figcaption>
+      </figure>
 
       <div className="mt-[clamp(40px,6vw,72px)] grid max-w-[900px] gap-14">
         <section className="glass grid gap-4 rounded-[26px] p-7">
