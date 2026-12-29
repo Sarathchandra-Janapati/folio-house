@@ -70,6 +70,15 @@ export default function Home() {
         <WorkGrid workIds={FEATURED} filterBy="discipline" />
       </section>
 
+      {/* Occasions */}
+      <section id="occasions" className="wrap scroll-mt-24 pt-[clamp(80px,10vw,140px)]">
+        <div className="mb-10">
+          <p className="label mb-3">What to wear</p>
+          <h2 className="display-l">What&apos;s the occasion?</h2>
+        </div>
+        <GuideList only={["wedding-guest-outfits", "birthday-outfits", "gen-z-outfits", "gen-alpha-kids-outfits"]} />
+      </section>
+
       {/* Guides */}
       <section className="wrap pt-[clamp(80px,10vw,140px)]">
         <div className="mb-10 flex flex-wrap items-end justify-between gap-6">

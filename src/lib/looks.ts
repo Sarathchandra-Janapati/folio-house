@@ -182,6 +182,127 @@ export const LOOKS: Record<string, LookGroup[]> = {
       ],
     },
   ],
+  "wedding-guest-outfits": [
+    {
+      title: "Haldi and mehndi",
+      intro: "Yellow, comfortable and easy to wash. Turmeric stains, so save your best silk.",
+      looks: [
+        { id: "1771929837105-122c2aab8a04", by: "AJOY DAS", alt: "Smiling woman in a yellow outfit in front of marigolds", title: "All yellow", note: "The classic haldi colour. Choose cotton or georgette.", p: { name: "All yellow", query: "yellow haldi dress for women", why: "", check: "" } },
+        { id: "1758314244373-9855680cdbf2", by: "Tasnim Chowdhury", alt: "Woman in yellow with a dark green scarf and red bangles", title: "Yellow with deep green", note: "A second colour keeps yellow from looking plain.", p: { name: "Yellow with deep green", query: "yellow green lehenga choli haldi", why: "", check: "" } },
+        { id: "1781154109400-ac768a5a79cc", by: "Mehedi Hasan", alt: "Woman in a yellow outfit with flower jewellery", title: "Flower jewellery", note: "Light, cheap and made for daytime photos.", p: { name: "Flower jewellery", query: "haldi flower jewellery set artificial", why: "", check: "" } },
+        { id: "1771992230380-bc023f41771e", by: "Rejaul Karim", alt: "Hand covered in mehndi with marigolds", title: "Mehndi and marigold", note: "Wear short or wide sleeves so the mehndi can dry.", p: { name: "Mehndi and marigold", query: "mehndi outfit green kurta set women", why: "", check: "" } },
+      ],
+    },
+    {
+      title: "The wedding",
+      intro: "Leave bridal red and heavy gold to the couple.",
+      looks: [
+        { id: "1779475559689-a19f9c339352", by: "Jose Nicdao", alt: "Couple in a lavender lehenga and a navy kurta", title: "Lavender and navy", note: "Soft colour for her, dark for him. They match without being identical.", p: { name: "Lavender and navy", query: "lavender lehenga choli wedding guest", why: "", check: "" } },
+        { id: "1715090555502-2be2dedc7615", by: "Hitesh Patel", alt: "Couple in an embroidered maroon lehenga and pale sherwani", title: "Heavy embroidery", note: "Best for close family. Try it on and walk up stairs before the day.", p: { name: "Heavy embroidery", query: "embroidered maroon lehenga choli", why: "", check: "" } },
+        { id: "1630526720753-aa4e71acf67d", by: "Sean Williams", alt: "Couple in red and cream wedding clothes by a river", title: "Red and cream", note: "A look for the couple. Guests can borrow the cream.", p: { name: "Red and cream", query: "red bridal lehenga dupatta set", why: "", check: "" } },
+      ],
+    },
+    {
+      title: "Men",
+      intro: "Fit matters more than embroidery. Allow a week for alterations.",
+      looks: [
+        { id: "1729347917808-e3e35a462fec", by: "Yogesh Shinde", alt: "Man in an ivory sherwani and patterned turban", title: "Ivory sherwani", note: "Clean and formal. Good for the groom's brothers.", p: { name: "Ivory sherwani", query: "men ivory sherwani wedding", why: "", check: "" } },
+        { id: "1678805408312-04e5fd7a9dcc", by: "Arun Prakash", alt: "Beige bandhgala jacket with a red pocket square", title: "Bandhgala jacket", note: "Wear it over a kurta now, and with trousers later.", p: { name: "Bandhgala jacket", query: "men beige nehru jacket kurta set", url: "https://www.amazon.in/dp/B0BSXSPMGK", product: "TS Lifestyle kurta pyjama and Nehru jacket set", why: "", check: "" } },
+        { id: "1633104502646-eb5ea88b3190", by: "Rupinder Singh", alt: "Man in a pink turban and sunglasses", title: "Pink safa", note: "A ready-tied turban saves time. Measure your head first.", p: { name: "Pink safa", query: "readymade wedding turban safa men pink", why: "", check: "" } },
+      ],
+    },
+  ],
+  "birthday-outfits": [
+    {
+      title: "Dresses for the birthday girl",
+      intro: "Pick one thing to stand out: the colour, the shine or the shape.",
+      looks: [
+        { id: "1765870974143-8b2b6264c712", by: "FOTOGRAFÍA EDITORIAL", alt: "Woman in a silver sequin dress", title: "Silver sequins", note: "Shine is enough on its own. Keep jewellery small.", p: { name: "Silver sequins", query: "silver sequin party dress women", why: "", check: "" } },
+        { id: "1765870974380-177941ed2760", by: "FOTOGRAFÍA EDITORIAL", alt: "Woman in a red dress with ruffled sleeves", title: "Red with ruffle sleeves", note: "Easy to spot in every group photo.", p: { name: "Red with ruffle sleeves", query: "red ruffle sleeve party dress women", why: "", check: "" } },
+        { id: "1770460620077-b73174b3d5d5", by: "Zaven Baghdasaryan", alt: "Woman in a short black dress", title: "Little black dress", note: "You'll wear it again. Change the earrings and shoes.", p: { name: "Little black dress", query: "black skater dress women party", why: "", check: "" } },
+        { id: "1776841818487-3383b74bf1f8", by: "gabbiistudios", alt: "Woman in a dark strapless dress on a staircase", title: "Dark and strapless", note: "Check the lining and grip at the top so it stays up.", p: { name: "Dark and strapless", query: "brown bodycon midi dress party", url: "https://www.amazon.in/dp/B0F4NSKB3M", product: "Sheux printed bodycon midi dress", why: "", check: "" } },
+      ],
+    },
+    {
+      title: "Dinner and big parties",
+      intro: "For milestone birthdays: 18, 21, 30, 50.",
+      looks: [
+        { id: "1765229279443-f9eec8ba945b", by: "FOTOGRAFÍA EDITORIAL", alt: "Woman in a long red gown with a slit", title: "Long red gown", note: "Check the length with the shoes you'll wear.", p: { name: "Long red gown", query: "red long gown side slit women", why: "", check: "" } },
+        { id: "1765871424529-14c515b1f4f5", by: "FOTOGRAFÍA EDITORIAL", alt: "Woman in a full dark green gown", title: "Emerald gown", note: "Deep green suits evening light.", p: { name: "Emerald gown", query: "emerald green gown women party", why: "", check: "" } },
+      ],
+    },
+    {
+      title: "Men",
+      intro: "A jacket turns any plain outfit into a party outfit.",
+      looks: [
+        { id: "1642886513448-6e6997b8de4a", by: "Mohamad Khosravi", alt: "Man in a rust blazer walking down steps", title: "Rust blazer", note: "Warm colour, dark trousers, done.", p: { name: "Rust blazer", query: "men rust brown casual blazer", why: "", check: "" } },
+        { id: "1618886614638-80e3c103d31a", by: "Mohamad Khosravi", alt: "Man in a black shirt, jacket and trousers", title: "All black", note: "Hard to get wrong. Mix textures so it isn't flat.", p: { name: "All black", query: "men black blazer slim fit", why: "", check: "" } },
+        { id: "1622450180332-3da1126f10a4", by: "Mohamad Khosravi", alt: "Man in a light blue blazer and grey trousers", title: "Light blue blazer", note: "For lunch or a daytime party.", p: { name: "Light blue blazer", query: "men light blue blazer casual", why: "", check: "" } },
+        { id: "1697319501786-8f5dc64326ad", by: "Mohamad Khosravi", alt: "Man in a beige blazer over a black shirt", title: "Beige over black", note: "Swap the shirt for a plain T-shirt to relax it.", p: { name: "Beige over black", query: "men beige blazer casual", why: "", check: "" } },
+      ],
+    },
+  ],
+  "gen-z-outfits": [
+    {
+      title: "Baggy denim",
+      intro: "The base of most outfits here. Fitted at the waist, loose below.",
+      looks: [
+        { id: "1610241532145-96771e5088e8", by: "Happy Face Emoji", alt: "Person in wide blue jeans and a black top", title: "Wide jeans, short top", note: "A shorter top shows the shape of the jeans.", p: { name: "Wide jeans, short top", query: "women wide leg baggy jeans high waist", why: "", check: "" } },
+        { id: "1774413511100-54f34b2912e5", by: "Jadon Johnson", alt: "Person in a yellow sweatshirt and wide jeans", title: "One bright top", note: "Keep the jeans plain and let the colour work.", p: { name: "One bright top", query: "oversized yellow sweatshirt unisex", why: "", check: "" } },
+        { id: "1684791325197-88f1e5988ab0", by: "Godz1", alt: "Woman in baggy jeans and a dark jacket", title: "Jacket and light wash", note: "Layers you can take off as the day warms up.", p: { name: "Jacket and light wash", query: "light blue baggy jeans women", why: "", check: "" } },
+        { id: "1674075872359-a174bc7ed420", by: "Jayson Hinrichsen", alt: "Person sitting in very wide faded jeans", title: "Extra wide", note: "Go for a length that just touches the shoe.", p: { name: "Extra wide", query: "men baggy jeans loose fit", why: "", check: "" } },
+        { id: "1762343291672-4434dbabb537", by: "Zulfugar Karimov", alt: "Two women in wide jeans and wide white trousers", title: "Matching with a friend", note: "Same shape, different colour.", p: { name: "Matching with a friend", query: "women wide leg white trousers", why: "", check: "" } },
+      ],
+    },
+    {
+      title: "Loose trousers and cargos",
+      intro: "Cooler than denim for Indian weather.",
+      looks: [
+        { id: "1723985413305-c4311f653f4a", by: "Filip Rankovic Grobgaard", alt: "Woman in wide dark trousers and an orange top", title: "Wide trousers", note: "Smart enough for college presentations.", p: { name: "Wide trousers", query: "women wide leg trousers high waist", why: "", check: "" } },
+        { id: "1588059932864-01f05e52d0d7", by: "Antonio La Rocca", alt: "Person in patchwork blue trousers near red shelves", title: "Patchwork", note: "One loud piece per outfit.", p: { name: "Patchwork", query: "patchwork cargo pants unisex", why: "", check: "" } },
+        { id: "1634001112793-60a4c8f34875", by: "Pavel Pjatakov", alt: "Woman in a pink jacket and grey trousers at dusk", title: "Pastel on grey", note: "Soft colour on top, calm below.", p: { name: "Pastel on grey", query: "women pastel jacket oversized", why: "", check: "" } },
+      ],
+    },
+    {
+      title: "Layers and extras",
+      intro: "Small things that finish the look.",
+      looks: [
+        { id: "1603152696889-20887e053b37", by: "Jason Tran", alt: "Woman in a long white coat and jeans", title: "Long light layer", note: "In warm cities, use a thin long shirt instead of a coat.", p: { name: "Long light layer", query: "women long shrug white cotton", why: "", check: "" } },
+        { id: "1622445272054-ef281b3b8639", by: "Mediamodifier", alt: "Woman in a white outfit carrying a white tote", title: "Plain tote", note: "Canvas holds a laptop and washes well.", p: { name: "Plain tote", query: "canvas tote bag women with zip", why: "", check: "" } },
+        { id: "1699720212404-48638a108824", by: "Phạm Trần Hoàn Thịnh", alt: "Person wearing white over-ear headphones", title: "Headphones as an accessory", note: "Match them to your shoes or bag.", p: { name: "Headphones as an accessory", query: "white over ear wireless headphones", why: "", check: "" } },
+      ],
+    },
+  ],
+  "gen-alpha-kids-outfits": [
+    {
+      title: "Everyday clothes",
+      intro: "Soft, washable and easy to put on alone. Buy a little big, not a lot.",
+      looks: [
+        { id: "1625666234464-69fe1e5c44cc", by: "Joshua Thomas", alt: "Row of plain coloured tops on hangers", title: "Plain colours", note: "Let them choose the colour. They'll wear it more.", p: { name: "Plain colours", query: "kids plain cotton t shirts combo pack", why: "", check: "" } },
+        { id: "1572005700111-a96a2cb503c2", by: "Adriana Chionetti", alt: "White dress with small red flowers on a hanger", title: "Small flowers", note: "Soft cotton that doesn't need ironing much.", p: { name: "Small flowers", query: "girls floral cotton frock", why: "", check: "" } },
+        { id: "1632337949070-1fdb69fe2159", by: "Signature June", alt: "Cream clothes with a small wooden hanger", title: "Soft cream basics", note: "Good for photos, less good for mango season.", p: { name: "Soft cream basics", query: "kids cotton co ord set beige", why: "", check: "" } },
+        { id: "1783882509764-15cea66817d2", by: "Alexander Kaufmann", alt: "Bright printed children's clothes on a rail", title: "Fun prints", note: "Printed tops hide small stains.", p: { name: "Fun prints", query: "kids printed cotton t shirt shorts set", why: "", check: "" } },
+      ],
+    },
+    {
+      title: "Birthdays and weddings",
+      intro: "Dressy, but they still need to run, sit and eat.",
+      looks: [
+        { id: "1572005673041-035dec825e2d", by: "Adriana Chionetti", alt: "Pale blue child's dress with a round collar", title: "Round collar dress", note: "Neat and simple. Check the lining isn't scratchy.", p: { name: "Round collar dress", query: "girls peter pan collar party dress", why: "", check: "" } },
+        { id: "1724891793770-49b41a5c9731", by: "Nellie Adamyan", alt: "Light green child's dress on a hanger", title: "Light green with ruffles", note: "Pretty without heavy net.", p: { name: "Light green with ruffles", query: "girls green cotton party dress", why: "", check: "" } },
+        { id: "1712316472432-5077f81567bc", by: "Shadya Lokas", alt: "Rail of small colourful clothes", title: "Festive set", note: "For weddings, try a cotton kurta set with an elastic waist.", p: { name: "Festive set", query: "kids cotton kurta pajama set festive", why: "", check: "" } },
+      ],
+    },
+    {
+      title: "Shoes",
+      intro: "Measure both feet standing up. Leave a thumb's width at the front.",
+      looks: [
+        { id: "1678192568478-9488ee55def6", by: "Kawê Rodrigues", alt: "Small turquoise shoes with straps", title: "Strap shoes", note: "Straps are quicker than laces for small children.", p: { name: "Strap shoes", query: "kids velcro sneakers", why: "", check: "" } },
+        { id: "1720019315435-b10b01792d9f", by: "Elie Dagher", alt: "Grey-blue canvas sneakers", title: "Canvas sneakers", note: "Light, and fine for school trips.", p: { name: "Canvas sneakers", query: "kids canvas sneakers", why: "", check: "" } },
+        { id: "1604400389379-bd02bdc0f022", by: "kabita Darlami", alt: "Pair of white chunky sneakers", title: "White sneakers", note: "Match everything. Keep wipes nearby.", p: { name: "White sneakers", query: "kids white sneakers", why: "", check: "" } },
+      ],
+    },
+  ],
 };
 
 // Exact Amazon products without a photo of our own.

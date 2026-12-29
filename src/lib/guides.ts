@@ -11,6 +11,70 @@ const find = (name: string, query: string): Pick => ({ name, query, why: "", che
 
 export const GUIDES: Guide[] = [
   {
+    slug: "wedding-guest-outfits", topic: "Wedding", pin: "pin-20-wedding",
+    title: "What to wear to an Indian wedding: 10 outfit ideas",
+    desc: "10 Indian wedding outfit ideas with photos: haldi, mehndi and wedding day looks for women and men, with links to shop.",
+    lede: "Match the outfit to the event. Haldi is messy, mehndi is long, and the wedding is where you dress up.",
+    photo: { id: "photo-1779475559689-a19f9c339352", alt: "Couple in a lavender lehenga and a navy kurta", by: "Jose Nicdao" },
+    top: { title: "A light lehenga or kurta set", body: "Easier than a heavy one. You can repeat it with a different dupatta.", p: find("Light lehenga set", "light weight lehenga choli wedding guest") },
+    steps: [
+      { title: "1. Ask about the dress code", body: "Many families choose a colour for each event. Ask before you order." },
+      { title: "2. Start with the longest event", body: "Choose the most comfortable outfit for the day you'll stand the most." },
+      { title: "3. Repeat smartly", body: "One plain kurta with two dupattas or jackets covers two events." },
+    ],
+    notes: [
+      { title: "Order early", body: ["Blouses and sherwanis often need altering. Check the delivery date for your pin code and allow a week for a tailor."] },
+    ],
+  },
+  {
+    slug: "birthday-outfits", topic: "Birthday", pin: "pin-21-birthday",
+    title: "Birthday outfit ideas: 10 looks for women and men",
+    desc: "10 birthday outfit ideas with photos: sequin dresses, gowns, a little black dress and blazers for men, with links to shop.",
+    lede: "Choose by the plan, not the trend. Dinner, club and house party all need different clothes.",
+    photo: { id: "photo-1765870974143-8b2b6264c712", alt: "Woman in a silver sequin dress", by: "FOTOGRAFÍA EDITORIAL" },
+    top: { title: "A plain dress in a strong colour", body: "Red, green or black looks good in photos and works again later.", p: find("Party dress", "women party dress midi solid colour") },
+    steps: [
+      { title: "1. Check the place", body: "Long gowns suit hotels. For a house party, choose something you can sit on the floor in." },
+      { title: "2. Choose one bold thing", body: "Sequins, colour or a slit. Not all three." },
+      { title: "3. Do a phone photo test", body: "Take one photo with flash the night before. Some fabrics turn see-through." },
+    ],
+    notes: [
+      { title: "Sizing", body: ["Use the size chart in the listing, not your usual size. Read what reviewers say about the fit."] },
+    ],
+  },
+  {
+    slug: "gen-z-outfits", topic: "Gen Z", pin: "pin-22-gen-z",
+    title: "Gen Z outfit ideas: 11 easy looks",
+    desc: "11 Gen Z outfit ideas with photos: baggy jeans, wide trousers, oversized tops, totes and headphones, with links to shop.",
+    lede: "Loose shapes, one strong piece, and things you already own.",
+    photo: { id: "photo-1610241532145-96771e5088e8", alt: "Person in wide blue jeans and a black top", by: "Happy Face Emoji" },
+    top: { title: "One pair of wide jeans", body: "They work with every top on this page.", p: find("Wide leg jeans", "women wide leg baggy jeans high waist") },
+    steps: [
+      { title: "1. Balance the shape", body: "Loose below, shorter or tucked on top. Or the other way round." },
+      { title: "2. Two calm pieces, one loud", body: "It keeps the outfit from looking like a costume." },
+      { title: "3. Try second-hand first", body: "Older denim is often thicker. Check family cupboards too." },
+    ],
+    notes: [
+      { title: "Before you buy jeans", body: ["Measure a pair that fits you: waist, rise and inside leg. Compare those with the listing."] },
+    ],
+  },
+  {
+    slug: "gen-alpha-kids-outfits", topic: "Gen Alpha", pin: "pin-23-gen-alpha",
+    title: "Gen Alpha outfits: 10 kids' clothing ideas",
+    desc: "10 clothing ideas for Gen Alpha kids: everyday cotton, birthday and wedding outfits, and easy shoes, with links to shop.",
+    lede: "For parents. Clothes that kids can move in and will agree to wear.",
+    photo: { id: "photo-1625666234464-69fe1e5c44cc", alt: "Row of plain coloured tops on hangers", by: "Joshua Thomas" },
+    top: { title: "Plain cotton tops in colours they pick", body: "You'll wash them most, so buy these first.", p: find("Kids cotton tops", "kids cotton t shirts pack of 5") },
+    steps: [
+      { title: "1. Buy by height", body: "Age labels vary a lot between brands. Height and chest are safer." },
+      { title: "2. Feel the inside", body: "Look for soft seams, no scratchy net and no tight elastic." },
+      { title: "3. Let them choose between two", body: "You set the limits, they make the choice." },
+    ],
+    notes: [
+      { title: "Safety", body: ["For small children, avoid long cords at the neck and loose buttons or beads they could swallow."] },
+    ],
+  },
+  {
     slug: "small-home-decor-ideas", topic: "Home", pin: "pin-19-home-ideas",
     title: "Home decor ideas for Indian flats: 35 small changes",
     desc: "35 home decor ideas with photos for Indian flats: warm lamps, cushions, balcony seating, wall frames, plants, vases and Indian craft, with links to shop.",
