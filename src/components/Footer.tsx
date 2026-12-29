@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { DISCIPLINES } from "@/lib/data";
 import { STUDIO } from "@/lib/studio";
+import { DISCLOSURE } from "@/lib/picks";
 
 export function Footer() {
   return (
@@ -10,6 +11,7 @@ export function Footer() {
           <p className="label">Folio House</p>
           <p className="max-w-[36ch] text-[18px] leading-snug">A portfolio home for independent designers, and a place for clients to hire them directly.</p>
           <p className="mono mt-2 text-muted">Designers and projects shown are sample content. Photos: Unsplash. Video: Pexels.</p>
+          <p className="text-[13px] text-muted"><Link href="/picks/" className="ulink hover:text-ink">Design picks</Link>: {DISCLOSURE}</p>
         </div>
         <div>
           <p className="label mb-4">Disciplines</p>

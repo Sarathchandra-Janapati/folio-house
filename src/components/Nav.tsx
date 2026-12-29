@@ -101,6 +101,7 @@ export function Nav() {
             </div>
             <Link href="/work/" className={link("/work")}>Work</Link>
             <Link href="/designers/" className={link("/designers")}>Designers</Link>
+            <Link href="/picks/" className={`hidden lg:block ${link("/picks")}`}>Picks</Link>
             <Link href="/studio/" className={link("/studio")}>Get a site like this</Link>
           </nav>
 
@@ -148,6 +149,7 @@ export function Nav() {
               <motion.div className="mt-8 grid gap-3 text-[17px]" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.55 }}>
                 <Link href="/work/">All work</Link>
                 <Link href="/designers/">Designers</Link>
+                <Link href="/picks/">Design picks</Link>
                 <Link href="/saved/">Saved work ({saved.length})</Link>
                 <Link href="/studio/">Get a site like this</Link>
                 <Link href="/join/" className="btn btn-accent mt-4">List your work</Link>
