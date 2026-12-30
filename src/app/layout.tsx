@@ -13,6 +13,7 @@ import { Shell } from "@/components/Shell";
 const PREVIEW = process.env.NEXT_PUBLIC_PREVIEW === "1";
 
 export const metadata: Metadata = {
+  other: { "p:domain_verify": "47492111fdcf79ade6fa08e3c7415532" }, // Pinterest website claim; keep
   ...(PREVIEW ? { robots: { index: false, follow: false } } : {}),
   title: { default: "Folio House · What to wear and buy, with photos", template: "%s · Folio House" },
   description:
