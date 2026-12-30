@@ -114,7 +114,7 @@ export const LOOKS: Record<string, LookGroup[]> = {
     },
     {
       title: "Decorate the house",
-      intro: "For the front door, the puja corner and the terrace. Buy these first, because decorations sell out before the festival.",
+      intro: "For the front door, the puja corner and the terrace. Order these early so they arrive in time.",
       looks: [
         { id: "1666352571312-db1557140bc4", by: "Rahul Joglekar", alt: "Cut-out rangoli in green, red and white with small lamps", title: "Ready-made rangoli", note: "Lay it down and pick it up later. Good if you have no time for a muggu.", p: { name: "Ready-made rangoli", query: "ready made rangoli mat floor decoration", why: "", check: "" } },
         { id: "1605302977140-6572a4421aef", by: "Jyoti Singh", alt: "Clay lamp on a bright pink and blue rangoli", title: "Rangoli colours", note: "Buy a set with a stencil if you're not used to drawing.", p: { name: "Rangoli colours", query: "rangoli colour powder set with stencils", why: "", check: "" } },
