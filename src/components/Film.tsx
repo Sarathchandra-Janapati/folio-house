@@ -5,7 +5,7 @@ import { useReducedMotion } from "motion/react";
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
 // Loads near the viewport, plays silently while on screen, stays on the poster for reduced motion.
-export function SareeFilm() {
+export function Film({ name, label }: { name: string; label: string }) {
   const ref = useRef<HTMLVideoElement>(null);
   const reduce = useReducedMotion();
   const [near, setNear] = useState(false);
@@ -17,7 +17,7 @@ export function SareeFilm() {
     return () => io.disconnect();
   }, [reduce, near]);
   return (
-    <video ref={ref} src={near ? `${BASE}/media/red-saree.mp4` : undefined} poster={`${BASE}/media/red-saree.jpg`} width={720} height={1280} controls muted loop playsInline preload="none"
-      aria-label="AI-made video of a woman in a red silk saree walking, turning and opening the gold pallu" className="block aspect-[9/16] h-auto w-full bg-[var(--raised)] object-cover" />
+    <video ref={ref} src={near ? `${BASE}/media/${name}.mp4` : undefined} poster={`${BASE}/media/${name}.jpg`} width={720} height={1280} controls muted loop playsInline preload="none"
+      aria-label={label} className="block aspect-[9/16] h-auto w-full bg-[var(--raised)] object-cover" />
   );
 }

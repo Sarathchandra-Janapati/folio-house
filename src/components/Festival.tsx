@@ -2,7 +2,7 @@ import { FESTIVAL_DAYS } from "@/lib/full-looks";
 import { shot } from "@/lib/gallery";
 import type { Pick } from "@/lib/picks";
 import { ItemList } from "./ItemList";
-import { SareeFilm } from "./SareeFilm";
+import { Film } from "./Film";
 
 const url = (id: string, w: number, h: number) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&h=${h}&q=80`;
 const Img = ({ src, w, h, alt, className = "" }: { src: string; w: number; h: number; alt: string; className?: string }) => (
@@ -26,26 +26,48 @@ export function FestivalCover() {
 }
 
 const s = (name: string, query: string): Pick => ({ name, query, why: "", check: "" });
-const FILM: [string, Pick][] = [
-  ["Saree", s("Red silk saree, wide gold border", "red kanjivaram silk saree wide gold zari border")],
-  ["Blouse", s("Red blouse with gold sleeves", "red silk readymade blouse gold zari border sleeves")],
-  ["Earrings", s("Gold jhumkas with pearls", "gold plated jhumka earrings pearls traditional")],
-  ["Necklace", s("Gold chain with a round pendant", "gold plated long chain round pendant traditional women")],
-  ["Hair", s("Jasmine string", "artificial jasmine gajra hair")],
-];
+type FilmData = { id: string; file: string; label: string; credit: string; title: string; body: string; items: [string, Pick][] };
+const FILMS: Record<string, FilmData> = {
+  "sankranti-outfits": {
+    id: "saree-video", file: "red-saree", label: "AI-made video of a woman in a red silk saree walking, turning and opening the gold pallu",
+    credit: "AI-made model and video. Saree photo: Souravi Sinha, Unsplash.", title: "See the red silk saree move",
+    body: "Watch how it falls when she walks, how it looks from the back, and the gold pallu opened out.",
+    items: [
+      ["Saree", s("Red silk saree, wide gold border", "red kanjivaram silk saree wide gold zari border")],
+      ["Blouse", s("Red blouse with gold sleeves", "red silk readymade blouse gold zari border sleeves")],
+      ["Earrings", s("Gold jhumkas with pearls", "gold plated jhumka earrings pearls traditional")],
+      ["Necklace", s("Gold chain with a round pendant", "gold plated long chain round pendant traditional women")],
+      ["Hair", s("Jasmine string", "artificial jasmine gajra hair")],
+    ],
+  },
+  "sankranti-office-wear": {
+    id: "office-video", file: "office-kurta", label: "AI-made video of a woman in a red kurta set turning around in an office, then close-ups of the dupatta, bag, earrings and shoes",
+    credit: "AI-made model, clothes and video.", title: "Office fit check: red kurta set",
+    body: "One easy outfit for the office celebration, from the front, the back and up close.",
+    items: [
+      ["Kurta set", s("Red straight kurta with pants", "red cotton silk straight kurta pant set women gold border")],
+      ["Dupatta", s("Cream block print dupatta", "cream red block print cotton dupatta tassels")],
+      ["Bag", s("Beige work bag", "beige structured handbag women office")],
+      ["Earrings", s("Small gold jhumkas", "small gold plated jhumka earrings")],
+      ["Shoes", s("Tan juttis", "women tan leather juttis")],
+    ],
+  },
+};
 
-// The saree video with everything she is wearing beside it.
-export function FestivalFilm() {
+// A short outfit video with everything she is wearing beside it.
+export function OutfitFilm({ slug }: { slug: string }) {
+  const f = FILMS[slug];
+  if (!f) return null;
   return (
-    <section id="saree-video" aria-labelledby="saree-video-t" className="scroll-mt-24 grid grid-cols-1 items-center gap-8 pt-16 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] md:gap-14 md:pt-24">
+    <section id={f.id} aria-labelledby={`${f.id}-t`} className="scroll-mt-24 grid grid-cols-1 items-center gap-8 pt-16 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] md:gap-14 md:pt-24">
       <figure className="mx-auto w-full max-w-[440px]">
-        <SareeFilm />
-        <figcaption className="muted mt-2 text-[15px]">AI-made model and video. Saree photo: Souravi Sinha, Unsplash. The products linked here will look different.</figcaption>
+        <Film name={f.file} label={f.label} />
+        <figcaption className="muted mt-2 text-[15px]">{f.credit} The products linked here will look different.</figcaption>
       </figure>
       <div>
-        <h2 id="saree-video-t" className="display-l max-w-[12ch]">See the red silk saree move</h2>
-        <p className="mb-6 mt-4 max-w-[48ch]">Watch how it falls when she walks, how it looks from the back, and the gold pallu opened out.</p>
-        <ItemList items={FILM} />
+        <h2 id={`${f.id}-t`} className="display-l max-w-[12ch]">{f.title}</h2>
+        <p className="mb-6 mt-4 max-w-[48ch]">{f.body}</p>
+        <ItemList items={f.items} />
       </div>
     </section>
   );

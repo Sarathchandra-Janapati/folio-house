@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BuyLink } from "@/components/BuyLink";
-import { FestivalCover, FestivalDays, FestivalFilm, Jasmine, Muggu } from "@/components/Festival";
+import { FestivalCover, FestivalDays, OutfitFilm, Jasmine, Muggu } from "@/components/Festival";
 import { FullLooks } from "@/components/FullLooks";
 import { MoreTopics } from "@/components/MoreTopics";
 import { Clips } from "@/components/Clips";
@@ -59,7 +59,7 @@ export default async function GuidePage({ params }: Props) {
         )}
       </header>
 
-      {fest && <FestivalFilm />}
+      <OutfitFilm slug={g.slug} />
 
       <section aria-labelledby="first" className="mt-16 max-w-[900px] border-t border-[var(--ink)] pt-6">
         <p className="text-[17px] text-muted">If you buy only one thing</p>
