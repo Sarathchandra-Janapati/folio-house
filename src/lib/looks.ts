@@ -34,6 +34,12 @@ export const LOOKS: Record<string, LookGroup[]> = {
         { id: "1610030468706-9a6dbad49b0a", by: "Bulbul Ahmed", alt: "Woman twirling in a rust silk saree with a beige pallu", title: "Rust silk with a beige pallu", note: "Plain and heavy, so the pleats stay in place.", p: { name: "Rust silk with a beige pallu", query: "rust orange plain silk saree", why: "", check: "" } },
         { id: "1769275061202-cf3ef67d7279", by: "Dhruv vishwakarma", alt: "Woman reaching for yellow flowers in a pink and yellow tie-dye saree", title: "Pink and yellow tie-dye", note: "Light to wear, for a daytime visit.", p: { name: "Pink and yellow tie-dye", query: "pink yellow tie dye georgette saree", why: "", check: "" } },
         { id: "1615886753866-79396abc446e", by: "Sabesh Photography LTD", alt: "Woman in a sheer navy saree standing in a field", title: "Sheer navy", note: "Good for evenings. Pin the pallu well if it's windy.", p: { name: "Sheer navy", query: "navy blue organza saree", why: "", check: "" } },
+        { id: "1705164454907-a04fe248f675", by: "Debojyoti Dutta", alt: "Woman in a red saree with a wide silver border on a pink background", title: "Red with a wide silver border", note: "For the puja or a temple visit. Silver jewellery matches the border.", p: { name: "Red with a wide silver border", query: "red silk saree silver zari border", why: "", check: "" } },
+        { id: "1693023656257-87c142566ad3", by: "Gautham Krishna", alt: "Woman in a dark blue saree with a yellow pallu", title: "Dark blue with a yellow pallu", note: "Dark enough for cooking, and bright enough for photos.", p: { name: "Dark blue with a yellow pallu", query: "blue saree yellow pallu cotton silk", why: "", check: "" } },
+        { id: "1761125135357-99cbe52a6271", by: "Sunil Chandra Sharma", alt: "Smiling woman in a black saree with a red border and red blouse", title: "Black with a red border", note: "Some families don't wear black to a puja. Ask at home first.", p: { name: "Black with a red border", query: "black saree red border cotton silk", why: "", check: "" } },
+        { id: "1739429942851-9083ee185d3d", by: "Mehedi Hasan", alt: "Woman in a white and green saree with a deep pink blouse", title: "White and green with a pink blouse", note: "Light for a sunny morning. The pink blouse adds the colour.", p: { name: "White and green with a pink blouse", query: "white green silk saree pink blouse", why: "", check: "" } },
+        { id: "1610189026205-27510cfc52f8", by: "Bulbul Ahmed", alt: "Three women in matching purple sarees", title: "Purple for sisters or friends", note: "Choose one colour together, then let each person pick her own border.", p: { name: "Purple for sisters or friends", query: "purple silk saree woven border", why: "", check: "" } },
+        { id: "1588140686379-1b76a52103dc", by: "Souravi Sinha", alt: "Folded red silk sarees with broad gold borders", title: "Red silk for a gift", note: "A safe choice for a mother or an aunt. Check if a blouse piece is included.", p: { name: "Red silk for a gift", query: "red kanjivaram style silk saree with blouse piece", why: "", check: "" } },
       ],
     },
     {
@@ -44,6 +50,7 @@ export const LOOKS: Record<string, LookGroup[]> = {
         { id: "1668371679302-a8ec781e876e", by: "Ardy Arjun", alt: "Woman in a deep red lehenga with a matching blouse", title: "Half saree or lehenga", note: "A classic for younger women. Check whether it's stitched, semi-stitched or unstitched before you order.", p: { name: "Half saree or lehenga", query: "half saree langa voni women south indian", url: "https://www.amazon.in/dp/B0D6QX17FW", product: "Swami Studio half saree set, semi-stitched", why: "", check: "" } },
         { id: "1708534419572-6e6614a53ca1", by: "Dhruv vishwakarma", alt: "Woman in a maroon kurta with white embroidery", title: "Embroidered kurta set", note: "Neat and comfortable. A cotton one works again for the office.", p: { name: "Embroidered kurta set", query: "women embroidered cotton kurta set with dupatta", why: "", check: "" } },
         { id: "1765529374927-052599af9c82", by: "IMANA", alt: "Smiling woman in a floral orange and blue printed outfit", title: "Printed co-ord or kurta set", note: "Bright and low effort. Good for visiting relatives.", p: { name: "Printed co-ord or kurta set", query: "women floral printed cotton kurta pant set", why: "", check: "" } },
+        { id: "1574847872646-abff244bbd87", by: "Kunal Goswami", alt: "Woman in a yellow skirt with a pale blouse and pink dupatta", title: "Yellow skirt, pink dupatta", note: "A plain yellow skirt works with blouses you already have.", p: { name: "Yellow skirt, pink dupatta", query: "yellow lehenga skirt plain with dupatta women", why: "", check: "" } },
       ],
     },
     {
@@ -100,6 +107,22 @@ export const LOOKS: Record<string, LookGroup[]> = {
       looks: [
         { id: "1768807478320-fcfd3929acb2", by: "Noor Alam", alt: "Man seated in a bright yellow kurta and white trousers", title: "Bright yellow kurta", note: "Works with a veshti, white trousers or jeans.", p: { name: "Bright yellow kurta", query: "men yellow cotton kurta festive", url: "https://www.amazon.in/dp/B0C7LB62MR", product: "ANUJFH cotton blend kurta, yellow", why: "", check: "" } },
         { id: "1727835523545-70ee992b5763", by: "Firangi Yarn Menswear Brand", alt: "Man in a pale green kurta outdoors", title: "Pale green kurta", note: "Easy to match if the family is wearing one colour.", p: { name: "Pale green kurta", query: "men pastel green cotton kurta", why: "", check: "" } },
+        { id: "1629301085299-a0b879255825", by: "Marwan Ahmed", alt: "Man in a pink printed kurta", title: "Pink printed kurta", note: "A small print hides creases on a long day.", p: { name: "Pink printed kurta", query: "men printed cotton kurta pink", why: "", check: "" } },
+        { id: "1628250521470-28c1fc54616c", by: "Shazaf Zafar", alt: "Man in a maroon kurta and white pyjama", title: "Maroon with white pyjama", note: "Good for the evening, and later for weddings.", p: { name: "Maroon with white pyjama", query: "men maroon kurta white pyjama set", why: "", check: "" } },
+        { id: "1734418053756-aad1c16d3558", by: "Muhammad Numan", alt: "Man in a plain white kurta and pyjama", title: "All white", note: "Keep a spare for the afternoon. White shows everything.", p: { name: "All white", query: "men white cotton kurta pyjama set", why: "", check: "" } },
+      ],
+    },
+    {
+      title: "Decorate the house",
+      intro: "For the front door, the puja corner and the terrace. Buy these first, because decorations sell out before the festival.",
+      looks: [
+        { id: "1666352571312-db1557140bc4", by: "Rahul Joglekar", alt: "Cut-out rangoli in green, red and white with small lamps", title: "Ready-made rangoli", note: "Lay it down and pick it up later. Good if you have no time for a muggu.", p: { name: "Ready-made rangoli", query: "ready made rangoli mat floor decoration", why: "", check: "" } },
+        { id: "1605302977140-6572a4421aef", by: "Jyoti Singh", alt: "Clay lamp on a bright pink and blue rangoli", title: "Rangoli colours", note: "Buy a set with a stencil if you're not used to drawing.", p: { name: "Rangoli colours", query: "rangoli colour powder set with stencils", why: "", check: "" } },
+        { id: "1789971649660-eefc756ee5dd", by: "Sangram Rakate", alt: "Hanging strings of marigold flowers", title: "Marigold strings for the door", note: "Artificial ones can be washed and used again next year.", p: { name: "Marigold strings for the door", query: "artificial marigold toran door hanging", why: "", check: "" } },
+        { id: "1702505433756-88130191bb4b", by: "Zaki Ahmed", alt: "Standing brass lamp with a marigold garland", title: "Tall brass lamp", note: "Look at the height and weight in the listing. A heavy base is safer.", p: { name: "Tall brass lamp", query: "brass standing oil lamp kuthu vilakku", why: "", check: "" } },
+        { id: "1666001245595-6e6498cf7cce", by: "Rupa venketa vardhan", alt: "Brass oil lamp with a peacock on top", title: "Peacock brass lamp", note: "The peacock comes off for cleaning on some models. Check before you buy.", p: { name: "Peacock brass lamp", query: "brass peacock oil lamp puja", why: "", check: "" } },
+        { id: "1675507324091-c4da5600a054", by: "Sonika Agarwal", alt: "Three small clay lamps", title: "Clay diyas", note: "Soak new ones in water first so they use less oil. Keep them away from dupattas and children.", p: { name: "Clay diyas", query: "clay diya set of 12", why: "", check: "" } },
+        { id: "1707233821176-76af8b4deec8", by: "Karan Suthar", alt: "Tail of a colourful kite against a white sky", title: "Kites for the terrace", note: "Fly them with plain cotton thread. Nylon and glass-coated thread injures people and birds.", p: { name: "Kites for the terrace", query: "paper kites set cotton thread", why: "", check: "" } },
       ],
     },
   ],
@@ -221,6 +244,19 @@ export const LOOKS: Record<string, LookGroup[]> = {
         { id: "1724720790533-160d6280fd81", by: "Somesh Harshavardhan", alt: "Arm with gold, black and yellow bangles", title: "Bangles over mehndi", note: "Put them on after the mehndi is fully dry.", p: { name: "Bangles over mehndi", query: "gold plated bangles set", url: "https://www.amazon.in/dp/B08Y7N8Q52", product: "ZENEME gold plated bangles, set of four", why: "", check: "" } },
         { id: "1777980723342-3f841e08e45d", by: "Farhan Chohan", alt: "Orange embroidered juttis", title: "Embroidered juttis", note: "Flat shoes for grass lawns, where heels sink.", p: { name: "Embroidered juttis", query: "women embroidered juttis", why: "", check: "" } },
         { id: "1557673862-a2a470406a30", by: "matthew Feeney", alt: "Polished tan brogue from above", title: "Tan leather shoes for men", note: "For a bandhgala or suit. With a sherwani, wear mojaris.", p: { name: "Tan leather shoes for men", query: "men tan leather formal shoes", why: "", check: "" } },
+        { id: "1772127822454-8566c23084df", by: "Vidit Goswami", alt: "String of white jasmine flowers on a small table", title: "Jasmine for the hair", note: "Fresh is best if you can get it. Artificial strings last through a long function.", p: { name: "Jasmine for the hair", query: "artificial jasmine gajra hair flowers", why: "", check: "" } },
+        { id: "1630386474440-8f2e6d752a98", by: "Nischal Kanishk", alt: "Gold wedge heels on an orange background", title: "Gold wedges", note: "Easier on grass and stairs than thin heels.", p: { name: "Gold wedges", query: "women gold wedge heels ethnic", why: "", check: "" } },
+        { id: "1667761669196-dfbcc293c123", by: "Evan Yang", alt: "Colourful embroidered shoulder bag", title: "Embroidered sling bag", note: "Keeps your hands free for food and photos.", p: { name: "Embroidered sling bag", query: "embroidered ethnic sling bag women", why: "", check: "" } },
+      ],
+    },
+    {
+      title: "Lehengas for guests",
+      search: "lehenga choli",
+      intro: "Choose a colour the bride isn't wearing. Try it with your shoes on, because length is the usual problem.",
+      looks: [
+        { id: "1649930055986-ca57250a7fd4", by: "Ardy Arjun", alt: "Woman in a pale lavender lehenga beside purple flowers", title: "Pale lavender", note: "A soft colour for a daytime wedding.", p: { name: "Pale lavender", query: "lavender lehenga choli embroidered", why: "", check: "" } },
+        { id: "1619715613791-89d35b51ff81", by: "Sabesh Photography LTD", alt: "Woman in a sea green gown style lehenga", title: "Sea green", note: "A full skirt needs space. Best if you won't be running around.", p: { name: "Sea green", query: "sea green lehenga choli women party", why: "", check: "" } },
+        { id: "1794893552686-6dcb717f20df", by: "LA International MakeUp Academy", alt: "Woman in a dusty pink embroidered lehenga", title: "Dusty pink", note: "Heavy work all over, so one pair of earrings is enough.", p: { name: "Dusty pink", query: "dusty pink embroidered lehenga choli", why: "", check: "" } },
       ],
     },
   ],
@@ -261,6 +297,18 @@ export const LOOKS: Record<string, LookGroup[]> = {
         { id: "1626122738142-bbd66f671eca", by: "Jonathan Sanchez", alt: "Hand wearing a gold bracelet", title: "One bracelet", note: "Good on its own or beside a watch.", p: { name: "One bracelet", query: "gold plated bracelet women adjustable", why: "", check: "" } },
         { id: "1655255114527-d0a834d9a774", by: "Jocelyn Morales", alt: "Gold earring and chain on white", title: "Small gold earrings", note: "The safest jewellery gift. Check if they're allergy-friendly.", p: { name: "Small gold earrings", query: "small gold plated hoop earrings women", why: "", check: "" } },
         { id: "1603796847227-9183fd69e884", by: "Romain Dancre", alt: "Brown leather lace-up shoe up close", title: "Leather lace-ups for men", note: "Polish an old pair before buying a new one.", p: { name: "Leather lace-ups for men", query: "men brown leather derby shoes", why: "", check: "" } },
+        { id: "1592903297149-37fb25202dfa", by: "Mia Golic", alt: "Small gift box tied with a wide satin ribbon", title: "A box with a satin ribbon", note: "Even a small gift looks special in a good box.", p: { name: "A box with a satin ribbon", query: "gift box with satin ribbon", why: "", check: "" } },
+        { id: "1617118601021-4992c028fe5d", by: "eskay lim", alt: "Pink wrapped gift with a ribbon beside scissors", title: "Plain paper, bright ribbon", note: "One roll of plain paper covers several birthdays.", p: { name: "Plain paper, bright ribbon", query: "gift wrapping paper roll and ribbon set", why: "", check: "" } },
+      ],
+    },
+    {
+      title: "Heels",
+      intro: "Wear them at home for half an hour before the day.",
+      looks: [
+        { id: "1789110520044-578a2abd6bec", by: "engin akyurt", alt: "Red block heels with crossed straps", title: "Red block heels", note: "A wide heel is easier to stand on all evening.", p: { name: "Red block heels", query: "women red block heels strap", why: "", check: "" } },
+        { id: "1596702874230-b5706dfb5bc7", by: "Laura Chouette", alt: "Black pointed heels on yellow", title: "Black pointed heels", note: "They go with every dress on this page, and with office clothes too.", p: { name: "Black pointed heels", query: "women black pointed heels pumps", why: "", check: "" } },
+        { id: "1789110519274-5613cdc02fb2", by: "engin akyurt", alt: "Black heels with thin straps", title: "Thin straps", note: "For a short or slit dress. Check the heel height in centimetres.", p: { name: "Thin straps", query: "women black strappy heels sandals", why: "", check: "" } },
+        { id: "1553545985-1e0d8781d5db", by: "Apostolos Vamvouras", alt: "Pale gold caged heels with jeans on steps", title: "Gold with jeans", note: "Turns jeans and a plain top into a dinner outfit.", p: { name: "Gold with jeans", query: "women gold strappy heels", why: "", check: "" } },
       ],
     },
   ],
@@ -303,6 +351,17 @@ export const LOOKS: Record<string, LookGroup[]> = {
         { id: "1604163213896-2cef193e7c3e", by: "Errant Official", alt: "Seated man wearing white sneakers", title: "White sneakers", note: "They go with every pair of baggy jeans.", p: { name: "White sneakers", query: "white chunky sneakers unisex", why: "", check: "" } },
       ],
     },
+    {
+      title: "Denim jackets",
+      search: "denim jackets",
+      intro: "One jacket goes over everything else on this page.",
+      looks: [
+        { id: "1517841905240-472988babdf9", by: "Toa Heftiba", alt: "Person in a denim jacket over a grey hoodie", title: "Over a hoodie", note: "Buy one size up so the hoodie fits underneath.", p: { name: "Over a hoodie", query: "oversized denim jacket women", why: "", check: "" } },
+        { id: "1587155471946-9e8d4d1132fa", by: "Apostolos Vamvouras", alt: "Woman in a light blue denim jacket", title: "Light blue", note: "Goes with black, white and most colours.", p: { name: "Light blue", query: "women light blue denim jacket", why: "", check: "" } },
+        { id: "1555583743-991174c11425", by: "Adrian Dascal", alt: "Man in a dark denim jacket", title: "Dark blue", note: "Looks neater than a light one, so it works for college events.", p: { name: "Dark blue", query: "men dark blue denim jacket", why: "", check: "" } },
+        { id: "1788641819208-e0a726be51eb", by: "Enes Dogan", alt: "Person in matching dark denim jacket and jeans", title: "Denim with denim", note: "Match the two blues, or make them clearly different.", p: { name: "Denim with denim", query: "women denim jacket and jeans co ord set", why: "", check: "" } },
+      ],
+    },
   ],
   "gen-alpha-kids-outfits": [
     {
@@ -313,6 +372,8 @@ export const LOOKS: Record<string, LookGroup[]> = {
         { id: "1572005700111-a96a2cb503c2", by: "Adriana Chionetti", alt: "White dress with small red flowers on a hanger", title: "Small flowers", note: "Soft cotton that doesn't need ironing much.", p: { name: "Small flowers", query: "girls floral cotton frock", why: "", check: "" } },
         { id: "1632337949070-1fdb69fe2159", by: "Signature June", alt: "Cream clothes with a small wooden hanger", title: "Soft cream basics", note: "Good for photos, less good for mango season.", p: { name: "Soft cream basics", query: "kids cotton co ord set beige", why: "", check: "" } },
         { id: "1783882509764-15cea66817d2", by: "Alexander Kaufmann", alt: "Bright printed children's clothes on a rail", title: "Fun prints", note: "Printed tops hide small stains.", p: { name: "Fun prints", query: "kids printed cotton t shirt shorts set", why: "", check: "" } },
+        { id: "1572005749702-f7b0ba3d9f7c", by: "Adriana Chionetti", alt: "Pile of children's shorts in red, white and blue", title: "Pull-on shorts", note: "An elastic waist means they can dress themselves.", p: { name: "Pull-on shorts", query: "kids cotton shorts elastic waist pack", why: "", check: "" } },
+        { id: "1490569559847-cccea91894e0", by: "Aziz Acharki", alt: "Knitted child's jacket with a hood on a blue wall", title: "A light jacket with a hood", note: "For early mornings and trips. Check that the hood has no long cord.", p: { name: "A light jacket with a hood", query: "kids knitted hooded jacket", why: "", check: "" } },
       ],
     },
     {
@@ -322,6 +383,8 @@ export const LOOKS: Record<string, LookGroup[]> = {
         { id: "1572005673041-035dec825e2d", by: "Adriana Chionetti", alt: "Pale blue child's dress with a round collar", title: "Round collar dress", note: "Neat and simple. Check the lining isn't scratchy.", p: { name: "Round collar dress", query: "girls peter pan collar party dress", why: "", check: "" } },
         { id: "1724891793770-49b41a5c9731", by: "Nellie Adamyan", alt: "Light green child's dress on a hanger", title: "Light green with ruffles", note: "Pretty without heavy net.", p: { name: "Light green with ruffles", query: "girls green cotton party dress", why: "", check: "" } },
         { id: "1712316472432-5077f81567bc", by: "Shadya Lokas", alt: "Rail of small colourful clothes", title: "Festive set", note: "For weddings, try a cotton kurta set with an elastic waist.", p: { name: "Festive set", query: "kids cotton kurta pajama set festive", why: "", check: "" } },
+        { id: "1734939205476-1039385aea9f", by: "Tatyana M", alt: "Pale pink child's dress on a hanger with small boots", title: "Pale pink dress", note: "Soft for a small birthday at home.", p: { name: "Pale pink dress", query: "girls pink cotton dress party", why: "", check: "" } },
+        { id: "1685770101390-58e99f56202e", by: "Fujiphilm", alt: "Cream child's dress drying on a washing line", title: "Cream cotton dress", note: "Easy to wash, which matters after a party.", p: { name: "Cream cotton dress", query: "girls cream cotton dress", why: "", check: "" } },
       ],
     },
     {

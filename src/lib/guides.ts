@@ -12,8 +12,8 @@ const find = (name: string, query: string): Pick => ({ name, query, why: "", che
 export const GUIDES: Guide[] = [
   {
     slug: "wedding-guest-outfits", topic: "Wedding", pin: "pin-20-wedding",
-    title: "What to wear to an Indian wedding: 16 outfits and accessories",
-    desc: "16 Indian wedding ideas with photos: haldi, mehndi and wedding day outfits, jewellery, potli bags, shoes and watches, with links to shop.",
+    title: "What to wear to an Indian wedding: 22 outfits and accessories",
+    desc: "22 Indian wedding ideas with photos: haldi, mehndi and wedding day outfits, jewellery, potli bags, shoes and watches, with links to shop.",
     lede: "Match the outfit to the event. Wear old cotton for haldi, something comfortable for mehndi, and your best clothes for the wedding.",
     photo: { id: "photo-1779475559689-a19f9c339352", alt: "Couple in a lavender lehenga and a navy kurta", by: "Jose Nicdao" },
     top: { title: "A light lehenga or kurta set", body: "Easier than a heavy one. You can repeat it with a different dupatta.", p: find("Light lehenga set", "light weight lehenga choli wedding guest") },
@@ -28,8 +28,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: "birthday-outfits", topic: "Birthday", pin: "pin-21-birthday",
-    title: "Birthday outfit ideas: 14 looks and accessories",
-    desc: "14 birthday ideas with photos: dresses, gowns, blazers for men, jewellery, heels, watches and gifts, with links to shop.",
+    title: "Birthday outfit ideas: 20 looks and accessories",
+    desc: "20 birthday ideas with photos: dresses, gowns, blazers for men, jewellery, heels, watches and gifts, with links to shop.",
     lede: "Dinner, a club and a party at home all need different clothes. Start with where you're going.",
     photo: { id: "photo-1765870974143-8b2b6264c712", alt: "Woman in a silver sequin dress", by: "FOTOGRAFÍA EDITORIAL" },
     top: { title: "A plain dress in a strong colour", body: "Red, green or black looks good in photos and works again later.", p: find("Party dress", "women party dress midi solid colour") },
@@ -44,8 +44,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: "gen-z-outfits", topic: "Gen Z", pin: "pin-22-gen-z",
-    title: "Gen Z outfit ideas: 14 looks and accessories",
-    desc: "14 Gen Z ideas with photos: baggy jeans, wide trousers, totes, sunglasses, chains and headphones, with links to shop.",
+    title: "Gen Z outfit ideas: 18 looks and accessories",
+    desc: "18 Gen Z ideas with photos: baggy jeans, wide trousers, totes, sunglasses, chains and headphones, with links to shop.",
     lede: "Mostly loose jeans and trousers, with bags, chains and shoes to go with them.",
     photo: { id: "photo-1610241532145-96771e5088e8", alt: "Person in wide blue jeans and a black top", by: "Happy Face Emoji" },
     top: { title: "One pair of wide jeans", body: "They work with every top on this page.", p: find("Wide leg jeans", "women wide leg baggy jeans high waist") },
@@ -61,7 +61,7 @@ export const GUIDES: Guide[] = [
   {
     slug: "gen-alpha-kids-outfits", topic: "Gen Alpha", pin: "pin-23-gen-alpha",
     title: "Gen Alpha outfits: kids' clothes, shoes and accessories",
-    desc: "10 clothing ideas for Gen Alpha kids: everyday cotton, party outfits, easy shoes, watches and hair clips, with links to shop.",
+    desc: "14 clothing ideas for Gen Alpha kids: everyday cotton, party outfits, easy shoes, watches and hair clips, with links to shop.",
     lede: "For parents. Clothes that kids can move in and will agree to wear.",
     photo: { id: "photo-1625666234464-69fe1e5c44cc", alt: "Row of plain coloured tops on hangers", by: "Joshua Thomas" },
     top: { title: "Plain cotton tops in colours they pick", body: "You'll wash them most, so buy these first.", p: find("Kids cotton tops", "kids cotton t shirts pack of 5") },
@@ -94,8 +94,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: "sankranti-outfits", topic: "Festive", pin: "pin-15-sankranti",
-    title: "What to wear for Sankranti and Pongal: 47 festive ideas",
-    desc: "47 Sankranti and Pongal ideas with photos: sarees, half sarees, kurta sets, jhumkas, bangles, juttis and men's kurtas, plus fabrics that stay comfortable.",
+    title: "What to wear for Sankranti and Pongal: 64 festive ideas",
+    desc: "64 Sankranti and Pongal ideas with photos: sarees, half sarees, kurta sets, jhumkas, bangles, juttis, men's kurtas and house decoration, plus fabrics that stay comfortable.",
     lede: "Pick one good fabric and one bright colour. You'll be up early, near a fire, in the kitchen and on the terrace, so comfort counts.",
     photo: { id: "photo-1717585679395-bbe39b5fb6bc", alt: "Folded silk sarees in lime, magenta and red with gold woven patterns and tassels", by: "Jainica Dhingra", page: "https://unsplash.com/photos/udCX1mvNFos" },
     top: { title: "A cotton-silk saree", body: "It has a soft festive sheen, weighs less than heavy silk and is easier to manage through a long day.", p: find("Cotton silk saree", "cotton silk saree zari border women festive") },
