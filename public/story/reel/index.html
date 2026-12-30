@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Folio House Sankranti reel</title><style>
+@font-face{font-family:Bo;src:url(../bodoni.woff2);font-weight:400 900}@font-face{font-family:Ha;src:url(../hanken.woff2);font-weight:100 900}
+*{box-sizing:border-box;margin:0}body{font:18px/1.5 Ha,sans-serif;color:#111;background:#fff;padding:24px 16px 60px;max-width:760px;margin:auto}h1{font:600 38px/1.1 Bo,serif;margin-bottom:12px}
+canvas,video{display:block;width:100%;max-width:340px;margin-top:16px;border:1px solid #d0d0d0;background:#ececec}button{font:600 18px Ha,sans-serif;width:100%;max-width:340px;min-height:54px;margin-top:12px;border:1px solid #111;background:#fff;color:#111;cursor:pointer;display:block}button.s{background:#111;color:#fff}button:focus-visible{outline:3px solid #a3122f;outline-offset:2px}button:disabled{opacity:.7}[hidden]{display:none}
+</style></head><body><h1>Sankranti reel</h1><p>27 seconds, with voice and music. Press “Make reel” and keep this page open until it finishes.</p><button class="s" id="mk">Make reel</button><p id="m" role="status"></p><canvas id="cv" width="1080" height="1920"></canvas><div id="vo"></div>
+<script src="mp4-muxer.js"></script><script>
+const W=1080,H=1920,FPS=30,DUR=26.6,x=cv.getContext('2d',{alpha:false});
+const ID=['1610189012906-4c0aa9b9781e','1705164454907-a04fe248f675','1693023656257-87c142566ad3','1653227907877-e097195908fb','1629301085299-a0b879255825','1666352571312-db1557140bc4'];
+const TL=['1597897569252-9df44c7de0db','1614940685083-c5409b57da6e','1609748340041-f5d61e061ebc','1723144290967-b9a692207d04','1777980723342-3f841e08e45d','1768807478320-fcfd3929acb2','1675507324091-c4da5600a054','1589095053205-8fc842336f4a'];
+const ST=[0,3.72,7.22,11.46,14.93,17.34,20.2,DUR];
+const CU=[[0,.1,['Sankranti is','almost here']],[0,2.45,['What are you','wearing?']],[1,3.95,['Red, with a','silver border']],[1,5.7,['Wear it for','the puja']],[2,7.45,['Dark blue, with','a yellow pallu']],[2,9.57,['It looks great','in photos']],[3,11.7,['Add one pair','of jhumkas']],[3,13.5,['Skip the necklace']],[4,15.15,['For him, a printed','cotton kurta']],[5,17.7,['Ready-made rangoli','for the front door']]];
+const SW={1:['#b51324','#cfc8c1'],2:['#15465e','#e3b42f']};
+const cl=(v)=>Math.min(1,Math.max(0,v)),eo=v=>1-Math.pow(1-cl(v),4),io=v=>{v=cl(v);return v<.5?4*v*v*v:1-Math.pow(-2*v+2,3)/2};
+let im=[],ti=[];
+const load=async(id,w,h)=>{const p=new Image();p.crossOrigin='anonymous';p.src=`https://images.unsplash.com/photo-${id}?auto=format&fit=crop&crop=faces,entropy&w=${w}&h=${h}&q=88`;await p.decode();return p};
+const ready=(async()=>{await Promise.all([document.fonts.load('600 90px Bo'),document.fonts.load('600 40px Ha')]);[im,ti]=await Promise.all([Promise.all(ID.map((d,i)=>i==5?load(d,1920,1920):load(d,1215,2160))),Promise.all(TL.map(d=>load(d,360,480)))])})();
+const cover=(p,z=1,dx=0,dy=0,r=0,py=H/2)=>{const s=Math.max(W/p.width,H/p.height)*z,w=p.width*s,h=p.height*s;x.save();x.translate(W/2+dx,py+dy);x.rotate(r);x.drawImage(p,-w/2,-h/2+(H/2-py),w,h);x.restore()};
+const pic=(i,t)=>{const u=t/(ST[i+1]-ST[i]);
+ if(i==0)cover(im[0],1.02+.1*u,0,-20*u);else if(i==1)cover(im[1],1.12-.09*u);else if(i==2)cover(im[2],1.02+.12*u,0,10*u);
+ else if(i==3){cover(im[3],1.14+.04*u,0,0,Math.sin(t*2.6)*.03*Math.exp(-t*.45),0)}
+ else if(i==4)cover(im[4],1.03+.08*u,-14*u);else cover(im[5],1.22-.1*eo(t/1.4)+.05*u,0,0,-.5*(1-eo(t/1.5))+.05*u)};
+const grid=t=>{x.fillStyle='#fff';x.fillRect(0,0,W,H);const all=[...ti.slice(0,4),im[0],im[3],...ti.slice(4),im[1],im[2]];const od=[4,7,1,10,3,8,0,11,5,6,2,9];all.forEach((p,k)=>{const q=eo((t-od[k]*.055)/.5);if(q<=0)return;const c=k%3,r=k/3|0,w=360*q,h=480*q,cx=c*360+180,cy=r*480+240;const s=Math.max(360/p.width,480/p.height)*(1.25-.25*q)*1.0,pw=p.width*s,ph=p.height*s;x.save();x.beginPath();x.rect(cx-w/2,cy-h/2,w,h);x.clip();x.drawImage(p,cx-pw/2,cy-ph/2,pw,ph);x.restore()})};
+const strips=(L,t,out,y0)=>{x.font='600 88px Bo';x.textBaseline='alphabetic';const lh=122;L.forEach((s,i)=>{const a=eo((t-i*.11)/.42),b=out>0?io(out/.2):0;if(a<=0||b>=1)return;const w=x.measureText(s).width+56,y=y0+i*lh;x.save();x.beginPath();x.rect(64+w*b,y,w*(a-b),lh-6);x.clip();x.fillStyle='#fff';x.fillRect(64,y,w,lh-6);x.fillStyle='#111';x.fillText(s,92+(1-a)*46,y+86);x.restore()})};
+function draw(T){T=Math.min(T,DUR-.001);let i=0;while(T>=ST[i+1])i++;const t=T-ST[i],pr=()=>pic(i-1,ST[i]-ST[i-1]+t);x.globalAlpha=1;
+ if(i==0)pic(0,t);
+ else if(i==1&&t<.75){pr();for(let k=0;k<4;k++){const q=io((t-k*.06)/.55);x.save();x.beginPath();x.rect(k*270,0,270,H);x.clip();x.translate(0,(k%2?-1:1)*H*(1-q));pic(1,t);x.restore()}}
+ else if(i==2&&t<.6){const q=io(t/.6);x.save();x.translate(-W*q,0);x.beginPath();x.rect(0,0,W,H);x.clip();pr();x.restore();x.save();x.translate(W*(1-q),0);x.beginPath();x.rect(0,0,W,H);x.clip();pic(2,t);x.restore()}
+ else if(i==3&&t<.65){pr();const q=io(t/.6);[[0,-1],[1,1]].forEach(([k,d])=>{x.save();x.translate(0,d*H*(1-q));x.beginPath();x.rect(k*W/2,0,W/2,H);x.clip();pic(3,t);x.restore()})}
+ else if(i==4&&t<.7){pr();x.save();x.beginPath();x.arc(W/2,820,1400*io(t/.7),0,7);x.clip();pic(4,t);x.restore()}
+ else if(i==5&&t<.95){pr();x.save();x.beginPath();x.moveTo(W/2,H/2);x.arc(W/2,H/2,1300,-Math.PI/2,-Math.PI/2+Math.PI*2*io(t/.9)+.001);x.closePath();x.clip();pic(5,t);x.restore()}
+ else if(i<6)pic(i,t);
+ else{grid(t);const b=eo((t-.35)/.5),e=io((T-23.15)/.6);if(b>0){const hh=760*b+(H-760)*e,cy=900+60*e;x.fillStyle='#fff';x.fillRect(0,cy-hh/2,W,hh);x.save();x.beginPath();x.rect(0,cy-hh/2,W,hh);x.clip();x.textAlign='center';
+   x.globalAlpha=1-cl(e*2.2);x.fillStyle='#111';x.font='600 400px Bo';x.fillText(String(Math.round(64*eo((t-.4)/1.3))),W/2,960);x.font='600 54px Ha';x.fillText('Sankranti ideas, with photos',W/2,1090);
+   x.globalAlpha=1;if(e>.35){const q=eo((T-23.45)/.6),r=eo((T-23.65)/.6);x.save();x.globalAlpha=q;x.fillStyle='#111';x.font='600 156px Bo';x.fillText('Folio House',W/2,800+40*(1-q));x.restore();x.save();x.globalAlpha=r;const w=620;x.fillStyle='#a3122f';x.fillRect(W/2-w/2,910+30*(1-r),w,128);x.fillStyle='#fff';x.font='600 54px Ha';x.fillText('Link in my bio',W/2,992+30*(1-r));x.fillStyle='#444';x.font='500 36px Ha';x.fillText('Ad: I may earn from links on the site',W/2,1130);x.fillText('Photos: Unsplash',W/2,1182);x.restore()}
+   x.restore();x.textAlign='left'}}
+ CU.forEach((c,k)=>{if(c[0]!=i&&!(c[0]==i-1&&t<.2))return;const n=CU[k+1],off=n&&n[0]==c[0]?n[1]-.12:ST[c[0]+1];if(T<c[1])return;strips(c[2],T-c[1],T>off?T-off:0,1470-c[2].length*122)});
+ if(SW[i]){SW[i].forEach((c,k)=>{const q=eo((t-.75-k*.14)/.45);if(q<=0)return;const z=118*q;x.fillStyle='#fff';x.fillRect(64+k*146+59-z/2-7*q,1147-59+59-118-z/2+30,z+14*q,z+14*q);x.fillStyle=c;x.fillRect(64+k*146+59-z/2,1147-118-z/2+37,z,z)})}}
+window.drawAt=draw;ready.then(()=>draw(1)).catch(()=>m.textContent='The photos did not load. Please refresh the page.');
+const adts=b=>{const o=[];let i=0;while(i+7<b.length){const n=((b[i+3]&3)<<11)|(b[i+4]<<3)|(b[i+5]>>5),h=(b[i+1]&1)?7:9;o.push(b.slice(i+h,i+n));i+=n}return o};
+mk.onclick=async()=>{mk.disabled=true;vo.innerHTML='';cv.hidden=false;m.textContent='';mk.textContent='Loading';try{await ready;const au=new Uint8Array(await(await fetch('reel.aac')).arrayBuffer());
+ const base={codec:'avc1.640028',width:W,height:H,bitrate:9e6,framerate:FPS};if(!window.VideoEncoder||!(await VideoEncoder.isConfigSupported(base)).supported)throw Error('enc');
+ const mu=new Mp4Muxer.Muxer({target:new Mp4Muxer.ArrayBufferTarget(),video:{codec:'avc',width:W,height:H,frameRate:FPS},audio:{codec:'aac',numberOfChannels:2,sampleRate:48000},fastStart:'in-memory'});let er;
+ const en=new VideoEncoder({output:(c,md)=>mu.addVideoChunk(c,md),error:e=>er=e});en.configure(base);const N=Math.round(DUR*FPS);
+ for(let f=0;f<N;f++){if(er)throw er;draw(f/FPS);const v=new VideoFrame(cv,{timestamp:Math.round(f*1e6/FPS),duration:Math.round(1e6/FPS)});en.encode(v,{keyFrame:f%60==0});v.close();if(f%5==0)mk.textContent='Making reel: '+Math.round(f/N*100)+'%';while(en.encodeQueueSize>6)await new Promise(r=>setTimeout(r,4));if(f%5==0)await new Promise(r=>setTimeout(r))}
+ await en.flush();const A=1024e6/48000;adts(au).forEach((d,k)=>{if(k*A<DUR*1e6)mu.addAudioChunkRaw(d,'key',Math.round(k*A),Math.round(A),k?undefined:{decoderConfig:{codec:'mp4a.40.2',numberOfChannels:2,sampleRate:48000,description:new Uint8Array([0x11,0x90])}})});
+ mu.finalize();const bl=new Blob([mu.target.buffer],{type:'video/mp4'}),fl=new File([bl],'folio-house-sankranti-reel.mp4',{type:'video/mp4'}),v=document.createElement('video');v.controls=v.playsInline=true;v.src=URL.createObjectURL(bl);cv.hidden=true;vo.append(v);
+ if(navigator.canShare&&navigator.canShare({files:[fl]})){const b=document.createElement('button');b.className='s';b.textContent='Share reel';b.onclick=()=>navigator.share({files:[fl]}).catch(()=>{});vo.append(b)}
+ const a=document.createElement('button');a.textContent='Save reel';a.id='sv';a.onclick=()=>{const l=document.createElement('a');l.href=v.src;l.download=fl.name;l.click()};vo.append(a);window.R=bl.size;mk.textContent='Make it again'}catch(e){window.E=String(e);mk.textContent='Make reel';m.textContent='This browser could not make the reel. Please use Chrome on a computer.'}mk.disabled=false};
+</script></body></html>
