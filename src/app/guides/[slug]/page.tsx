@@ -81,7 +81,7 @@ export default async function GuidePage({ params }: Props) {
             <div key={x.title}>
               {fest && x.title === "Decorate the house" && <Muggu />}
               <LookGrid group={x} feature={fest} />
-              {fest && x.title === "Sarees" && <Jasmine />}
+              {fest && x.title === "New saree designs" && <Jasmine />}
             </div>
           ))}
           <QuickShop slug={g.slug} />
