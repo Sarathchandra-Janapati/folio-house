@@ -13,6 +13,7 @@ export type TopicGroup = { id: string; title: string; line: string; topics: Topi
 export const TOPIC_GROUPS: TopicGroup[] = [
   { id: "occasions", title: "For an occasion", line: "Festivals, weddings and birthdays.", topics: [
     { slug: "sankranti-outfits", name: "Sankranti and Pongal", line: "Sarees, jhumkas, bangles, kurtas" },
+    { slug: "sankranti-office-wear", name: "Sankranti at office", line: "12 ethnic outfits for women and men" },
     { slug: "wedding-guest-outfits", name: "Weddings", line: "Haldi, mehndi and wedding day clothes" },
     { slug: "ethnic-outfits-2027", name: "Full ethnic outfits", line: "Saree or lehenga, with jewellery, bag and shoes" },
     { slug: "birthday-outfits", name: "Birthdays", line: "Dresses, blazers, watches and gifts" },

@@ -8,7 +8,7 @@ import { PLAIN, TOPIC_GROUPS } from "@/lib/topics";
 import { DISCLOSURE, amazonUrl, type Pick } from "@/lib/picks";
 import { STUDIO } from "@/lib/studio";
 
-const FIRST = ["sankranti-outfits", "wedding-guest-outfits", "birthday-outfits", "small-home-decor-ideas", "gen-alpha-kids-outfits", "gen-z-outfits"];
+const FIRST = ["sankranti-outfits", "sankranti-office-wear", "wedding-guest-outfits", "birthday-outfits", "gen-alpha-kids-outfits", "small-home-decor-ideas"];
 
 const HELP: [string, string][] = [
   ["Do I pay on this website?", "No. We only show ideas. You buy and pay on Amazon.in."],
@@ -48,7 +48,7 @@ export default function Home() {
           <h1 className="display-l">What to wear this Sankranti</h1>
           <p className="max-w-[36ch] text-[20px]">Sarees, jhumkas and bangles, with photos. When you like something, press the red button to see it on Amazon.</p>
           <Link href="/guides/sankranti-outfits/" className="btn btn-primary">See all ideas</Link>
-          <Link href="/guides/ethnic-outfits-2027/" className="inline-flex min-h-11 items-center text-[18px] font-medium underline underline-offset-4">10 full ethnic outfits, with accessories</Link>
+          <Link href="/guides/sankranti-office-wear/" className="inline-flex min-h-11 items-center text-[18px] font-medium underline underline-offset-4">Celebrating at office? See 12 office outfits</Link>
         </div>
       </section>
 

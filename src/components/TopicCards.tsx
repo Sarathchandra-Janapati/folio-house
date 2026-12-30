@@ -5,7 +5,7 @@ import { topicPhoto } from "@/lib/topics";
 // Big photo buttons. The whole card is one link.
 const src = (slug: string, w: number, h: number) => `https://images.unsplash.com/${topicPhoto(slug)}?auto=format&fit=crop&crop=faces&w=${w}&h=${h}&q=72`;
 
-const SHORT: Record<string, string> = { "sankranti-outfits": "Sankranti", "small-home-decor-ideas": "Home" };
+const SHORT: Record<string, string> = { "sankranti-outfits": "Sankranti", "sankranti-office-wear": "Office wear", "small-home-decor-ideas": "Home" };
 
 // Round photos for the first screen, like the shopping apps people already use.
 export function TopicCircles({ topics }: { topics: Topic[] }) {

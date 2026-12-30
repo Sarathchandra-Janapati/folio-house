@@ -151,7 +151,7 @@ export const GALLERY: Record<string, Shot[]> = {
 
 // Which picks and guides belong to each discipline.
 export const LINKS: Record<string, { picks: string; guides: string[] }> = {
-  "sustainable-fashion": { picks: "fashion", guides: ["ethnic-outfits-2027", "wedding-guest-outfits", "birthday-outfits", "gen-z-outfits", "gen-alpha-kids-outfits", "sankranti-outfits", "indian-fashion-trends-2027"] },
+  "sustainable-fashion": { picks: "fashion", guides: ["sankranti-office-wear", "ethnic-outfits-2027", "wedding-guest-outfits", "birthday-outfits", "gen-z-outfits", "gen-alpha-kids-outfits", "sankranti-outfits", "indian-fashion-trends-2027"] },
   footwear: { picks: "footwear", guides: ["first-leather-shoes"] },
   "interior-design": { picks: "decor", guides: ["small-home-decor-ideas", "home-decor-trends-2027", "light-a-rented-flat", "measure-before-buying-furniture"] },
   architecture: { picks: "architecture", guides: ["architecture-student-kit", "design-student-desk"] },

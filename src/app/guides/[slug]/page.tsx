@@ -34,6 +34,7 @@ export default async function GuidePage({ params }: Props) {
   const { slug } = await params;
   const g = GUIDES.find((x) => x.slug === slug);
   if (!g) notFound();
+  const office = g.slug === "sankranti-office-wear";
   const fest = g.slug === "sankranti-outfits";
   const src = (w: number) => `https://images.unsplash.com/${g.photo?.id}?auto=format&fit=crop&crop=faces&w=${w}&h=${Math.round(w * 1.1)}&q=78`;
   return (
@@ -43,6 +44,8 @@ export default async function GuidePage({ params }: Props) {
           <p><Link href="/picks/" className="inline-flex min-h-11 items-center text-[18px] underline underline-offset-4">All topics</Link></p>
           <h1 className="display-l mt-4">{g.title.replace(/: \d+ (?!things).*$/, "")}</h1>
           <p className="lede mt-5">{g.lede}</p>
+          {fest && <p className="mt-4"><Link href="/guides/sankranti-office-wear/" className="inline-flex min-h-11 items-center text-[18px] font-medium underline underline-offset-4">Celebrating at office? See 12 office outfits</Link></p>}
+          {office && <p className="mt-6"><a href={`https://wa.me/?text=${encodeURIComponent(`What to wear to office for Sankranti, 12 outfits for women and men: ${SITE}/guides/${g.slug}/`)}`} target="_blank" rel="noopener" className="btn btn-primary">Send to your team on WhatsApp</a></p>}
           <p className="muted mt-5 text-[16px]">{DISCLOSURE}{LOOKS[g.slug]?.some((x) => x.search) && " Links to other stores earn nothing."}</p>
         </div>
         {fest ? <FestivalCover /> : g.photo && (

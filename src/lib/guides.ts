@@ -11,6 +11,24 @@ const find = (name: string, query: string): Pick => ({ name, query, why: "", che
 
 export const GUIDES: Guide[] = [
   {
+    slug: "sankranti-office-wear", topic: "Sankranti at office", pin: "https://images.unsplash.com/photo-1759840278862-ef629e9b0f64?auto=format&fit=crop&crop=faces&w=1000&h=1500&q=80",
+    title: "What to wear to office for Sankranti and Pongal: 12 ethnic outfits",
+    desc: "12 ethnic outfits for a Sankranti or Pongal celebration at office: sarees, kurta sets and Nehru jackets for women and men, with shoes and accessories.",
+    lede: "Sarees, kurta sets and jackets you can work in all day. Eight for women, four for men, each with shoes and accessories.",
+    photo: { id: "photo-1761393382562-8ad78afa1179", alt: "Two women in white embroidered kurtas with colleagues in ethnic clothes inside an office", by: "Skytech Aviation" },
+    top: { title: "A kurta set with a dupatta", body: "It suits almost every office and age, and you can wear it again on normal days.", p: find("Kurta set with dupatta", "women straight kurta pant dupatta set festive cotton") },
+    steps: [
+      { title: "Order by 8 January", body: "That leaves time to change the size or see a tailor. Check the delivery date for your pin code before you pay." },
+      { title: "Sit in it at home first", body: "Sit at a table for ten minutes and lift your arms. If you keep fixing it, choose something else." },
+      { title: "Keep a small kit in your bag", body: "Safety pins, saree pins, two bindis and flat shoes for the way home.", p: find("Saree pins and safety pins", "saree pins safety pins set women") },
+      { title: "Leave the noisy jewellery at home", body: "Anklets with bells and big stacks of bangles get tiring in meetings. One pair of good earrings is enough." },
+    ],
+    notes: [
+      { title: "Colour ideas for the whole team", body: ["Yellow and green: most people already have one of these.", "White and gold: easy for men, and looks neat in a group photo.", "Any bright colour, no black: simple to explain in one message."] },
+      { title: "Which day?", body: ["Sankranti is on Friday, 15 January 2027. If your office is closed that day, the celebration may be earlier in the week, so ask before you order."] },
+    ],
+  },
+  {
     slug: "ethnic-outfits-2027", topic: "Ethnic wear", pin: "https://images.unsplash.com/photo-1638457130797-ce36c8dbe3dd?auto=format&fit=crop&crop=faces&w=1000&h=1500&q=80",
     title: "Ethnic outfits for 2027: 10 full looks with accessories",
     desc: "10 complete Indian ethnic outfits for 2027: sarees, Anarkalis, a jacket lehenga and a sherwani, each with matching jewellery, bag and shoes.",
