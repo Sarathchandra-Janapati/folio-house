@@ -48,6 +48,7 @@ export default function Home() {
           <h1 className="display-l">What to wear this Sankranti</h1>
           <p className="max-w-[36ch] text-[20px]">Sarees, jhumkas and bangles, with photos. When you like something, press the red button to see it on Amazon.</p>
           <Link href="/guides/sankranti-outfits/" className="btn btn-primary">See all ideas</Link>
+          <Link href="/guides/ethnic-outfits-2027/" className="inline-flex min-h-11 items-center text-[18px] font-medium underline underline-offset-4">10 full ethnic outfits, with accessories</Link>
         </div>
       </section>
 

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BuyLink } from "@/components/BuyLink";
+import { FullLooks } from "@/components/FullLooks";
 import { MoreTopics } from "@/components/MoreTopics";
 import { Clips } from "@/components/Clips";
 import { CLIPS } from "@/lib/clips";
@@ -24,7 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const url = `${SITE}/guides/${g.slug}/`;
   return {
     title: g.title, description: g.desc, alternates: { canonical: url },
-    openGraph: { type: "article", title: g.title, description: g.desc, url, images: [{ url: `${SITE}/guides/${g.pin}.png`, width: 1000, height: 1500 }] },
+    openGraph: { type: "article", title: g.title, description: g.desc, url, images: [{ url: g.pin.startsWith("http") ? g.pin : `${SITE}/guides/${g.pin}.png`, width: 1000, height: 1500 }] },
   };
 }
 
@@ -60,6 +61,8 @@ export default async function GuidePage({ params }: Props) {
         <p className="mb-5 mt-3 max-w-[60ch]">{g.top.body}</p>
         <BuyLink p={g.top.p} />
       </section>
+
+      <FullLooks slug={g.slug} />
 
       {LOOKS[g.slug] && (
         <div className="pt-14">

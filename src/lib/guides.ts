@@ -11,6 +11,22 @@ const find = (name: string, query: string): Pick => ({ name, query, why: "", che
 
 export const GUIDES: Guide[] = [
   {
+    slug: "ethnic-outfits-2027", topic: "Ethnic wear", pin: "https://images.unsplash.com/photo-1638457130797-ce36c8dbe3dd?auto=format&fit=crop&crop=faces&w=1000&h=1500&q=80",
+    title: "Ethnic outfits for 2027: 10 full looks with accessories",
+    desc: "10 complete Indian ethnic outfits for 2027: sarees, Anarkalis, a jacket lehenga and a sherwani, each with matching jewellery, bag and shoes.",
+    lede: "Sarees, Anarkalis, a lehenga and one for men. Each comes with the jewellery, bag and shoes to go with it.",
+    photo: { id: "photo-1638457130797-ce36c8dbe3dd", alt: "Woman in a mauve lehenga with a long embroidered jacket top", by: "Bulbul Ahmed" },
+    top: { title: "Gold chandbalis", body: "They go with most of the outfits here, from a silk saree to a printed Anarkali.", p: { name: "I Jewels matt gold chandbalis", query: "matt gold chandbali earrings", url: "https://www.amazon.in/dp/B09PY1BDX8", product: "I Jewels matt gold chandbalis", why: "", check: "" } },
+    steps: [
+      { title: "Choose gold or silver first", body: "Keep the earrings, bangles and bag in the same metal colour. It's the easiest way to look put together." },
+      { title: "Use what you have", body: "Most homes already have bangles, a maang tikka or a potli bag. Buy only what is missing." },
+      { title: "Check the blouse", body: "Many sarees come with unstitched blouse cloth. Allow a week for a tailor, or buy a ready-made one." },
+    ],
+    notes: [
+      { title: "Where the trends come from", body: ["Pantone named the blue-green Aqua Splash as its colour for 2027. The shapes, such as jacket lehengas and palazzo sets, come from what Indian ethnic wear shops expect to sell in 2027. They're forecasts, so buy what suits you."] },
+    ],
+  },
+  {
     slug: "wedding-guest-outfits", topic: "Wedding", pin: "pin-20-wedding",
     title: "What to wear to an Indian wedding: 22 outfits and accessories",
     desc: "22 Indian wedding ideas with photos: haldi, mehndi and wedding day outfits, jewellery, potli bags, shoes and watches, with links to shop.",
