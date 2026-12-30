@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Folio House story pictures</title><style>
+@font-face{font-family:Bo;src:url(bodoni.woff2);font-weight:400 900}@font-face{font-family:Ha;src:url(hanken.woff2);font-weight:100 900}
+*{box-sizing:border-box;margin:0}body{font:18px/1.5 Ha,sans-serif;color:#111;background:#fff;padding:24px 16px 60px;max-width:1080px;margin:auto}h1{font:600 38px/1.1 Bo,serif;margin-bottom:12px}
+ul{list-style:none;padding:0;display:grid;gap:44px;margin-top:28px}@media(min-width:760px){ul{grid-template-columns:repeat(3,1fr);gap:20px}}
+img{display:block;width:100%;aspect-ratio:9/16;background:#ececec;border:1px solid #d0d0d0}button{font:600 18px Ha,sans-serif;width:100%;min-height:54px;margin-top:10px;border:1px solid #111;background:#fff;color:#111;cursor:pointer}button.s{background:#111;color:#fff}button:focus-visible{outline:3px solid #a3122f;outline-offset:2px}
+</style></head><body><h1>Story pictures</h1><p>Press “Share picture” and choose Instagram or WhatsApp. Or press and hold a picture to save it. Then press “Copy link” and add it to the story.</p><ul id="l"></ul><p id="m" role="status" style="margin-top:20px"></p>
+<script>
+const B='https://sarathchandra-janapati.github.io/folio-house/guides/';
+const S=[['1610189012906-4c0aa9b9781e','What to wear','this Sankranti','Sarees, jhumkas, kurtas and decorations','Bulbul Ahmed','sankranti-outfits/','sankranti'],['1679006831648-7c9ea12e5807','10 full ethnic','outfits for 2027','Saree, jewellery, bag and shoes together','Sabesh Photography LTD','ethnic-outfits-2027/','ethnic'],['1666352571312-db1557140bc4','Decorate for','Sankranti','Rangoli, marigolds, brass lamps and diyas','Rahul Joglekar','sankranti-outfits/#decorate-the-house','decorate']];
+const say=t=>{m.textContent=t};
+(async()=>{await Promise.all([document.fonts.load('600 90px Bo'),document.fonts.load('500 40px Ha')]);
+for(const [id,a,b,c,by,link,n] of S){const li=document.createElement('li');l.append(li);
+ try{const p=new Image();p.crossOrigin='anonymous';p.src='https://images.unsplash.com/photo-'+id+'?auto=format&fit=crop&crop=faces,entropy&w=1080&h=1230&q=90';await p.decode();
+ const k=document.createElement('canvas');k.width=1080;k.height=1920;const x=k.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,1080,1920);x.drawImage(p,0,0);x.fillStyle='#111';x.font='600 100px Bo';x.fillText(a,70,1350);x.fillText(b,70,1455);x.font='500 41px Ha';x.fillStyle='#333';x.fillText(c,70,1530);x.font='400 26px Ha';x.fillStyle='#666';x.fillText('Folio House. Photo: '+by+', Unsplash',70,1580);
+ const blob=await new Promise(r=>k.toBlob(r,'image/jpeg',.93));const f=new File([blob],'folio-house-'+n+'.jpg',{type:'image/jpeg'});const i=new Image();i.src=URL.createObjectURL(blob);i.alt=a+' '+b;li.append(i);
+ if(navigator.canShare&&navigator.canShare({files:[f]})){const s=document.createElement('button');s.className='s';s.textContent='Share picture';s.onclick=()=>navigator.share({files:[f]}).catch(()=>{});li.append(s)}
+ const q=document.createElement('button');q.textContent='Copy link';q.onclick=async()=>{try{await navigator.clipboard.writeText(B+link);q.textContent='Link copied'}catch{say(B+link)}};li.append(q)}catch(e){li.textContent='This picture did not load. Please refresh the page.'}}})();
+</script></body></html>
