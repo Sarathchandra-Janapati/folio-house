@@ -282,5 +282,7 @@ img, svg, video { max-width: 100%; }
 
 /* "Bigger text" button: scales everything below the top bar. */
 html.big-text main, html.big-text footer { zoom: 1.2; }
+.bleed { width: 100vw; margin-inline: calc(50% - 50vw); }
+html.big-text .bleed { width: calc(100vw / 1.2); margin-inline: calc(50% - 50vw / 1.2); }
 html { scroll-padding-top: 88px; }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }

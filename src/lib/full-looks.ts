@@ -40,3 +40,19 @@ export const FULL_LOOKS: Record<string, FullLook[]> = {
       items: [["Outfit", s("Navy sherwani", "men navy blue sherwani set plain")], ["Trousers", s("White churidar or trousers", "men white churidar pyjama cotton")], ["Pocket square", s("White pocket square", "men white pocket square cotton")], ["Watch", s("Black strap watch", "men analog watch black leather strap")], ["Sunglasses", s("Black sunglasses", "men black wayfarer sunglasses")], ["Shoes", s("Black loafers", "men black formal loafers")]] },
   ],
 };
+
+// Sankranti in Andhra Pradesh and Telangana: one outfit for each main day.
+export type FestivalDay = { day: string; date: string; id: string; by: string; alt: string; title: string; why: string; items: [string, Pick][] };
+export const FESTIVAL_DAYS: Record<string, FestivalDay[]> = {
+  "sankranti-outfits": [
+    { day: "Bhogi", date: "Thursday, 14 January", id: "1615573678157-69c7fce87d54", by: "Frédéric Barriol", alt: "Woman in a yellow and maroon saree walking across a temple courtyard", title: "Cotton for the bonfire morning",
+      why: "You're up before sunrise and standing near a fire. Wear cotton, tuck the pallu in and keep a shawl for the cold.",
+      items: [["Saree", s("Yellow and maroon cotton saree", "yellow maroon cotton saree zari border")], ["Blouse", s("Red cotton blouse", "red cotton readymade blouse women")], ["Shawl", s("Warm cotton shawl", "women cotton woollen shawl plain maroon")], ["Earrings", s("Small gold studs", "small gold plated traditional stud earrings")], ["Bangles", s("Red glass bangles", "red glass bangles set women")], ["Shoes", s("Kolhapuri sandals", "women kolhapuri chappal tan")]] },
+    { day: "Sankranti", date: "Friday, 15 January", id: "1618901185975-d59f7091bcfe", by: "inesh thamotharampillai", alt: "Woman in a plain red saree sitting on temple steps", title: "Red and gold for the big day",
+      why: "New clothes, the puja and all the family photos. This is the day for silk and your best jewellery.",
+      items: [["Saree", s("Plain red silk saree", "plain red silk saree zari border")], ["Blouse", s("Gold brocade blouse", "gold brocade readymade blouse women")], ["Necklace", x("Visaga Aura Lakshmi long haram set", "B0HH4FFPL8")], ["Earrings", s("Temple jhumkas", "temple jewellery jhumka earrings gold")], ["Waist", s("Gold vaddanam", "gold plated vaddanam waist belt temple")], ["Bangles", s("Temple bangles", "temple jewellery bangles set gold plated")], ["Hair", s("Jasmine string", "artificial jasmine gajra hair")], ["Bag", x("Mahvarya silk potli bag, golden", "B0FCGT2RGP")], ["Shoes", s("Gold flat sandals", "women gold ethnic flat sandals")]] },
+    { day: "Kanuma", date: "Saturday, 16 January", id: "1723816854784-2863a440613b", by: "Arun Prakash", alt: "Woman in a cream saree holding a basket of flowers between stone pillars", title: "Cream and gold for visiting",
+      why: "A quieter day for visiting relatives. Light colours and light jewellery, so you can sit, eat and travel easily.",
+      items: [["Saree", s("Cream saree with gold border", "cream gold border cotton silk saree")], ["Blouse", s("Cream embroidered blouse", "cream gold embroidered readymade blouse")], ["Necklace", s("Green bead necklace", "green beads necklace gold pendant traditional")], ["Earrings", x("I Jewels kundan pearl chandbalis", "B07QD9X8YH")], ["Bangles", s("Thin gold bangles", "gold plated thin bangles set of 6")], ["Bag", s("Embroidered sling bag", "embroidered ethnic sling bag women")], ["Shoes", s("Embroidered juttis", "women embroidered juttis")]] },
+  ],
+};

@@ -1,8 +1,7 @@
-import { ArrowUpRight } from "@phosphor-icons/react/ssr";
 import { FULL_LOOKS } from "@/lib/full-looks";
 import { shot } from "@/lib/gallery";
-import { amazonUrl } from "@/lib/picks";
 import { BackToList } from "./BackToList";
+import { ItemList } from "./ItemList";
 import { lookId } from "./LookGrid";
 
 export function FullLooks({ slug }: { slug: string }) {
@@ -25,16 +24,7 @@ export function FullLooks({ slug }: { slug: string }) {
           <div>
             <h2 id={`${lookId(l.short)}-t`} className="display-m">{l.title}</h2>
             <p className="mb-6 mt-4 max-w-[52ch]">{l.why}</p>
-            <ul className="border-t border-[var(--ink)]">
-              {l.items.map(([part, p]) => (
-                <li key={part} className="border-b border-[var(--line)]">
-                  <a href={amazonUrl(p)} target="_blank" rel="sponsored nofollow noopener" aria-label={`${part}: ${p.url ? "see" : "see similar to"} ${p.name} on Amazon, paid link, opens in a new tab`} className="group grid min-h-14 grid-cols-[minmax(0,1fr)_auto] items-center gap-x-4 py-2.5">
-                    <span className="min-w-0"><span className="block text-[16px] leading-snug text-muted">{part}</span><span className="block text-[19px] font-semibold leading-snug group-hover:underline group-hover:underline-offset-4">{p.name}</span></span>
-                    <span className="flex items-center gap-1.5 text-[17px] font-semibold text-accent"><span className="max-sm:sr-only">{p.url ? "See this on Amazon" : "See similar on Amazon"}</span><span className="sm:hidden" aria-hidden>Amazon</span><ArrowUpRight size={16} weight="bold" /></span>
-                  </a>
-                </li>
-              ))}
-            </ul>
+            <ItemList items={l.items} />
             <BackToList />
           </div>
         </section>

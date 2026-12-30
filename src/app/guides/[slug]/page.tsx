@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BuyLink } from "@/components/BuyLink";
+import { FestivalCover, FestivalDays, Jasmine, Muggu } from "@/components/Festival";
 import { FullLooks } from "@/components/FullLooks";
 import { MoreTopics } from "@/components/MoreTopics";
 import { Clips } from "@/components/Clips";
@@ -33,17 +34,18 @@ export default async function GuidePage({ params }: Props) {
   const { slug } = await params;
   const g = GUIDES.find((x) => x.slug === slug);
   if (!g) notFound();
+  const fest = g.slug === "sankranti-outfits";
   const src = (w: number) => `https://images.unsplash.com/${g.photo?.id}?auto=format&fit=crop&crop=faces&w=${w}&h=${Math.round(w * 1.1)}&q=78`;
   return (
     <article className="wrap pt-[clamp(28px,5vw,64px)]">
-      <header className={g.photo ? "grid items-center gap-8 md:grid-cols-2 md:gap-14" : "max-w-[900px]"}>
+      <header className={g.photo ? "grid grid-cols-1 items-center gap-8 md:grid-cols-2 md:gap-14" : "max-w-[900px]"}>
         <div>
           <p><Link href="/picks/" className="inline-flex min-h-11 items-center text-[18px] underline underline-offset-4">All topics</Link></p>
           <h1 className="display-l mt-4">{g.title.replace(/: \d+ (?!things).*$/, "")}</h1>
           <p className="lede mt-5">{g.lede}</p>
           <p className="muted mt-5 text-[16px]">{DISCLOSURE}{LOOKS[g.slug]?.some((x) => x.search) && " Links to other stores earn nothing."}</p>
         </div>
-        {g.photo && (
+        {fest ? <FestivalCover /> : g.photo && (
           <figure>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={src(1000)} srcSet={`${src(600)} 600w, ${src(1000)} 1000w, ${src(1500)} 1500w`} sizes="(max-width: 767px) 100vw, 50vw" width={1000} height={1100} alt={g.photo.alt} className="block h-auto w-full bg-[var(--raised)]" />
@@ -62,18 +64,26 @@ export default async function GuidePage({ params }: Props) {
         <BuyLink p={g.top.p} />
       </section>
 
+      <FestivalDays slug={g.slug} />
       <FullLooks slug={g.slug} />
 
       {LOOKS[g.slug] && (
         <div className="pt-14">
           <p className="text-[20px] font-semibold">What do you want to see? Press one:</p>
           <nav id="list" aria-label="Sections" className="scroll-mt-32 mt-3 flex flex-wrap gap-2">
+            {fest && <a href="#three-days" className="chip">Three full outfits</a>}
             {CLIPS[g.slug] && <a href="#watch-and-shop" className="chip">Videos ({CLIPS[g.slug].length})</a>}
             {LOOKS[g.slug].map((x) => <a key={x.title} href={`#${lookId(x.title)}`} className="chip">{x.title} ({x.looks.length})</a>)}
             {QUICK_SHOP[g.slug] && <a href="#quick-shop" className="chip">Shopping list ({QUICK_SHOP[g.slug].length})</a>}
           </nav>
           <Clips slug={g.slug} />
-          {LOOKS[g.slug].map((x) => <LookGrid key={x.title} group={x} />)}
+          {LOOKS[g.slug].map((x) => (
+            <div key={x.title}>
+              {fest && x.title === "Decorate the house" && <Muggu />}
+              <LookGrid group={x} feature={fest} />
+              {fest && x.title === "Sarees" && <Jasmine />}
+            </div>
+          ))}
           <QuickShop slug={g.slug} />
         </div>
       )}
