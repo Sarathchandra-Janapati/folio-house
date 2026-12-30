@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BuyLink } from "@/components/BuyLink";
-import { FestivalCover, FestivalDays, Jasmine, Muggu } from "@/components/Festival";
+import { FestivalCover, FestivalDays, FestivalFilm, Jasmine, Muggu } from "@/components/Festival";
 import { FullLooks } from "@/components/FullLooks";
 import { MoreTopics } from "@/components/MoreTopics";
 import { Clips } from "@/components/Clips";
@@ -59,6 +59,8 @@ export default async function GuidePage({ params }: Props) {
         )}
       </header>
 
+      {fest && <FestivalFilm />}
+
       <section aria-labelledby="first" className="mt-16 max-w-[900px] border-t border-[var(--ink)] pt-6">
         <p className="text-[17px] text-muted">If you buy only one thing</p>
         <h2 id="first" className="display-m mt-2">{g.top.title}</h2>
@@ -74,6 +76,7 @@ export default async function GuidePage({ params }: Props) {
         <div className="pt-14">
           <p className="text-[20px] font-semibold">What do you want to see? Press one:</p>
           <nav id="list" aria-label="Sections" className="scroll-mt-32 mt-3 flex flex-wrap gap-2">
+            {fest && <a href="#saree-video" className="chip">Red saree video</a>}
             {fest && <a href="#three-days" className="chip">Three full outfits</a>}
             {CLIPS[g.slug] && <a href="#watch-and-shop" className="chip">Videos ({CLIPS[g.slug].length})</a>}
             {LOOKS[g.slug].map((x) => <a key={x.title} href={`#${lookId(x.title)}`} className="chip">{x.title} ({x.looks.length})</a>)}

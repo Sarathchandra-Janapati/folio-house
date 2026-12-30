@@ -1,6 +1,8 @@
 import { FESTIVAL_DAYS } from "@/lib/full-looks";
 import { shot } from "@/lib/gallery";
+import type { Pick } from "@/lib/picks";
 import { ItemList } from "./ItemList";
+import { SareeFilm } from "./SareeFilm";
 
 const url = (id: string, w: number, h: number) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&h=${h}&q=80`;
 const Img = ({ src, w, h, alt, className = "" }: { src: string; w: number; h: number; alt: string; className?: string }) => (
@@ -20,6 +22,32 @@ export function FestivalCover() {
       </div>
       <figcaption className="muted mt-2 text-[15px]">Photos: Arun Prakash and Sujeeth Potla, Unsplash. The products linked here will look different.</figcaption>
     </figure>
+  );
+}
+
+const s = (name: string, query: string): Pick => ({ name, query, why: "", check: "" });
+const FILM: [string, Pick][] = [
+  ["Saree", s("Red silk saree, wide gold border", "red kanjivaram silk saree wide gold zari border")],
+  ["Blouse", s("Red blouse with gold sleeves", "red silk readymade blouse gold zari border sleeves")],
+  ["Earrings", s("Gold jhumkas with pearls", "gold plated jhumka earrings pearls traditional")],
+  ["Necklace", s("Gold chain with a round pendant", "gold plated long chain round pendant traditional women")],
+  ["Hair", s("Jasmine string", "artificial jasmine gajra hair")],
+];
+
+// The saree video with everything she is wearing beside it.
+export function FestivalFilm() {
+  return (
+    <section id="saree-video" aria-labelledby="saree-video-t" className="scroll-mt-24 grid grid-cols-1 items-center gap-8 pt-16 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] md:gap-14 md:pt-24">
+      <figure className="mx-auto w-full max-w-[440px]">
+        <SareeFilm />
+        <figcaption className="muted mt-2 text-[15px]">AI-made model and video. Saree photo: Souravi Sinha, Unsplash. The products linked here will look different.</figcaption>
+      </figure>
+      <div>
+        <h2 id="saree-video-t" className="display-l max-w-[12ch]">See the red silk saree move</h2>
+        <p className="mb-6 mt-4 max-w-[48ch]">Watch how it falls when she walks, how it looks from the back, and the gold pallu opened out.</p>
+        <ItemList items={FILM} />
+      </div>
+    </section>
   );
 }
 
