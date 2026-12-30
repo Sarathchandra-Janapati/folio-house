@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight } from "@phosphor-icons/react/ssr";
 import { DISCIPLINES, getDiscipline } from "@/lib/data";
 import { DISCLOSURE } from "@/lib/picks";
 import { GALLERY, LINKS, shot } from "@/lib/gallery";
@@ -25,7 +24,7 @@ export default async function DisciplinePage({ params }: { params: Promise<{ slu
   return (
     <div className="disc-accent" style={{ ["--accent-l" as string]: d.accent, ["--accent-d" as string]: d.accentDark }}>
       <section className="wrap pt-[clamp(20px,3vw,40px)]">
-        <p><Link href="/picks/" className="inline-flex min-h-11 items-center text-[18px] underline underline-offset-4">← All topics</Link></p>
+        <p><Link href="/picks/" className="inline-flex min-h-11 items-center text-[18px] underline underline-offset-4">All topics</Link></p>
         <h1 className="display-l mt-3">{PLAIN[d.slug].name}</h1>
         <p className="lede mt-3">Like something in a photo? Press its name to see similar ones on Amazon.</p>
         <p className="mt-3 text-[16px] text-muted">{DISCLOSURE} Photos are for ideas, so the product will look different.</p>
@@ -40,7 +39,7 @@ export default async function DisciplinePage({ params }: { params: Promise<{ slu
           <div>
                         <h2 className="display-l">Ideas and advice</h2>
           </div>
-          <Link href={`/shopping-list/#${LINKS[d.slug].picks}`} className="btn btn-accent">Go to the shopping list <ArrowRight size={14} className="arrow" /></Link>
+          <Link href={`/shopping-list/#${LINKS[d.slug].picks}`} className="btn btn-primary">Go to the shopping list</Link>
         </div>
         <GuideList only={LINKS[d.slug].guides} />
       </section>
@@ -53,12 +52,12 @@ export default async function DisciplinePage({ params }: { params: Promise<{ slu
               <Link href={`/disciplines/${x.slug}/`} className="group block">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={shot(GALLERY[x.slug][0].id, 600, 450)} width={600} height={450} alt="" loading="lazy" className="block h-auto w-full rounded-[var(--r)] bg-[var(--raised)]" />
-                <span className="block pb-3 pt-2.5 text-[22px] font-bold leading-tight group-hover:underline group-hover:underline-offset-4">{PLAIN[x.slug].name}</span>
+                <span className="block pb-3 pt-2.5 text-[22px] font-semibold leading-tight group-hover:underline group-hover:underline-offset-4">{PLAIN[x.slug].name}</span>
               </Link>
             </li>
           ))}
         </ul>
-        <Link href="/picks/" className="btn btn-primary mt-6">See all topics →</Link>
+        <Link href="/picks/" className="btn btn-primary mt-6">See all topics</Link>
       </section>
     </div>
   );

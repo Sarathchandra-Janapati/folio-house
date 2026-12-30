@@ -10,7 +10,7 @@ export function MoreTopics({ slug }: { slug: string }) {
     <section className="pt-16">
       <h2 className="display-m mb-6">You may also like</h2>
       <TopicCards topics={order.slice(0, 3)} />
-      <Link href="/picks/" className="btn btn-primary mt-6">See all topics →</Link>
+      <Link href="/picks/" className="btn btn-primary mt-6">See all topics</Link>
     </section>
   );
 }

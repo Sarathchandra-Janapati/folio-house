@@ -37,7 +37,7 @@ export default function ShoppingListPage() {
                     // eslint-disable-next-line @next/next/no-img-element
                     <img key={x.id} src={shot(x.id, 300, 360)} width={300} height={360} alt={x.alt} loading="lazy" className="block h-auto w-full rounded-[var(--r)]" />
                   ))}
-                  <span className="col-span-3 text-[17px]" style={{ color: "var(--accent)" }}>See more photos →</span>
+                  <span className="col-span-3 text-[17px] underline underline-offset-4">See more photos</span>
                 </Link>
               )}
             </div>

@@ -36,7 +36,7 @@ export function TopicCards({ topics }: { topics: Topic[] }) {
               <img src={src(t.slug, 300, 300)} width={300} height={300} alt="" loading="lazy" className="block h-28 w-28 flex-none rounded-[var(--r)] bg-[var(--raised)] object-cover" />
             )}
             <span className="min-w-0">
-              <span className="block text-[22px] font-bold leading-[1.15] group-hover:underline group-hover:underline-offset-4">{t.name}</span>
+              <span className="block text-[22px] font-semibold leading-[1.15] group-hover:underline group-hover:underline-offset-4">{t.name}</span>
               <span className="mt-1 block text-[17px] leading-snug text-muted">{t.line}</span>
             </span>
           </Link>

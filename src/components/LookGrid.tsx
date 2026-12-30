@@ -19,11 +19,11 @@ export function LookGrid({ group }: { group: LookGroup }) {
             <h3 className="mt-2 text-[20px] font-semibold leading-snug">{x.title}</h3>
             {x.p.product && <p className="text-[16px] text-muted">{x.p.product}</p>}
             <p className="text-[17px]">{x.note}</p>
-            <p className="muted text-[15px]">Photo: {x.by}</p>
             <div className="mt-auto pt-1 max-sm:[&_a]:w-full max-sm:[&_a]:gap-1 max-sm:[&_a]:whitespace-normal max-sm:[&_a]:px-3 max-sm:[&_a]:text-[16px]"><BuyLink p={x.p} /></div>
           </li>
         ))}
       </ul>
+      <p className="muted mt-8 text-[15px]">Photos: {[...new Set(group.looks.map((x) => x.by.trim()))].join(", ")}</p>
       {group.search && <div className="mt-6"><StoreLinks q={group.search} /></div>}
       <BackToList />
     </section>

@@ -14,7 +14,7 @@ export const GUIDES: Guide[] = [
     slug: "wedding-guest-outfits", topic: "Wedding", pin: "pin-20-wedding",
     title: "What to wear to an Indian wedding: 16 outfits and accessories",
     desc: "16 Indian wedding ideas with photos: haldi, mehndi and wedding day outfits, jewellery, potli bags, shoes and watches, with links to shop.",
-    lede: "Match the outfit to the event. Haldi is messy, mehndi is long, and the wedding is where you dress up.",
+    lede: "Match the outfit to the event. Wear old cotton for haldi, something comfortable for mehndi, and your best clothes for the wedding.",
     photo: { id: "photo-1779475559689-a19f9c339352", alt: "Couple in a lavender lehenga and a navy kurta", by: "Jose Nicdao" },
     top: { title: "A light lehenga or kurta set", body: "Easier than a heavy one. You can repeat it with a different dupatta.", p: find("Light lehenga set", "light weight lehenga choli wedding guest") },
     steps: [
@@ -30,7 +30,7 @@ export const GUIDES: Guide[] = [
     slug: "birthday-outfits", topic: "Birthday", pin: "pin-21-birthday",
     title: "Birthday outfit ideas: 14 looks and accessories",
     desc: "14 birthday ideas with photos: dresses, gowns, blazers for men, jewellery, heels, watches and gifts, with links to shop.",
-    lede: "Choose by the plan, not the trend. Dinner, club and house party all need different clothes.",
+    lede: "Dinner, a club and a party at home all need different clothes. Start with where you're going.",
     photo: { id: "photo-1765870974143-8b2b6264c712", alt: "Woman in a silver sequin dress", by: "FOTOGRAFÍA EDITORIAL" },
     top: { title: "A plain dress in a strong colour", body: "Red, green or black looks good in photos and works again later.", p: find("Party dress", "women party dress midi solid colour") },
     steps: [
@@ -46,12 +46,12 @@ export const GUIDES: Guide[] = [
     slug: "gen-z-outfits", topic: "Gen Z", pin: "pin-22-gen-z",
     title: "Gen Z outfit ideas: 14 looks and accessories",
     desc: "14 Gen Z ideas with photos: baggy jeans, wide trousers, totes, sunglasses, chains and headphones, with links to shop.",
-    lede: "Loose shapes, one strong piece, and things you already own.",
+    lede: "Mostly loose jeans and trousers, with bags, chains and shoes to go with them.",
     photo: { id: "photo-1610241532145-96771e5088e8", alt: "Person in wide blue jeans and a black top", by: "Happy Face Emoji" },
     top: { title: "One pair of wide jeans", body: "They work with every top on this page.", p: find("Wide leg jeans", "women wide leg baggy jeans high waist") },
     steps: [
       { title: "1. Balance the shape", body: "Loose below, shorter or tucked on top. Or the other way round." },
-      { title: "2. Two calm pieces, one loud", body: "It keeps the outfit from looking like a costume." },
+      { title: "2. Keep two things plain", body: "If the top is bright, wear plain jeans and shoes." },
       { title: "3. Try second-hand first", body: "Older denim is often thicker. Check family cupboards too." },
     ],
     notes: [
@@ -68,7 +68,7 @@ export const GUIDES: Guide[] = [
     steps: [
       { title: "1. Buy by height", body: "Age labels vary a lot between brands. Height and chest are safer." },
       { title: "2. Feel the inside", body: "Look for soft seams, no scratchy net and no tight elastic." },
-      { title: "3. Let them choose between two", body: "You set the limits, they make the choice." },
+      { title: "3. Let them choose between two", body: "Pick two you're happy with, and let them decide." },
     ],
     notes: [
       { title: "Safety", body: ["For small children, avoid long cords at the neck and loose buttons or beads they could swallow."] },
@@ -78,14 +78,14 @@ export const GUIDES: Guide[] = [
     slug: "small-home-decor-ideas", topic: "Home", pin: "pin-19-home-ideas",
     title: "Home decor ideas for Indian flats: 35 small changes",
     desc: "35 home decor ideas with photos for Indian flats: warm lamps, cushions, balcony seating, wall frames, plants, vases and Indian craft, with links to shop.",
-    lede: "You don't need to renovate. Change the light, add some texture and give one nice object space.",
-    photo: { id: "photo-1721510275545-5e5163f17bf0", alt: "Sofa with striped and woven cushions, a knitted throw and a lit candle", by: "ry ." },
-    top: { title: "One warm lamp", body: "If you only buy one thing, make it a lamp for the darkest corner of the room you use most.", p: find("Warm bedside lamp", "ceramic table lamp fabric shade warm light bedroom") },
+    lede: "You don't need to renovate. A lamp, new cushion covers or a few frames can change a room in a weekend.",
+    photo: { id: "photo-1721510275545-5e5163f17bf0", alt: "Sofa with striped and woven cushions, a knitted throw and a lit candle", by: "ry" },
+    top: { title: "One warm lamp", body: "Put it in the darkest corner of the room you use most.", p: find("Warm bedside lamp", "ceramic table lamp fabric shade warm light bedroom") },
     steps: [
       { title: "1. Fix the light", body: "Add one or two lamps at different heights and use the ceiling light less in the evening." },
       { title: "2. Add texture", body: "Two cushions and a throw on a plain sofa. Keep to three colours." },
-      { title: "3. Fill one wall, not four", body: "A row of three prints or a small grid of frames. Leave the other walls calm." },
-      { title: "4. Finish with something living", body: "A plant near a window, or a few stems in a vase." },
+      { title: "3. Fill one wall", body: "A row of three prints or a small grid of frames. Leave the other walls calm." },
+      { title: "4. Add a plant", body: "A plant near a window, or a few stems in a vase." },
     ],
     notes: [
       { title: "Renting?", body: ["Ask before you drill. Leaning frames, floor lamps and plant stands need no holes."] },
@@ -165,11 +165,11 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: "indian-fashion-trends-2027", topic: "New for 2027", pin: "pin-13-fashion-2027",
-    title: "Indian fashion trends 2027: 5 looks worth buying into",
+    title: "Indian fashion trends 2027: 5 looks to try",
     desc: "The colours and shapes forecast for 2027 in India, how to wear each one, and the easy version to try first.",
-    lede: "Colour is back. Forecasts for 2027 point to clear blues, bright accents, visible handwork and easier shapes.",
+    lede: "Forecasts for 2027 point to clear blues, bright accents, visible handwork and easier shapes.",
     photo: { id: "photo-1773439878067-4cdadc0b1124", alt: "Woman in a deep blue embroidered kurta with a tan dupatta", by: "Muneeb Malhotra", page: "https://unsplash.com/photos/woman-in-a-blue-embroidered-dress-with-a-tan-shawl-ILBuhtseoyA" },
-    top: { title: "One blue kurta set", body: "If you try one trend, make it blue. It suits work, festivals and weddings, and you'll still wear it after the trend passes.", p: find("Blue embroidered kurta set", "women blue embroidered cotton kurta set with dupatta") },
+    top: { title: "One blue kurta set", body: "Blue suits work, festivals and weddings, and you'll still wear it after the trend passes.", p: find("Blue embroidered kurta set", "women blue embroidered cotton kurta set with dupatta") },
     steps: [
       { title: "1. Clear, bright blues", body: "Pantone named Aqua Splash, a blue-green, its colour for 2027. Trend forecaster WGSN picked Luminous Blue, a deeper shade. Wear one blue piece with white, beige or silver.", p: find("Blue kurta set", "women cobalt blue kurta set cotton") },
       { title: "2. Co-ord sets", body: "A matching top and trousers look finished with no effort. Worn separately, they give you two more outfits.", skip: "Check the size of each half. Many sets come in one size for both.", p: find("Cotton co-ord set", "women cotton co-ord set printed") },
@@ -186,9 +186,9 @@ export const GUIDES: Guide[] = [
     slug: "home-decor-trends-2027", topic: "New for 2027", pin: "pin-14-home-2027",
     title: "Home decor trends 2027: 5 easy updates for Indian homes",
     desc: "Warm earthy colours, curves, texture, craft and layered light: the 2027 looks you can try without renovating.",
-    lede: "The 2027 look for Indian homes is warm, natural and a little handmade. You can get most of it with small pieces.",
+    lede: "Earthy colours, rounded shapes and Indian craft. You can try all of them with small things.",
     photo: { id: "photo-1693578616322-c8abe6c7393d", alt: "Living room with a pale sofa, round dark wood table, globe floor lamp and plant", by: "Sherzod Gulomov", page: "https://unsplash.com/photos/a-living-room-with-a-couch-chair-and-table-P0q_HK_-GGM" },
-    top: { title: "Two earthy cushion covers and a throw", body: "It's the cheapest change with the biggest effect. Try terracotta, olive or caramel on a plain sofa.", p: pick("Handloom cotton throw") },
+    top: { title: "Two earthy cushion covers and a throw", body: "It costs little and you see the difference at once. Try terracotta, olive or caramel on a plain sofa.", p: pick("Handloom cotton throw") },
     steps: [
       { title: "1. Earthy colour", body: "Think terracotta, olive, sand and warm brown. Start with cushions before you paint a wall.", p: find("Earthy cushion covers", "terracotta olive textured cushion covers 16x16 set") },
       { title: "2. Curves", body: "Rounded shapes soften a boxy room. A round side table or an arched mirror does it without replacing the sofa.", skip: "Heavy mirrors need a proper wall fixing. Renting? Lean a floor mirror and secure it.", p: find("Round side table", "round side table wooden living room") },
@@ -206,7 +206,7 @@ export const GUIDES: Guide[] = [
     desc: "How linen, cotton and blends feel in heat and humidity, how to read a fabric label, and which to buy first.",
     lede: "Both work. Linen dries faster and creases more. Cotton is softer from day one and easier to look after.",
     photo: { id: "photo-1646282998141-8e038879b7c8", alt: "Woven textile wall hanging with a diamond pattern and blue fringe", by: "Alexandra Tran" },
-    top: { title: "A plain cotton kurta or shirt", body: "Start with cotton if you want one thing you can wash often, iron easily and wear anywhere.", p: pick("Cotton straight kurta") },
+    top: { title: "A plain cotton kurta or shirt", body: "Cotton is easy to wash and iron, and you can wear it anywhere.", p: pick("Cotton straight kurta") },
     steps: [
       { title: "Choose linen for sticky days", body: "Linen is a crisp fibre that tends to sit away from the skin. It takes in moisture and dries quickly, so it feels fresher in humid weather. It gets softer with washing.", skip: "Skip it if creases bother you. Linen always creases.", p: pick("Pure linen shirt") },
       { title: "Choose cotton for daily wear", body: "Look for lighter weaves such as cambric, voile or mulmul. Heavy cotton holds sweat and dries slowly.", skip: "Skip thick twill and denim in peak summer.", p: pick("Cotton straight kurta") },
@@ -221,7 +221,7 @@ export const GUIDES: Guide[] = [
     slug: "first-leather-shoes", topic: "Footwear", pin: "pin-7-leather-shoes",
     title: "Your first leather shoes: what to check before you buy",
     desc: "How to tell leather from leather-look, why a derby is an easy first pair, how they should fit, and how to make them last.",
-    lede: "Buy one simple pair that fits, then look after it. That beats three pairs that crack.",
+    lede: "Buy one simple pair that fits, and look after it. It will last longer than three cheap pairs.",
     photo: { id: "photo-1548764703-22c55cbd8210", alt: "Pair of brown leather derby shoes on a white table", by: "Cassidy Mills" },
     top: { title: "A plain leather derby", body: "Open lacing adjusts to more foot shapes than an oxford, and a plain toe works with trousers or dark jeans.", p: pick("Leather derby shoes") },
     steps: [
@@ -255,7 +255,7 @@ export const GUIDES: Guide[] = [
     slug: "buying-handmade-mugs", topic: "Ceramics", pin: "pin-9-mugs",
     title: "Handmade mugs: 5 things to check before you buy",
     desc: "How to pick a stoneware mug you'll use every day: size, handle, glaze, care and what counts as a flaw.",
-    lede: "A good mug is one you reach for without thinking. Size and handle decide that more than colour does.",
+    lede: "Check the size and the handle first. Colour comes after that.",
     photo: { id: "photo-1597696929736-6d13bed8e6a8", alt: "Row of ceramic vases in cream, brown and speckled glazes", by: "Chloe Bolton" },
     top: { title: "A pair of 320 ml stoneware mugs", body: "Big enough for coffee with milk, small enough that tea stays hot to the end.", p: pick("Stoneware mugs") },
     steps: [
@@ -307,9 +307,9 @@ export const GUIDES: Guide[] = [
     slug: "first-design-books", topic: "Books", pin: "pin-12-books",
     title: "Teaching yourself design? Read these 3 books first",
     desc: "Three design books for self-taught designers, the order to read them in, and what to do after each one.",
-    lede: "One on thinking, one on colour, one on layout. Read them in that order, and make something after each.",
+    lede: "One is about how things work, one about colour and one about layout. Read them in that order.",
     photo: { id: "photo-1630852722069-7062272a0f8a", alt: "Stack of design books including The Design of Everyday Things", by: "Karl Solano", page: "https://unsplash.com/photos/books-on-black-wooden-shelf-wPkyFDbDs5Y" },
-    top: { title: "The Design of Everyday Things", body: "If you read only one, read this. It's about people, so it helps whatever you design.", p: pick("The Design of Everyday Things") },
+    top: { title: "The Design of Everyday Things", body: "It's about people, so it helps whatever you design.", p: pick("The Design of Everyday Things") },
     steps: [
       { title: "1. The Design of Everyday Things", body: "Don Norman explains why some objects are obvious to use and others aren't. Afterwards, pick one annoying object at home and sketch a better version.", p: pick("The Design of Everyday Things") },
       { title: "2. Interaction of Color", body: "Josef Albers teaches colour through exercises. Afterwards, put one colour on two backgrounds and make it look like two colours.", skip: "Skip black-and-white e-readers. You need the plates in colour.", p: pick("Interaction of Color") },

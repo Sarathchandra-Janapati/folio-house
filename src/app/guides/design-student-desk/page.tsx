@@ -30,7 +30,7 @@ export default function DeskGuide() {
   return (
     <article className="wrap pt-[clamp(28px,5vw,64px)]">
       <header className="grid max-w-[900px] gap-5">
-        <p><Link href="/picks/" className="inline-flex min-h-11 items-center text-[18px] underline underline-offset-4">← All topics</Link></p>
+        <p><Link href="/picks/" className="inline-flex min-h-11 items-center text-[18px] underline underline-offset-4">All topics</Link></p>
         <h1 className="display-l">{TITLE}</h1>
         <p className="lede">You need less than most desk setup videos suggest. Start with paper, pens and light. Add the rest when a project asks for it.</p>
         <p className="muted text-[16px]">{DISCLOSURE}</p>
@@ -53,8 +53,8 @@ export default function DeskGuide() {
       </figure>
 
       <div className="mt-[clamp(40px,6vw,72px)] grid max-w-[900px] gap-14">
-        <section className="grid gap-4 rounded-[var(--r)] bg-[var(--surface)] p-6 md:p-9">
-          <p className="text-[17px] font-semibold">If you buy one thing</p>
+        <section className="grid gap-4 border-t border-[var(--ink)] pt-6">
+          <p className="text-[17px] font-semibold">If you buy only one thing</p>
           <h2 className="display-s">A 120 gsm dot grid sketchbook</h2>
           <p>It works for notes, wireframes, floor plans and sketches, so you will use it whatever you specialise in.</p>
           <Buy p={pick("Dot grid sketchbook")} />
@@ -64,7 +64,7 @@ export default function DeskGuide() {
           <h2 className="display-m">Buy these three first</h2>
           {FIRST.map((x) => (
             <div key={x.title} className="grid gap-3 border-t pt-6" style={{ borderColor: "var(--line)" }}>
-              <h3 className="display-s">{x.title}</h3>
+              <h3 className="display-s">{x.title.replace(/^\d+\. /, "")}</h3>
               {x.p.product && <p className="text-[16px] text-muted">{x.p.product}</p>}
               <p className="max-w-[68ch]">{x.body}</p>
               <p className="muted max-w-[68ch]">{x.skip}</p>

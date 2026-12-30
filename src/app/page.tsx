@@ -41,10 +41,10 @@ export default function Home() {
         <TopicCircles topics={FIRST.map((s) => all.find((t) => t.slug === s)!)} />
       </section>
 
-      <section className="grid grid-cols-1 md:min-h-[min(760px,calc(100vh-72px))] md:grid-cols-[1.35fr_1fr]">
+      <section className="grid grid-cols-1 md:h-[clamp(480px,64vh,640px)] md:grid-cols-[1.35fr_1fr]">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={shot(LEAD.id, 1300, 1300)} width={1300} height={1300} alt={LEAD.alt} className="block aspect-square h-full w-full bg-[var(--raised)] object-cover object-[50%_20%] md:aspect-auto" />
-        <div className="flex min-w-0 flex-col items-start justify-end gap-5 px-[var(--gutter)] pt-8 md:py-14">
+        <img src={shot(LEAD.id, 1300, 1300)} width={1300} height={1300} alt={LEAD.alt} className="block aspect-square w-full bg-[var(--raised)] object-cover object-[50%_20%] md:aspect-auto md:h-full md:min-h-0" />
+        <div className="flex min-w-0 flex-col items-start justify-center gap-5 px-[var(--gutter)] pt-8 md:py-8">
           <h1 className="display-l">What to wear this Sankranti</h1>
           <p className="max-w-[36ch] text-[20px]">Sarees, jhumkas and bangles, with photos. When you like something, press the red button to see it on Amazon.</p>
           <Link href="/guides/sankranti-outfits/" className="btn btn-primary">See all ideas</Link>
@@ -87,12 +87,13 @@ export default function Home() {
         <Link href="/picks/" className="btn btn-primary mt-9 w-full sm:w-auto">See all topics</Link>
       </section>
 
-      <section aria-labelledby="how" className="pt-[clamp(64px,9vw,130px)]">
-        <h2 id="how" className="display-m mb-6">How it works</h2>
+      <div className="grid gap-16 pt-[clamp(64px,9vw,130px)] md:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)] md:gap-[6vw]">
+      <section aria-labelledby="how">
+        <h2 id="how" className="display-m mb-8">How it works</h2>
         <HowTo />
       </section>
 
-      <section id="help" aria-labelledby="help-title" className="scroll-mt-24 pt-16">
+      <section id="help" aria-labelledby="help-title" className="scroll-mt-24">
         <h2 id="help-title" className="display-m mb-4">Help</h2>
         <div className="max-w-[860px]">
           {HELP.map(([q, a]) => (
@@ -104,6 +105,7 @@ export default function Home() {
           <p className="pt-5 text-[18px]">Need more help? Write to {STUDIO.short} at <a href={`mailto:${STUDIO.email}`} className="underline underline-offset-4 [overflow-wrap:anywhere]">{STUDIO.email}</a></p>
         </div>
       </section>
+      </div>
       </div>
     </div>
   );

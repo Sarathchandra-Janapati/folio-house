@@ -27,7 +27,7 @@ export const TOPIC_GROUPS: TopicGroup[] = [
     { slug: "buying-handmade-mugs", name: "Handmade cups and mugs", line: "What to check before buying" },
   ] },
   { id: "clothes", title: "Clothes and jewellery advice", line: "How to choose well and avoid mistakes.", topics: [
-    { slug: "indian-fashion-trends-2027", name: "New clothes styles for 2027", line: "Five looks worth buying" },
+    { slug: "indian-fashion-trends-2027", name: "New clothes styles for 2027", line: "Five looks to try" },
     { slug: "handloom-or-powerloom", name: "Is it real handloom?", line: "How to check before you pay" },
     { slug: "how-to-check-925-silver", name: "Is it real silver?", line: "How to check 925 silver" },
     { slug: "linen-vs-cotton-summer", name: "Linen or cotton for summer?", line: "Which one is cooler" },

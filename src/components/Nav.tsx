@@ -43,7 +43,7 @@ export function Nav() {
         <nav id="menu" aria-label="Menu" className="max-h-[calc(100dvh-72px)] overflow-y-auto border-t border-[var(--line)] bg-white pb-6 min-[1200px]:hidden">
           <ul className="wrap">
             {([["/", "First page"], ...LINKS] as const).map(([h, t]) => (
-              <li key={h} className="border-b border-[var(--line)]"><Link href={h} onClick={() => setOpen(false)} className="flex min-h-[60px] items-center justify-between text-[21px] font-semibold">{t}<span aria-hidden>→</span></Link></li>
+              <li key={h} className="border-b border-[var(--line)]"><Link href={h} onClick={() => setOpen(false)} className="flex min-h-[60px] items-center justify-between text-[21px] font-semibold">{t}</Link></li>
             ))}
           </ul>
           <div className="wrap pt-5"><TextSize /></div>

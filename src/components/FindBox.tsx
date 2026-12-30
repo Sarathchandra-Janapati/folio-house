@@ -34,7 +34,7 @@ export function FindBox() {
           <div className="mt-5 rounded-[var(--r)] bg-white p-4 text-ink ring-1 ring-[var(--ink)] md:p-6">
             <p className="text-[18px] font-semibold">{hits.length + hitT.length === 0 ? `Nothing found for “${q}”. Try one simple word, or search on Amazon.` : `Found for “${q}”`}</p>
             {hitT.map((t) => (
-              <Link key={t.slug} href={`/guides/${t.slug}/`} className="mt-3 block rounded-[var(--r)] bg-[var(--surface)] p-4 text-[18px] font-semibold">See all ideas: {t.name} →</Link>
+              <Link key={t.slug} href={`/guides/${t.slug}/`} className="mt-3 block rounded-[var(--r)] bg-[var(--surface)] p-4 text-[18px] font-semibold">See all ideas: {t.name}</Link>
             ))}
             <ul className="mt-2">
               {hits.slice(0, 8).map((x) => (

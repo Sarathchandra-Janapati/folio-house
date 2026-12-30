@@ -36,7 +36,7 @@ export function Gallery({ shots }: { shots: Shot[] }) {
           <li key={x.id} className="flex min-w-0 flex-col gap-3">
             <button type="button" onClick={() => { setI(k); ref.current?.showModal(); }} aria-label={`Open photo: ${x.alt}`} className="group block w-full overflow-hidden rounded-[var(--r)] bg-[var(--raised)]">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={shot(x.id, 640, 720)} width={640} height={720} alt={x.alt} loading="lazy" className="block h-auto w-full transition-transform duration-700 group-hover:scale-105" />
+              <img src={shot(x.id, 640, 720)} width={640} height={720} alt={x.alt} loading="lazy" className="block h-auto w-full" />
             </button>
             <Similar id={x.id} />
           </li>
