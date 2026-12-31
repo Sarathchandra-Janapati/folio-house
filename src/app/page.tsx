@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Film } from "@/components/Film";
 import { FindBox } from "@/components/FindBox";
 import { HowTo } from "@/components/HowTo";
 import { TopicCircles } from "@/components/TopicCards";
@@ -32,6 +33,18 @@ const START: Pick[] = [
 
 const WALL = ["sustainable-fashion", "jewellery", "footwear", "interior-design", "furniture", "textiles"];
 
+const TASTES: [string, string][] = [
+  ["Silk", "/guides/sankranti-outfits/#silk-sarees-with-a-bright-blouse"],
+  ["Jewellery", "/disciplines/jewellery/"],
+  ["Denim", "/guides/gen-z-outfits/"],
+  ["Interiors", "/disciplines/interior-design/"],
+  ["Shoes", "/disciplines/footwear/"],
+  ["Lighting", "/guides/light-a-rented-flat/"],
+  ["Furniture", "/disciplines/furniture/"],
+  ["Ceramics", "/disciplines/ceramics/"],
+  ["Children", "/guides/gen-alpha-kids-outfits/"],
+];
+
 export default function Home() {
   const all = TOPIC_GROUPS.flatMap((g) => g.topics);
   return (
@@ -53,6 +66,20 @@ export default function Home() {
       </section>
 
       <div className="wrap">
+      <section aria-labelledby="taste" className="grid grid-cols-1 items-center gap-10 pt-[clamp(64px,9vw,130px)] md:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] md:gap-[5vw]">
+        <div>
+          <h2 id="taste" className="display-l max-w-[10ch]">Every taste lives here</h2>
+          <p className="mb-6 mt-5 text-[20px]">What do you love? Press a word.</p>
+          <ul className="flex flex-wrap gap-x-7 gap-y-1 md:gap-x-10">
+            {TASTES.map(([t, h]) => <li key={t}><Link href={h} className="display-m inline-flex min-h-14 items-center underline decoration-1 underline-offset-8 hover:decoration-[3px]">{t}</Link></li>)}
+          </ul>
+        </div>
+        <figure className="mx-auto w-full max-w-[420px]">
+          <Film name="folio-ad" label="Folio House film: silk, cotton, jewellery, denim, interiors, shoes, lamps and more, each in its own colour, then all shown as windows of one house" />
+          <figcaption className="muted mt-2 text-[15px]">AI-made pictures and video. Products on Amazon will look different.</figcaption>
+        </figure>
+      </section>
+
       <section aria-labelledby="start" className="grid grid-cols-1 items-center gap-8 pt-[clamp(64px,9vw,130px)] md:grid-cols-2 md:gap-[5vw]">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={shot("1653227907877-e097195908fb", 1000, 1100)} width={1000} height={1100} alt="Large antique gold jhumkas with red and green stones" loading="lazy" className="block h-auto w-full bg-[var(--raised)]" />
