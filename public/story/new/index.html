@@ -1,9 +1,9 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>New collection story</title><style>
-@font-face{font-family:Bo;src:url(../bodoni.woff2);font-weight:400 900}@font-face{font-family:Ha;src:url(../hanken.woff2);font-weight:100 900}
+@font-face{font-family:Bo;src:url(../reel/bo28.woff2);font-weight:600}@font-face{font-family:Ha;src:url(../hanken.woff2);font-weight:100 900}
 *{box-sizing:border-box;margin:0}body{font:18px/1.5 Ha,sans-serif;color:#111;background:#fff;padding:24px 16px 60px;max-width:860px;margin:auto}h1{font:600 38px/1.1 Bo,serif;margin-bottom:12px}
 ul{list-style:none;padding:0;display:grid;gap:44px;margin-top:28px}@media(min-width:700px){ul{grid-template-columns:1fr 1fr;gap:24px}}
 img{display:block;width:100%;aspect-ratio:9/16;background:#ececec;border:1px solid #d0d0d0}button{font:600 18px Ha,sans-serif;width:100%;min-height:54px;margin-top:10px;border:1px solid #111;background:#fff;color:#111;cursor:pointer}button.s{background:#111;color:#fff}button:focus-visible{outline:3px solid #a3122f;outline-offset:2px}
-</style></head><body><h1>New collection story</h1><p>Press “Share picture” and choose Instagram. Or press and hold the picture to save it. Then press “Copy link” and paste it in the link sticker. The empty space at the bottom is for that sticker.</p><ul id="l"></ul><p id="m" role="status" style="margin-top:20px"></p>
+</style></head><body><h1>New collection story</h1><p>Press “Share picture” and choose Instagram. Or press “Save picture”. Then press “Copy link” and paste it in the link sticker. The empty space at the bottom is for that sticker.</p><ul id="l"></ul><p id="m" role="status" style="margin-top:20px"></p>
 <script>
 const LINK='https://sarathchandra-janapati.github.io/folio-house/guides/sankranti-outfits/';
 const load=async(id,w,h,extra='')=>{const p=new Image();p.crossOrigin='anonymous';p.src='https://images.unsplash.com/photo-'+id+'?auto=format&fit=crop&w='+w+'&h='+h+'&q=88'+extra;await p.decode();return p};
@@ -19,6 +19,6 @@ async function cover(){const [k,x]=cv();const p=await load('1619516388835-2b60ac
 (async()=>{await Promise.all([document.fonts.load('600 90px Bo'),document.fonts.load('500 40px Ha'),document.fonts.load('400 40px Ha')]);
 for(const [f,n] of [[collage,'new-collection'],[cover,'new-for-sankranti']]){const li=document.createElement('li');l.append(li);try{const k=await f();const b=await new Promise(r=>k.toBlob(r,'image/jpeg',.94)),file=new File([b],'folio-house-'+n+'.jpg',{type:'image/jpeg'}),i=new Image();i.src=URL.createObjectURL(b);i.alt='Story picture: '+n.replaceAll('-',' ');li.append(i);
  if(navigator.canShare&&navigator.canShare({files:[file]})){const s=document.createElement('button');s.className='s';s.textContent='Share picture';s.onclick=()=>navigator.share({files:[file]}).catch(()=>{});li.append(s)}
- else{const a=document.createElement('button');a.className='s';a.textContent='Save picture';a.onclick=()=>{const d=document.createElement('a');d.href=i.src;d.download=file.name;d.click()};li.append(a)}
+ {const a=document.createElement('button');a.className='s';a.textContent='Save picture';a.onclick=()=>{const d=document.createElement('a');d.href=i.src;d.download=file.name;d.click()};li.append(a)}
  const q=document.createElement('button');q.textContent='Copy link';q.onclick=async()=>{try{await navigator.clipboard.writeText(LINK);q.textContent='Link copied'}catch{m.textContent=LINK}};li.append(q)}catch(e){li.textContent='This picture did not load. Please refresh the page.'}}})();
 </script></body></html>
