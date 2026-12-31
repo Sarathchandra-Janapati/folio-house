@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BuyLink } from "@/components/BuyLink";
-import { FestivalCover, FestivalDays, OutfitFilm, Jasmine, Muggu } from "@/components/Festival";
+import { FestivalCover, OutfitFilm } from "@/components/Festival";
+import { FestivalFolds } from "@/components/FestivalFolds";
 import { FullLooks } from "@/components/FullLooks";
 import { MoreTopics } from "@/components/MoreTopics";
 import { Clips } from "@/components/Clips";
@@ -44,6 +45,7 @@ export default async function GuidePage({ params }: Props) {
           <p><Link href="/picks/" className="inline-flex min-h-11 items-center text-[18px] underline underline-offset-4">All topics</Link></p>
           <h1 className="display-l mt-4">{g.title.replace(/: \d+ (?!things).*$/, "")}</h1>
           <p className="lede mt-5">{g.lede}</p>
+          {fest && <p className="mt-6"><a href="#list" className="btn btn-primary">Choose a section</a></p>}
           {fest && <p className="mt-4"><Link href="/guides/sankranti-office-wear/" className="inline-flex min-h-11 items-center text-[18px] font-medium underline underline-offset-4">Celebrating at office? See 12 office outfits</Link></p>}
           {office && <p className="mt-6"><a href={`https://wa.me/?text=${encodeURIComponent(`What to wear to office for Sankranti, 12 outfits for women and men: ${SITE}/guides/${g.slug}/`)}`} target="_blank" rel="noopener" className="btn btn-primary">Send to your team on WhatsApp</a></p>}
           <p className="muted mt-5 text-[16px]">{DISCLOSURE}{LOOKS[g.slug]?.some((x) => x.search) && " Links to other stores earn nothing."}</p>
@@ -69,27 +71,18 @@ export default async function GuidePage({ params }: Props) {
         <BuyLink p={g.top.p} />
       </section>
 
-      <FestivalDays slug={g.slug} />
       <FullLooks slug={g.slug} />
 
-      {LOOKS[g.slug] && (
+      {fest ? <FestivalFolds slug={g.slug} /> : LOOKS[g.slug] && (
         <div className="pt-14">
           <p className="text-[20px] font-semibold">What do you want to see? Press one:</p>
           <nav id="list" aria-label="Sections" className="scroll-mt-32 mt-3 flex flex-wrap gap-2">
-            {fest && <a href="#saree-video" className="chip">Red saree video</a>}
-            {fest && <a href="#three-days" className="chip">Three full outfits</a>}
             {CLIPS[g.slug] && <a href="#watch-and-shop" className="chip">Videos ({CLIPS[g.slug].length})</a>}
             {LOOKS[g.slug].map((x) => <a key={x.title} href={`#${lookId(x.title)}`} className="chip">{x.title} ({x.looks.length})</a>)}
             {QUICK_SHOP[g.slug] && <a href="#quick-shop" className="chip">Shopping list ({QUICK_SHOP[g.slug].length})</a>}
           </nav>
           <Clips slug={g.slug} />
-          {LOOKS[g.slug].map((x) => (
-            <div key={x.title}>
-              {fest && x.title === "Decorate the house" && <Muggu />}
-              <LookGrid group={x} feature={fest} />
-              {fest && x.title === "New saree designs" && <Jasmine />}
-            </div>
-          ))}
+          {LOOKS[g.slug].map((x) => <LookGrid key={x.title} group={x} />)}
           <QuickShop slug={g.slug} />
         </div>
       )}

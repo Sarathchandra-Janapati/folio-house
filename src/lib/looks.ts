@@ -172,7 +172,7 @@ export const LOOKS: Record<string, LookGroup[]> = {
       ],
     },
     {
-      title: "Maang tikka, nose rings and hair jewellery",
+      title: "Hair jewellery and flowers",
       search: "maang tikka women traditional",
       intro: "Small pieces that change your face in photos. Clip-on nose rings need no piercing.",
       looks: [

@@ -27,7 +27,7 @@ export function LookGrid({ group, feature = false }: { group: LookGroup; feature
       </ul>
       <p className="muted mt-8 text-[15px]">Photos: {[...new Set(group.looks.map((x) => x.by.trim()))].join(", ")}</p>
       {group.search && <div className="mt-6"><StoreLinks q={group.search} /></div>}
-      <BackToList />
+      <BackToList close={feature} />
     </section>
   );
 }

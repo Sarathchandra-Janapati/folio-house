@@ -286,3 +286,16 @@ html.big-text main, html.big-text footer { zoom: 1.2; }
 html.big-text .bleed { width: calc(100vw / 1.2); margin-inline: calc(50% - 50vw / 1.2); }
 html { scroll-padding-top: 88px; }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+
+/* Folded sections in the long festival guide. */
+.fold > summary { list-style: none; }
+.fold > summary::-webkit-details-marker { display: none; }
+.fold > summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.fold-mark { transition: transform 180ms ease-out; }
+.fold[open] .fold-mark { transform: rotate(45deg); }
+.fold-body > section { padding-top: 12px; }
+.fold-body > section:not(#flowers) > h2:first-child { display: none; }
+.fold-body > section + section { padding-top: 48px; }
+.fold-body > .bleed { padding-top: 12px; }
+@media (hover: hover) and (pointer: fine) { .fold > summary:hover [role="heading"] { text-decoration: underline; text-underline-offset: 6px; } }
+@media (prefers-reduced-motion: reduce) { .fold-mark { transition: none; } }
