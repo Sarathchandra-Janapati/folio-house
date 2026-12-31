@@ -42,6 +42,34 @@ export const LOOKS: Record<string, LookGroup[]> = {
       ],
     },
     {
+      title: "Silk sarees with a bright blouse",
+      search: "silk saree contrast blouse",
+      intro: "A blouse in a second colour makes a silk saree look new. Many sarees come with the blouse cloth, so check the listing.",
+      looks: [
+        { id: "1700212176190-8035d9ef0eb5", by: "manish_ jadhav_photography05", alt: "Smiling woman in a teal silk saree with a red embroidered blouse and a long plait", title: "Teal silk, red blouse", note: "Red on teal shows up well in photos. Put the work on the sleeves and keep the neck plain.", p: { name: "Teal silk, red blouse", query: "teal blue silk saree red contrast blouse zari", why: "", check: "" } },
+        { id: "1678705730064-a7ecbab4b3fb", by: "Sabesh Photography LTD", alt: "Smiling woman in a cream and gold silk saree with a red blouse and red flowers in her hair", title: "Cream and gold, red blouse", note: "Cream looks good with any gold jewellery you have. Red bangles tie it together.", p: { name: "Cream and gold, red blouse", query: "cream gold tissue silk saree red blouse", why: "", check: "" } },
+        { id: "1748799026383-8e10aff0e722", by: "manish_ jadhav_photography05", alt: "Woman in a bright green and gold silk saree with a pink border", title: "Parrot green and pink", note: "As bright as a festival gets. Choose this if everyone else is in red.", p: { name: "Parrot green and pink", query: "parrot green pink border silk saree zari", why: "", check: "" } },
+        { id: "1619516388835-2b60acc4049e", by: "Sabesh Photography LTD", alt: "Woman in an orange red silk saree with a purple puff sleeve blouse", title: "Orange red, purple blouse", note: "Puff sleeves are back. They need a good tailor, so get this one stitched early.", p: { name: "Orange red, purple blouse", query: "orange red silk saree purple blouse zari border", why: "", check: "" } },
+        { id: "1675866149822-7343bcaf803c", by: "gaf clickz", alt: "Woman in a deep purple silk saree with gold work on the blouse sleeve", title: "Deep purple, gold sleeve work", note: "Pick this for the evening. The sleeve does the work, so skip heavy bangles.", p: { name: "Deep purple, gold sleeve work", query: "dark purple silk saree gold zari butta", why: "", check: "" } },
+        { id: "1751968064162-5dc57d8de0cc", by: "Srinivas J", alt: "Woman in a pale yellow silk saree with a lavender blouse and a gold waist belt", title: "Pale yellow, lavender blouse", note: "Soft colours and one gold waist belt. A good choice for a morning puja.", p: { name: "Pale yellow, lavender blouse", query: "light yellow silk saree lavender blouse", why: "", check: "" } },
+        { id: "1763017795729-e8560384df27", by: "manish_ jadhav_photography05", alt: "Smiling woman in a turquoise silk saree with a wide pink border and pink blouse", title: "Turquoise with a wide pink border", note: "A wide border suits tall people best. If you're short, pick a thinner one.", p: { name: "Turquoise with a wide pink border", query: "turquoise silk saree wide pink border", why: "", check: "" } },
+        { id: "1652653029220-f847763b9ced", by: "Happysurd Photography", alt: "Woman in a bright pink silk saree with a silver pink blouse and red flowers", title: "Hot pink with a silver weave", note: "Silver jewellery looks better here than gold.", p: { name: "Hot pink with a silver weave", query: "rani pink silk saree silver zari", why: "", check: "" } },
+      ],
+    },
+    {
+      title: "Blouse back designs",
+      search: "readymade saree blouse back design",
+      intro: "Show one of these to your tailor, or buy it ready-made. Tailors get busy before the festival, so go this week.",
+      looks: [
+        { id: "1612273882937-44c5313400e5", by: "Sabesh Photography LTD", alt: "Back view of a woman in an olive silk saree with a purple blouse that has a cut-out back", title: "Cut-out back with a string", note: "A wide band at the bottom keeps it comfortable all day.", p: { name: "Purple blouse with a cut-out back", query: "purple readymade blouse keyhole back silk", why: "", check: "" } },
+        { id: "1771654104106-c20ee8e209d7", by: "Rejaul Karim", alt: "Back view of a woman in a maroon blouse with a deep round neck and a green saree", title: "Deep round back", note: "The easiest one to stitch. It suits every saree.", p: { name: "Maroon round back blouse", query: "maroon readymade blouse round back women", why: "", check: "" } },
+        { id: "1589734785216-51dd5feacd1c", by: "Ritika Shamdasani", alt: "Back view of a green sequin blouse with string ties and long sleeves", title: "Tie-up back with long sleeves", note: "For evenings. Wear long earrings and nothing around the neck.", p: { name: "Green sequin blouse", query: "green sequin blouse backless tie readymade", why: "", check: "" } },
+        { id: "1653865495856-ca5821f481bd", by: "Kunal Rit", alt: "Back view of a checked blouse with a thin string and a cloth tassel", title: "One string, big tassel", note: "You can add a tassel to a blouse you already have.", p: { name: "Blouse tassels", query: "saree blouse latkan tassels handmade", why: "", check: "" } },
+        { id: "1787753650999-be192162fd40", by: "Uday Ahir", alt: "Back view of a red blouse with a square back and a small bow", title: "Square back with a bow", note: "Red silk with a cream saree. Pin flowers in your hair to finish it.", p: { name: "Red silk blouse", query: "red silk readymade blouse square back", why: "", check: "" } },
+        { id: "1738091304634-c46bd7bff9b8", by: "Asit", alt: "Back view of a woman in a two-tone blue blouse with a zigzag border", title: "Two blues with a border", note: "Use the saree border on the blouse. It costs nothing extra if there's cloth left.", p: { name: "Blue blouse with a border", query: "blue readymade blouse zari border silk", why: "", check: "" } },
+      ],
+    },
+    {
       title: "New saree designs",
       search: "organza saree",
       intro: "Flower prints, sheer fabrics, shiny weaves and curved borders.",
@@ -86,7 +114,19 @@ export const LOOKS: Record<string, LookGroup[]> = {
       ],
     },
     {
-      title: "Lehengas and half sarees",
+      title: "Half sarees",
+      search: "half saree for women",
+      intro: "A long skirt, a blouse and a davani over the shoulder. Check whether the set is stitched and if the davani is included.",
+      looks: [
+        { id: "1640745690845-4d6aa890811d", by: "PRATEEK JAISWAL", alt: "Woman in a navy silk skirt and blouse with a red gold davani", title: "Navy skirt, red davani", note: "The gold border at the hem is what people notice, so choose a wide one.", p: { name: "Navy skirt, red davani", query: "navy blue red half saree set women silk", why: "", check: "" } },
+        { id: "1666187716211-70f18b7d05ee", by: "Happysurd Photography", alt: "Woman in a pink skirt with a dark green davani standing by a white wall", title: "Pink skirt, green davani", note: "The classic village festival pair. It works for college and for home.", p: { name: "Pink skirt, green davani", query: "pink green half saree langa voni women", why: "", check: "" } },
+        { id: "1757351122974-be385f9afe25", by: "vivek", alt: "Smiling woman in a teal skirt and purple davani sitting by a pond", title: "Teal with a copper border", note: "Copper zari is quieter than gold and good for daytime.", p: { name: "Teal with a copper border", query: "teal purple half saree zari border", why: "", check: "" } },
+        { id: "1661910793313-0c7b0819e75c", by: "Samrat Khadka", alt: "Woman in a black patterned skirt with a red davani in a doorway", title: "Black skirt, red davani", note: "Easy to make at home. Pair any dark skirt with a plain red dupatta.", p: { name: "Black skirt, red davani", query: "black red lehenga skirt dupatta set women", why: "", check: "" } },
+        { id: "1758120221788-d576fa58f520", by: "Happysurd Photography", alt: "Woman in a maroon checked cotton skirt with a green davani sitting on grass", title: "Maroon checks in cotton", note: "Cotton checks stay cool and wash easily. Good for the kite day.", p: { name: "Maroon checks in cotton", query: "maroon green cotton checks half saree", why: "", check: "" } },
+      ],
+    },
+    {
+      title: "Lehengas",
       search: "lehenga choli",
       intro: "For girls and younger women. Check what's stitched before you order.",
       looks: [
@@ -123,6 +163,24 @@ export const LOOKS: Record<string, LookGroup[]> = {
         { id: "1721103418312-b0057a8c31c2", by: "PRAHANT STUDIO", alt: "Gold necklace with a round stone pendant and small pearls on red", title: "Gold haram with a stone pendant", note: "One long necklace over a plain silk saree is enough.", p: { name: "Gold haram with a stone pendant", query: "gold plated long haram necklace set", url: "https://www.amazon.in/dp/B0H7QHFQ9M", product: "Diksha Collection long haram set with jhumkas", why: "", check: "" } },
         { id: "1742627032795-1dfb552448ce", by: "Maruthi Jewellery", alt: "Stone-set necklace and matching earrings on black", title: "Stone necklace set", note: "A matched set saves time when you're dressing in a hurry.", p: { name: "Stone necklace set", query: "stone necklace set with earrings south indian", why: "", check: "" } },
         { id: "1722410180687-b05b50922362", by: "PRAHANT STUDIO", alt: "Gold flower necklace and earring on a green display bust", title: "Flower motif necklace", note: "Lighter than temple jewellery, and it works with kurtas.", p: { name: "Flower motif necklace", query: "floral kundan necklace set gold plated", why: "", check: "" } },
+        { id: "1770838446917-cf324f1be078", by: "Mehedi Hasan", alt: "Close view of a gold choker with red and green stones on a woman in a green saree", title: "Choker with red and green stones", note: "Sits high on the neck, so it suits a deep blouse.", p: { name: "Choker with red and green stones", query: "temple choker necklace red green stones gold plated", why: "", check: "" } },
+        { id: "1724594746613-3676fae25675", by: "A N Suresh", alt: "Round red and green stone pendant with pearls and matching earrings on a white cushion", title: "Round pendant with pearls", note: "A small set. Good for the office or a short visit.", p: { name: "Round pendant with pearls", query: "kemp stone pendant set pearls earrings", why: "", check: "" } },
+        { id: "1769706039344-7ad8d7ec2442", by: "anik das", alt: "Layers of heavy gold necklaces on a woman in a dark purple saree", title: "Layers of gold", note: "Two or three lengths together. Wear a plain blouse under them.", p: { name: "Layers of gold", query: "gold plated layered haram necklace set traditional", why: "", check: "" } },
+        { id: "1756483560049-e7b2208f99a0", by: "iKshana Productions", alt: "Smiling woman in pink with a large white stone choker and matching earrings", title: "White stone choker set", note: "Shines at night. Wear it with one plain colour.", p: { name: "White stone choker set", query: "kundan choker necklace set white stones", why: "", check: "" } },
+        { id: "1758995115857-2de1eb6283d0", by: "Zayed Ahmed Zadu", alt: "Gold bib necklace on a white bust with matching earrings", title: "Gold bib necklace", note: "Fills an open neckline. You won't need a long chain.", p: { name: "Gold bib necklace", query: "gold plated bib necklace set earrings women", why: "", check: "" } },
+        { id: "1758995115518-26f90aa61b97", by: "Zayed Ahmed Zadu", alt: "Fine gold chain with small beads on blue velvet", title: "Thin chain with gold beads", note: "For people who don't like heavy jewellery.", p: { name: "Thin chain with gold beads", query: "gold plated bead chain necklace women daily wear", why: "", check: "" } },
+      ],
+    },
+    {
+      title: "Maang tikka, nose rings and hair jewellery",
+      search: "maang tikka women traditional",
+      intro: "Small pieces that change your face in photos. Clip-on nose rings need no piercing.",
+      looks: [
+        { id: "1779475546066-742c9a580de1", by: "Jose Nicdao", alt: "Woman with a gold maang tikka, jhumkas and white flowers around her hair bun", title: "Small gold tikka and jasmine", note: "The simplest one. It goes with any silk saree.", p: { name: "Small gold maang tikka", query: "small gold plated maang tikka traditional", why: "", check: "" } },
+        { id: "1787831398033-d70495c1e8a4", by: "Picture & Poet", alt: "Woman with a pearl side hair piece and a nose ring joined to a thin chain", title: "Side passa with pearls", note: "Worn on one side of the head. Pin it well, because it's heavy.", p: { name: "Pearl side passa", query: "passa jhoomar side maang tikka pearl kundan", why: "", check: "" } },
+        { id: "1760461805697-7aff3e93c5d9", by: "Raju Kumar", alt: "Woman with a wide stone tikka and choker in an orange red saree", title: "Wide stone tikka", note: "Better than a small one if you have a broad forehead.", p: { name: "Wide stone tikka", query: "kundan stone big maang tikka", why: "", check: "" } },
+        { id: "1760080839363-81c3dc854a4c", by: "Royal Photography", alt: "Woman in red with a round nose ring joined by a chain and a large tikka", title: "Nose ring with a chain", note: "For a big function. The chain hooks into your hair and takes the weight.", p: { name: "Clip-on nose ring with chain", query: "nath nose ring with chain clip on without piercing", why: "", check: "" } },
+        { id: "1751606615009-30f61ff1a510", by: "jaipur ratna", alt: "Woman in gold with a jewelled head chain and layered necklaces", title: "Matha patti head chain", note: "It covers the whole parting, so you don't need flowers.", p: { name: "Matha patti head chain", query: "matha patti head chain kundan", why: "", check: "" } },
       ],
     },
     {
@@ -145,6 +203,11 @@ export const LOOKS: Record<string, LookGroup[]> = {
       looks: [
         { id: "1777980723342-3f841e08e45d", by: "Farhan Chohan", alt: "Orange embroidered juttis with small flowers", title: "Embroidered juttis", note: "Wear them at home for an hour first, because new pairs can pinch.", p: { name: "Embroidered juttis", query: "women embroidered juttis orange", why: "", check: "" } },
         { id: "1777980808039-c8be538797f0", by: "Farhan Chohan", alt: "Teal blue juttis with silver detail and pom-poms", title: "Bright blue juttis", note: "Flat and easy with a kurta or lehenga.", p: { name: "Bright blue juttis", query: "women blue mojari jutti ethnic flats", why: "", check: "" } },
+        { id: "1777980653176-849502631cf6", by: "Farhan Chohan", alt: "Red juttis covered in gold thread and stone work", title: "Red with gold work", note: "Match them to a red blouse or border.", p: { name: "Red with gold work", query: "red gold embroidered juttis women", why: "", check: "" } },
+        { id: "1777980336081-5c5c2fbd0441", by: "Farhan Chohan", alt: "White juttis with small pink flowers", title: "White with small pink flowers", note: "For pale sarees and kurtas. Keep them for dry days.", p: { name: "White with small pink flowers", query: "white floral embroidered juttis women", why: "", check: "" } },
+        { id: "1777980808159-eaa046ce8068", by: "Farhan Chohan", alt: "Blue suede juttis with silver bells and pom-poms", title: "Blue with silver bells", note: "Wear with cotton and oxidised silver.", p: { name: "Blue with silver bells", query: "blue juttis ghungroo pom pom women", why: "", check: "" } },
+        { id: "1777980158663-eb1a4fdd230b", by: "Farhan Chohan", alt: "Maroon juttis with thread flowers and small mirrors", title: "Maroon with thread flowers", note: "Hides dust better than light colours.", p: { name: "Maroon with thread flowers", query: "maroon thread work juttis women", why: "", check: "" } },
+        { id: "1757598076944-530a7bb81d79", by: "Royal Photography", alt: "Off-white mojaris with a small tassel and stone trim", title: "Off-white mojaris for men", note: "For a kurta or sherwani. Check the size chart, as they run narrow.", p: { name: "Off-white mojaris for men", query: "men off white mojari juti wedding", why: "", check: "" } },
       ],
     },
     {
@@ -161,6 +224,8 @@ export const LOOKS: Record<string, LookGroup[]> = {
         { id: "1629301085299-a0b879255825", by: "Marwan Ahmed", alt: "Man in a pink printed kurta", title: "Pink printed kurta", note: "A small print hides creases on a long day.", p: { name: "Pink printed kurta", query: "men printed cotton kurta pink", why: "", check: "" } },
         { id: "1628250521470-28c1fc54616c", by: "Shazaf Zafar", alt: "Man in a maroon kurta and white pyjama", title: "Maroon with white pyjama", note: "Good for the evening, and later for weddings.", p: { name: "Maroon with white pyjama", query: "men maroon kurta white pyjama set", why: "", check: "" } },
         { id: "1734418053756-aad1c16d3558", by: "Muhammad Numan", alt: "Man in a plain white kurta and pyjama", title: "All white", note: "Keep a spare for the afternoon. White shows everything.", p: { name: "All white", query: "men white cotton kurta pyjama set", why: "", check: "" } },
+        { id: "1793415604037-423fad37ad6e", by: "Bennit Antony", alt: "Man in an off-white shirt and a white dhoti with a dark green border", title: "White shirt, dhoti with a green border", note: "A plain shirt works as well as a kurta with a dhoti.", p: { name: "White shirt, dhoti with a green border", query: "men white cotton dhoti green border", why: "", check: "" } },
+        { id: "1779870244025-de370b76ea49", by: "Kailash Maratha", alt: "Six men in purple and white shirts with white dhotis in front of a temple tower", title: "One colour for the whole group", note: "Same shirt, white dhotis. Good for brothers, cousins or an office team.", p: { name: "One colour for the whole group", query: "men purple shirt white dhoti set", why: "", check: "" } },
       ],
     },
     {
