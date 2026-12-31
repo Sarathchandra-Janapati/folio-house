@@ -73,6 +73,7 @@ export default function Home() {
           <ul className="flex flex-wrap gap-x-7 gap-y-1 md:gap-x-10">
             {TASTES.map(([t, h]) => <li key={t}><Link href={h} className="display-m inline-flex min-h-14 items-center underline decoration-1 underline-offset-8 hover:decoration-[3px]">{t}</Link></li>)}
           </ul>
+          <p className="mt-8"><Link href="/for-designers/" className="btn btn-primary">Designers, show your work</Link></p>
         </div>
         <figure className="mx-auto w-full max-w-[420px]">
           <Film name="folio-ad" label="Folio House film: silk, cotton, jewellery, denim, interiors, shoes, lamps and more, each in its own colour, then all shown as windows of one house" />

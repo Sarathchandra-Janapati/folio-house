@@ -23,6 +23,7 @@ export function Footer() {
           <p className="mb-2 text-[20px] font-semibold">Made by {STUDIO.name}, {STUDIO.city}</p>
           <ul>
             <li><a href={`mailto:${STUDIO.email}`} className="inline-flex min-h-11 items-center underline underline-offset-4">Send an email</a></li>
+            <li><Link href="/for-designers/" className="inline-flex min-h-11 items-center underline underline-offset-4">Designers: show your work</Link></li>
             <li><Link href="/studio/" className="inline-flex min-h-11 items-center underline underline-offset-4">Get a website like this</Link></li>
             <li><Link href="/showcase/" className="inline-flex min-h-11 items-center underline underline-offset-4">Designer showcase (sample)</Link></li>
           </ul>
