@@ -27,8 +27,22 @@ export function FestivalCover() {
 
 const s = (name: string, query: string): Pick => ({ name, query, why: "", check: "" });
 type FilmData = { id: string; file: string; label: string; credit: string; title: string; body: string; items: [string, Pick][] };
-const FILMS: Record<string, FilmData> = {
-  "sankranti-outfits": {
+const FILMS: Record<string, FilmData[]> = {
+  "sankranti-outfits": [{
+    id: "swipe-look", file: "swipe-look", label: "AI-made video of one woman changing between eight festive outfits, from a purple half saree to a mustard kurta with jeans",
+    credit: "AI-made model, clothes and video.", title: "Which look is yours?",
+    body: "Eight looks, one for every taste. Find your number from the end of the video and see similar clothes.",
+    items: [
+      ["Look 1", s("Orange and pink dhoti set", "orange pink tie dye dhoti pants crop top jacket set women")],
+      ["Look 2", s("Green lehenga, pink blouse", "green velvet lehenga choli pink blouse women")],
+      ["Look 3", s("Red checked cotton saree", "red white checked cotton saree")],
+      ["Look 4", s("Black printed dress with a long jacket", "black block print kurta dress with long jacket women")],
+      ["Look 5", s("Mustard kurta for jeans", "mustard yellow mirror work short kurta women")],
+      ["Look 6", s("Ivory chikankari set", "white chikankari kurta palazzo dupatta set women")],
+      ["Look 7", s("Blue silk saree, silver border", "royal blue silk saree silver zari border")],
+      ["Look 8", s("Purple half saree", "purple half saree lehenga silver border women")],
+    ],
+  }, {
     id: "saree-video", file: "red-saree", label: "AI-made video of a woman in a red silk saree walking, turning and opening the gold pallu",
     credit: "AI-made model and video. Saree photo: Souravi Sinha, Unsplash.", title: "See the red silk saree move",
     body: "Watch how it falls when she walks, how it looks from the back, and the gold pallu opened out.",
@@ -39,8 +53,8 @@ const FILMS: Record<string, FilmData> = {
       ["Necklace", s("Gold chain with a round pendant", "gold plated long chain round pendant traditional women")],
       ["Hair", s("Jasmine string", "artificial jasmine gajra hair")],
     ],
-  },
-  "sankranti-office-wear": {
+  }],
+  "sankranti-office-wear": [{
     id: "office-video", file: "office-kurta", label: "AI-made video of a woman in a red kurta set turning around in an office, then close-ups of the dupatta, bag, earrings and shoes",
     credit: "AI-made model, clothes and video.", title: "Office fit check: red kurta set",
     body: "One easy outfit for the office celebration, from the front, the back and up close.",
@@ -51,15 +65,13 @@ const FILMS: Record<string, FilmData> = {
       ["Earrings", s("Small gold jhumkas", "small gold plated jhumka earrings")],
       ["Shoes", s("Tan juttis", "women tan leather juttis")],
     ],
-  },
+  }],
 };
 
 // A short outfit video with everything she is wearing beside it.
 export function OutfitFilm({ slug }: { slug: string }) {
-  const f = FILMS[slug];
-  if (!f) return null;
-  return (
-    <section id={f.id} aria-labelledby={`${f.id}-t`} className="scroll-mt-24 grid grid-cols-1 items-center gap-8 pt-16 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] md:gap-14 md:pt-24">
+  return FILMS[slug]?.map((f) => (
+    <section key={f.id} id={f.id} aria-labelledby={`${f.id}-t`} className="scroll-mt-24 grid grid-cols-1 items-center gap-8 pt-16 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] md:gap-14 md:pt-24">
       <figure className="mx-auto w-full max-w-[440px]">
         <Film name={f.file} label={f.label} />
         <figcaption className="muted mt-2 text-[15px]">{f.credit} The products linked here will look different.</figcaption>
@@ -70,7 +82,7 @@ export function OutfitFilm({ slug }: { slug: string }) {
         <ItemList items={f.items} />
       </div>
     </section>
-  );
+  ));
 }
 
 export function FestivalDays({ slug }: { slug: string }) {
