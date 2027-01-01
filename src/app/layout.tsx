@@ -9,6 +9,7 @@ import { Nav } from "@/components/Nav";
 import { Footer } from "@/components/Footer";
 import { Providers } from "@/components/Providers";
 import { Shell } from "@/components/Shell";
+import { Count } from "@/components/Count";
 
 const PREVIEW = process.env.NEXT_PUBLIC_PREVIEW === "1";
 
@@ -33,6 +34,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           {PREVIEW && <p className="fixed inset-x-0 bottom-0 z-50 bg-accent px-4 py-2 text-center text-[16px] font-semibold text-white">Preview of the new look. The real site hasn’t changed yet.</p>}
           <Footer />
         </Providers>
+        {!PREVIEW && <><Count /><script data-goatcounter="https://foliohouse-in.goatcounter.com/count" async src="https://gc.zgo.at/count.js" /></>}
       </body>
     </html>
   );
