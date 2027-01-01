@@ -23,7 +23,7 @@ export default function ForDesigners() {
           <p className="mt-7"><a href="#send" className="btn btn-primary">Send your designs</a></p>
         </div>
         <figure className="mx-auto w-full max-w-[400px]">
-          <Film name="folio-ad" label="Folio House film: silk, jewellery, denim, interiors and more, shown as windows of one house" />
+          <Film name="designers-reel" label="A pencil sketch of a lehenga turns into the real outfit, then sketched earrings and a chair become real, and a blouse is hung in an empty room" />
           <figcaption className="muted mt-2 text-[15px]">AI-made pictures and video.</figcaption>
         </figure>
       </header>
