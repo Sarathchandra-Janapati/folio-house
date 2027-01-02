@@ -10,7 +10,7 @@ export const metadata: Metadata = { title: "For designers", description: desc, a
 const HOW: [string, string][] = [
   ["You send photos", "Three to five clear photos in daylight. They must be your own designs."],
   ["We choose the right page", "A saree goes in a saree guide, a lamp goes with the lights. We reply and show you the page before it goes live."],
-  ["People see your name", "Your design appears with your brand name and a link to your shop. They buy from you, not from us. Want it removed? Write to us and we take it down."],
+  ["People see your name", "Your design appears with your brand name and a link to your shop, Instagram or WhatsApp. They buy from you, not from us. Want it removed? Write to us and we take it down."],
 ];
 
 export default function ForDesigners() {
@@ -19,7 +19,7 @@ export default function ForDesigners() {
       <header className="grid grid-cols-1 items-center gap-10 md:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] md:gap-14">
         <div>
           <h1 className="display-l">Designers, this room is yours</h1>
-          <p className="lede mt-5 max-w-[44ch]">Clothes, jewellery, shoes, furniture, lamps or ceramics. Show your work here with your name and shop link.</p>
+          <p className="lede mt-5 max-w-[44ch]">Clothes, jewellery, shoes, furniture, lamps or ceramics. Show your work here with your name and your shop, Instagram or WhatsApp link. It is free, and you don&apos;t need a website.</p>
           <p className="mt-7"><a href="#send" className="btn btn-primary">Send your designs</a></p>
         </div>
         <figure className="mx-auto w-full max-w-[400px]">
